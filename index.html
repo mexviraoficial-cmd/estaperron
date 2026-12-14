@@ -2,14 +2,14 @@
 <html lang="es-MX">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Esta Perrón | Alimento para perro y gato a granel o por bulto en [TU CIUDAD]</title>
-<meta name="description" content="Croquetas Pedigree, Dog Chow, Ganador, Nupec, Whiskas y más, a granel o por bulto. Antipulgas Nexgard, collares, camas y accesorios. Pide por WhatsApp en Esta Perrón, [TU CIUDAD].">
+<meta name="description" content="Croquetas Pedigree, Dog Chow, Ganador, Nupec, Minino, Cat Chow y más, a granel o por bulto. Antipulgas Nexgard, collares, camas y accesorios. Arma tu pedido y envíalo por WhatsApp.">
 <meta name="theme-color" content="#2D1709">
 <link rel="canonical" href="https://[TU-DOMINIO].mx/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Esta Perrón | Alimento para mascotas a granel o por bulto">
-<meta property="og:description" content="Todo para tu perro y tu gato: croquetas, antipulgas, collares, camas y más. Pide por WhatsApp.">
+<meta property="og:description" content="Todo para tu perro y tu gato: croquetas, antipulgas, collares, camas y más. Arma tu pedido y envíalo por WhatsApp.">
 <meta property="og:image" content="https://[TU-DOMINIO].mx/esta-perron-logo.webp">
 <meta property="og:locale" content="es_MX">
 <link rel="icon" href="esta-perron-logo.webp" type="image/webp">
@@ -17,6 +17,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
+<script>
+/* Fotos: si no existe la .webp, prueba .jpg; si tampoco, deja el recuadro de ejemplo */
+function fotoError(img){ if(!img.dataset.jpg && /\.webp$/.test(img.src)){ img.dataset.jpg='1'; img.src=img.src.replace(/\.webp$/,'.jpg'); } else { img.remove(); } }
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,281 +30,425 @@
   "image": "https://[TU-DOMINIO].mx/esta-perron-logo.webp",
   "url": "https://[TU-DOMINIO].mx/",
   "telephone": "+52 [TU TELÉFONO]",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "[CALLE Y NÚMERO]",
-    "addressLocality": "[CIUDAD]",
-    "addressRegion": "[ESTADO]",
-    "postalCode": "[C.P.]",
-    "addressCountry": "MX"
-  },
-  "openingHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-    "opens": "[HH:MM]",
-    "closes": "[HH:MM]"
-  }],
+  "priceRange": "$",
+  "address": {"@type": "PostalAddress","streetAddress": "[CALLE Y NÚMERO]","addressLocality": "[CIUDAD]","addressRegion": "[ESTADO]","postalCode": "[C.P.]","addressCountry": "MX"},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "[HH:MM]","closes": "[HH:MM]"}],
   "sameAs": ["[URL FACEBOOK]", "[URL INSTAGRAM]"]
 }
 </script>
 
 <style>
 :root{
-  --naranja:#FC8D0C; --cafe:#2D1709; --olivo:#72800A; --olivo-texto:#5B660A; --crema:#F5F4E0; --blanco:#FFFFFF;
-  --radio:22px; --sombra:6px 6px 0 var(--cafe);
+  --naranja:#FC8D0C; --naranja-suave:#FFE3BF; --cafe:#2D1709; --cafe-2:#1E0F05; --olivo:#72800A; --olivo-texto:#5B660A; --olivo-suave:#D3D98F; --crema:#F5F4E0; --blanco:#FFFFFF; --rojo:#B42318;
+  --radio:22px; --sombra:5px 5px 0 var(--cafe);
   --titulo:'Baloo 2', system-ui, sans-serif; --texto:'Nunito', system-ui, sans-serif;
+  --alto-enc:76px; --alto-barra:0px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--texto);color:var(--cafe);background:var(--crema);font-size:1.0625rem;line-height:1.6}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--texto);color:var(--cafe);background:var(--crema);font-size:1.0625rem;line-height:1.6;padding-bottom:var(--alto-barra)}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(2rem,5vw,3.25rem)}
-h3{font-size:1.4rem;line-height:1.15}
+h2{font-size:clamp(2rem,5vw,3.1rem)}
+h3{font-size:1.35rem;line-height:1.15}
 p{margin:0}
 a{color:inherit}
-.contenedor{width:min(1160px,100% - 2.5rem);margin-inline:auto}
-.seccion{padding-block:clamp(4rem,9vw,6.5rem)}
-.encabezado-seccion{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem;margin-bottom:2.5rem}
-.encabezado-seccion p{max-width:30rem;font-size:1.125rem}
-.etiqueta{display:inline-block;background:var(--olivo-texto);color:var(--blanco);font-weight:800;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;padding:.4rem .9rem;border-radius:999px;margin-bottom:1rem}
+button{font-family:inherit}
+.contenedor{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.seccion{padding-block:clamp(3.5rem,8vw,5.5rem)}
+.cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem;margin-bottom:2.25rem}
+.cabeza p{max-width:32rem;font-size:1.1rem}
+.etiqueta{display:inline-block;background:var(--olivo-texto);color:var(--blanco);font-weight:800;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;padding:.38rem .85rem;border-radius:999px;margin-bottom:.9rem}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.saltar{position:absolute;left:-999px;top:0;background:var(--cafe);color:var(--crema);padding:.75rem 1rem;z-index:100}
+.saltar{position:absolute;left:-999px;top:0;background:var(--cafe);color:var(--crema);padding:.75rem 1rem;z-index:200}
 .saltar:focus{left:1rem;top:1rem}
 :focus-visible{outline:3px solid var(--olivo-texto);outline-offset:3px;border-radius:6px}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.85rem 1.6rem;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none;border:2px solid var(--cafe);cursor:pointer;font-family:var(--texto);transition:transform .15s ease, box-shadow .15s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:50px;padding:.8rem 1.5rem;border-radius:999px;font-weight:800;font-size:1.02rem;text-decoration:none;border:2px solid var(--cafe);cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;white-space:nowrap}
 .btn-primario{background:var(--naranja);color:var(--cafe);box-shadow:4px 4px 0 var(--cafe)}
 .btn-primario:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--cafe)}
-.btn-secundario{background:transparent;color:var(--cafe)}
+.btn-primario:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cafe)}
+.btn-secundario{background:var(--blanco);color:var(--cafe)}
 .btn-secundario:hover{background:var(--cafe);color:var(--crema)}
 .btn svg{width:22px;height:22px;flex:none}
+.enlace-flecha{font-weight:800;text-decoration:none;display:inline-flex;gap:.35rem;align-items:center;border-bottom:2px solid var(--naranja);padding-bottom:2px}
+.enlace-flecha:hover{color:var(--olivo-texto)}
 
-/* Encabezado */
-.encabezado{position:sticky;top:0;z-index:50;background:var(--cafe);color:var(--crema)}
-.encabezado .contenedor{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
-.logo img{height:58px;width:auto}
-.menu-boton{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:none;border:2px solid var(--crema);border-radius:12px;color:var(--crema);cursor:pointer}
-.menu{position:absolute;inset:100% 0 auto 0;background:var(--cafe);display:none;flex-direction:column;padding:1rem 1.25rem 1.5rem;gap:.25rem;border-top:1px solid rgba(245,244,224,.15)}
-.menu.abierto{display:flex}
-.menu a{color:var(--crema);text-decoration:none;font-weight:700;padding:.8rem .5rem;border-radius:10px}
-.menu a:hover{color:var(--naranja)}
-.menu .btn{margin-top:.5rem;color:var(--cafe)}
-@media (min-width:900px){
-  .menu-boton{display:none}
-  .menu{position:static;display:flex;flex-direction:row;align-items:center;padding:0;border:0;gap:.25rem}
-  .menu .btn{margin:0 0 0 .75rem;min-height:46px;padding:.6rem 1.3rem}
-  .logo img{height:64px}
-  .menu{order:2;margin-left:auto}
-  .acciones-enc{order:3}
+/* ===== Encabezado y pestañas ===== */
+.encabezado{position:sticky;top:0;z-index:50;background:var(--cafe);color:var(--crema);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.encabezado .contenedor{display:flex;align-items:center;gap:1rem;min-height:var(--alto-enc)}
+.logo{flex:none}
+.logo img{height:56px;width:auto}
+.pestanas{display:none;margin-left:auto;gap:.25rem;align-items:center}
+.pestana{position:relative;color:var(--crema);text-decoration:none;font-weight:800;padding:.65rem 1rem;border-radius:999px;transition:background .15s ease,color .15s ease}
+.pestana:hover{background:rgba(245,244,224,.1)}
+.pestana[aria-current="page"]{background:var(--naranja);color:var(--cafe)}
+.acciones-enc{display:flex;gap:.6rem;align-items:center;margin-left:auto}
+.btn-wa-enc{display:none;min-height:46px;padding:.55rem 1.2rem}
+.btn-carrito{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:48px;padding:0 .9rem;border-radius:999px;border:2px solid var(--crema);background:none;color:var(--crema);cursor:pointer;font-weight:800}
+.btn-carrito:hover{background:var(--crema);color:var(--cafe)}
+.btn-carrito svg{width:24px;height:24px}
+.contador{min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:var(--naranja);color:var(--cafe);font-weight:800;font-size:.8rem;display:grid;place-items:center}
+.contador[hidden]{display:none}
+.contador.salto{animation:salto .35s ease}
+@keyframes salto{40%{transform:scale(1.35)}}
+@media (min-width:960px){
+  .pestanas{display:flex}
+  .acciones-enc{margin-left:.75rem}
+  .btn-wa-enc{display:inline-flex}
+  .logo img{height:62px}
 }
 
-/* Hero */
-.hero{padding-block:clamp(3rem,8vw,5.5rem)}
-.hero .contenedor{display:grid;gap:3rem;align-items:center}
-.hero h1{font-size:clamp(2.6rem,7vw,4.6rem)}
-.hero h1 span{background:var(--naranja);padding:0 .2em;border-radius:.2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.hero-sub{font-size:clamp(1.1rem,2.2vw,1.3rem);margin-top:1.25rem;max-width:34rem}
-.hero-acciones{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
-.hero-datos{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin-top:2rem;padding:0;list-style:none;font-weight:700}
-.hero-datos li{display:flex;align-items:center;gap:.45rem}
+/* Barra inferior (móvil) */
+.barra-movil{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--cafe);border-top:3px solid var(--naranja);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.barra-movil a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;color:var(--crema);text-decoration:none;font-size:.72rem;font-weight:800;opacity:.85}
+.barra-movil a svg{width:24px;height:24px}
+.barra-movil a[aria-current="page"]{opacity:1;color:var(--naranja)}
+.barra-movil a[aria-current="page"]::before{content:"";position:absolute;top:0;width:36px;height:3px;background:var(--naranja);border-radius:0 0 3px 3px}
+.barra-movil a{position:relative}
+@media (max-width:959px){:root{--alto-barra:66px}}
+@media (min-width:960px){.barra-movil{display:none}}
+
+/* Paneles */
+.panel[hidden]{display:none}
+.panel{animation:entrar .35s ease}
+@keyframes entrar{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel:focus{outline:none}
+
+/* ===== Inicio ===== */
+.hero{padding-block:clamp(2.5rem,7vw,5rem)}
+.hero .contenedor{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.4rem)}
+.hero h1 span{background:var(--naranja);padding:0 .18em;border-radius:.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero-sub{font-size:clamp(1.08rem,2.1vw,1.27rem);margin-top:1.1rem;max-width:34rem}
+.hero-acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-datos{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.8rem;padding:0;list-style:none;font-weight:700}
+.hero-datos li{display:flex;align-items:center;gap:.4rem}
 .hero-datos svg{width:20px;height:20px;color:var(--olivo-texto)}
-.hero-visual{position:relative;aspect-ratio:1/0.85;max-width:540px;width:100%;justify-self:center}
+.hero-visual{position:relative;aspect-ratio:1/.85;max-width:520px;width:100%;justify-self:center}
 .hero-mancha{position:absolute;inset:4% 2% 2% 6%;background:var(--naranja);border:3px solid var(--cafe);border-radius:48% 52% 44% 56%/55% 45% 55% 45%;box-shadow:var(--sombra)}
-.hero-logo{position:absolute;left:10%;top:22%;width:80%;filter:drop-shadow(5px 7px 0 rgba(45,23,9,.35))}
-.hero-chip{position:absolute;background:var(--crema);border:3px solid var(--cafe);border-radius:18px;padding:.7rem 1rem;box-shadow:4px 4px 0 var(--cafe);font-weight:800;line-height:1.2;font-size:.95rem}
-.hero-chip strong{display:block;font-family:var(--titulo);font-size:1.6rem;line-height:1}
-.chip-1{left:0;bottom:4%}
+.hero-logo{position:absolute;left:10%;top:20%;width:80%;filter:drop-shadow(5px 7px 0 rgba(45,23,9,.35))}
+.hero-chip{position:absolute;background:var(--crema);border:3px solid var(--cafe);border-radius:18px;padding:.6rem .95rem;box-shadow:4px 4px 0 var(--cafe);font-weight:800;line-height:1.2;font-size:.92rem}
+.hero-chip strong{display:block;font-family:var(--titulo);font-size:1.55rem;line-height:1}
+.chip-1{left:0;bottom:3%}
 .chip-2{right:0;top:0;background:var(--olivo-texto);color:var(--blanco)}
 @media (max-width:599px){
-  .hero-visual{margin-bottom:2.5rem}
-  .hero-logo{top:16%}
-  .hero-chip{font-size:.85rem;padding:.55rem .8rem}
-  .hero-chip strong{font-size:1.3rem}
-  .chip-1{bottom:-9%}
-  .chip-2{top:-4%;right:auto;left:30%}
+  .hero-visual{margin-bottom:2rem}
+  .hero-chip{font-size:.8rem;padding:.5rem .75rem}
+  .hero-chip strong{font-size:1.25rem}
+  .chip-1{bottom:-8%}
+  .chip-2{top:-5%;right:auto;left:32%}
 }
 @media (min-width:900px){.hero .contenedor{grid-template-columns:1.1fr .9fr}}
 
-/* Franja */
-.franja{background:var(--cafe);color:var(--crema);padding-block:1.4rem;overflow:hidden}
-.franja ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 2rem;font-family:var(--titulo);font-weight:700;font-size:1.2rem}
-.franja li{display:flex;align-items:center;gap:.6rem}
-.franja li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--naranja)}
+.franja{background:var(--cafe);color:var(--crema);padding-block:1.1rem;overflow:hidden}
+.franja-pista{display:flex;gap:2.5rem;width:max-content;animation:desplazar 40s linear infinite;font-family:var(--titulo);font-weight:700;font-size:1.2rem}
+.franja-pista span{display:flex;align-items:center;gap:.6rem;white-space:nowrap}
+.franja-pista span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--naranja)}
+@keyframes desplazar{to{transform:translateX(-50%)}}
 
-/* Tarjetas productos */
-.rejilla{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.tarjeta{background:var(--blanco);border:2px solid var(--cafe);border-radius:var(--radio);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .2s ease, box-shadow .2s ease}
-.tarjeta:hover{transform:translate(-3px,-3px);box-shadow:var(--sombra)}
-.icono{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;border:2px solid var(--cafe)}
-.icono svg{width:30px;height:30px}
-.bg-naranja{background:var(--naranja)} .bg-olivo{background:#D3D98F} .bg-crema{background:var(--crema)}
-.tarjeta p{font-size:1rem}
-.tarjeta .beneficio{margin-top:auto;font-weight:800;color:var(--olivo-texto);font-size:.97rem;display:flex;gap:.4rem;align-items:flex-start}
-.tarjeta .beneficio svg{width:20px;height:20px;flex:none;margin-top:2px}
+.categorias{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.cat{display:flex;flex-direction:column;gap:.7rem;padding:1.1rem;border:2px solid var(--cafe);border-radius:20px;background:var(--blanco);text-decoration:none;transition:transform .15s ease, box-shadow .15s ease}
+.cat:hover{transform:translate(-3px,-3px);box-shadow:var(--sombra)}
+.cat .icono{width:52px;height:52px}
+.cat strong{font-size:1.02rem;line-height:1.25}
+.cat small{font-weight:700;color:var(--olivo-texto)}
+.icono{border-radius:14px;display:grid;place-items:center;border:2px solid var(--cafe)}
+.icono svg{width:28px;height:28px}
 
+.banda-pasos{background:var(--cafe);color:var(--crema);border-radius:28px;padding:clamp(1.75rem,4vw,2.75rem);display:grid;gap:1.75rem;align-items:center}
+.banda-pasos ol{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));counter-reset:p}
+.banda-pasos li{counter-increment:p;display:flex;gap:.8rem;align-items:flex-start;font-weight:700}
+.banda-pasos li::before{content:counter(p);flex:none;width:40px;height:40px;border-radius:50%;background:var(--naranja);color:var(--cafe);display:grid;place-items:center;font-family:var(--titulo);font-size:1.3rem}
+.banda-pasos h2{font-size:clamp(1.8rem,4vw,2.5rem)}
+.banda-pasos h2 span{color:var(--naranja)}
+@media (min-width:900px){.banda-pasos{grid-template-columns:.8fr 1.6fr auto}}
 
-/* Tienda */
-.tienda-filtros{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.5rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chip{font:inherit;font-weight:800;border:2px solid var(--cafe);background:var(--blanco);color:var(--cafe);border-radius:999px;padding:.55rem 1.1rem;min-height:44px;cursor:pointer}
+/* ===== Productos ===== */
+.tienda-barra{position:sticky;top:var(--alto-enc);z-index:20;background:var(--crema);padding-block:.9rem;margin-bottom:.5rem;border-bottom:2px solid rgba(45,23,9,.12)}
+.tienda-filtros{display:grid;gap:.7rem;grid-template-columns:1fr}
+.chips{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font-weight:800;border:2px solid var(--cafe);background:var(--blanco);color:var(--cafe);border-radius:999px;padding:.45rem 1rem;min-height:44px;cursor:pointer;font-size:.95rem}
 .chip[aria-pressed="true"]{background:var(--cafe);color:var(--crema)}
-.filtro-campo{display:flex;flex:1 1 220px;gap:.5rem;align-items:center}
-.filtro-campo select,.filtro-campo input{font:inherit;color:var(--cafe);background:var(--blanco);border:2px solid var(--cafe);border-radius:12px;padding:.6rem .9rem;min-height:46px;width:100%}
-.resultados{font-weight:700;margin-bottom:1rem}
-.productos{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.producto{background:var(--blanco);border:2px solid var(--cafe);border-radius:20px;padding:1.1rem;display:flex;flex-direction:column;gap:.6rem}
-.producto-img{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;border:2px solid var(--cafe)}
-.producto-img svg{width:44%;height:44%}
-.producto-img{position:relative;overflow:hidden}
-.producto-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8%;background:var(--blanco)}
+.campos{display:grid;gap:.6rem;grid-template-columns:1fr 1fr}
+.campos .buscar{grid-column:1/-1;position:relative}
+.campos .buscar svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:20px;height:20px;pointer-events:none}
+.campos select,.campos input{font:inherit;font-size:.98rem;color:var(--cafe);background:var(--blanco);border:2px solid var(--cafe);border-radius:12px;padding:.55rem .8rem;min-height:46px;width:100%}
+.campos input{padding-left:2.5rem}
+@media (min-width:900px){
+  .tienda-filtros{grid-template-columns:auto 1fr;align-items:center}
+  .campos{grid-template-columns:1.4fr 1fr 1fr}
+  .campos .buscar{grid-column:auto;order:-1}
+}
+.resultados{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:700;margin:1rem 0}
+.limpiar{background:none;border:0;font-weight:800;text-decoration:underline;cursor:pointer;color:var(--olivo-texto);min-height:40px}
+.productos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(225px,1fr))}
+.producto{position:relative;background:var(--blanco);border:2px solid var(--cafe);border-radius:20px;padding:1rem;display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .15s ease, transform .15s ease}
+.producto:hover{box-shadow:var(--sombra);transform:translate(-2px,-2px)}
+.insignia{position:absolute;top:.7rem;left:.7rem;z-index:2;background:var(--cafe);color:var(--naranja);font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.25rem .6rem;border-radius:999px}
+.producto-img{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;border:2px solid var(--cafe)}
+.producto-img svg{width:42%;height:42%}
+.producto-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8%}
 .producto-img.con-foto{background:var(--blanco)!important}
 .producto-img.con-foto svg{display:none}
-.producto-cat{font-size:.8rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--olivo-texto)}
-.producto h3{font-family:var(--texto);font-size:1.05rem;font-weight:800;line-height:1.3;letter-spacing:0}
-.precio{font-family:var(--titulo);font-weight:800;font-size:1.6rem;line-height:1}
-.precio small{font-family:var(--texto);font-size:.85rem;font-weight:700}
-.producto select{font:inherit;font-size:.95rem;border:2px solid var(--cafe);border-radius:10px;padding:.45rem .6rem;min-height:44px;background:var(--crema);color:var(--cafe);width:100%}
+.producto-cat{font-size:.74rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--olivo-texto)}
+.producto h3{font-family:var(--texto);font-size:1.02rem;font-weight:800;line-height:1.3;letter-spacing:0}
+.precio{font-family:var(--titulo);font-weight:800;font-size:1.55rem;line-height:1;display:flex;align-items:baseline;gap:.35rem;flex-wrap:wrap}
+.precio small{font-family:var(--texto);font-size:.82rem;font-weight:700}
+.producto select{font:inherit;font-size:.92rem;border:2px solid var(--cafe);border-radius:10px;padding:.4rem .55rem;min-height:44px;background:var(--crema);color:var(--cafe);width:100%}
 .producto-pie{margin-top:auto;display:flex;gap:.5rem;align-items:center}
-.cantidad{display:flex;align-items:center;border:2px solid var(--cafe);border-radius:999px;overflow:hidden;flex:none}
-.cantidad button{width:38px;height:42px;border:0;background:var(--crema);color:var(--cafe);font-size:1.3rem;font-weight:800;cursor:pointer}
-.cantidad output{min-width:3.2rem;text-align:center;font-weight:800;font-size:.95rem}
-.btn-agregar{flex:1;min-height:46px;padding:.5rem .9rem;font-size:.98rem;box-shadow:3px 3px 0 var(--cafe)}
+.cantidad{display:flex;align-items:center;border:2px solid var(--cafe);border-radius:999px;overflow:hidden;flex:none;background:var(--crema)}
+.cantidad button{width:38px;height:42px;border:0;background:transparent;color:var(--cafe);font-size:1.3rem;font-weight:800;cursor:pointer}
+.cantidad button:hover{background:var(--naranja-suave)}
+.cantidad output{min-width:3.1rem;text-align:center;font-weight:800;font-size:.92rem}
+.btn-agregar{flex:1;min-height:46px;padding:.45rem .8rem;font-size:.96rem;box-shadow:3px 3px 0 var(--cafe)}
+.btn-agregar.listo{background:var(--olivo-texto);color:var(--blanco)}
 .ver-mas{display:flex;justify-content:center;margin-top:2rem}
-.nota-precios{font-size:.92rem;margin-top:1.25rem}
-
-/* Carrito */
-.btn-carrito{position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:12px;border:2px solid var(--crema);background:none;color:var(--crema);cursor:pointer}
-.btn-carrito svg{width:26px;height:26px}
-.contador{position:absolute;top:-8px;right:-8px;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:var(--naranja);color:var(--cafe);font-weight:800;font-size:.8rem;display:grid;place-items:center;border:2px solid var(--cafe)}
-.contador[hidden]{display:none}
-.acciones-enc{display:flex;gap:.6rem;align-items:center}
-.carrito-fondo{position:fixed;inset:0;background:rgba(30,15,5,.55);z-index:80;opacity:0;pointer-events:none;transition:opacity .2s}
-.carrito{position:fixed;top:0;right:0;height:100%;width:min(430px,100%);background:var(--crema);z-index:90;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s ease;border-left:3px solid var(--cafe);visibility:hidden}
-.carrito-abierto .carrito{transform:none;visibility:visible}
-.carrito-abierto .carrito-fondo{opacity:1;pointer-events:auto}
-.carrito-cab{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.25rem;background:var(--cafe);color:var(--crema)}
-.carrito-cab h2{font-size:1.6rem}
-.cerrar{width:44px;height:44px;border-radius:10px;border:2px solid var(--crema);background:none;color:var(--crema);font-size:1.5rem;cursor:pointer}
-.carrito-cuerpo{flex:1;overflow-y:auto;padding:1rem 1.25rem}
-.linea{display:grid;grid-template-columns:1fr auto;gap:.35rem .75rem;padding:.9rem 0;border-bottom:1px dashed rgba(45,23,9,.35)}
-.linea-nombre{font-weight:800;line-height:1.3}
-.linea-op{font-size:.9rem}
-.linea-total{font-weight:800;text-align:right}
-.linea-acc{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
-.quitar{background:none;border:0;color:#B42318;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;min-height:40px}
-.vacio{text-align:center;padding:2.5rem 1rem;font-weight:700}
-.carrito-pie{border-top:3px solid var(--cafe);padding:1rem 1.25rem 1.25rem;background:var(--blanco);display:grid;gap:.75rem}
-.total{display:flex;justify-content:space-between;font-family:var(--titulo);font-weight:800;font-size:1.5rem}
-.entrega{display:flex;gap:.5rem;flex-wrap:wrap;border:0;padding:0;margin:0}
-.entrega legend{font-weight:800;margin-bottom:.35rem}
-.entrega input{accent-color:var(--cafe);width:20px;height:20px;margin:0;flex:none}
-.entrega label{flex:1;display:flex;gap:.4rem;align-items:center;border:2px solid var(--cafe);border-radius:12px;padding:.5rem .7rem;font-weight:700;cursor:pointer;min-height:44px}
-.carrito-pie input:not([type=radio]){font:inherit;border:2px solid var(--cafe);border-radius:10px;padding:.6rem .8rem;min-height:44px;width:100%;color:var(--cafe)}
-.carrito-pie .btn{width:100%}
-.toast{visibility:hidden;position:fixed;left:50%;bottom:5.5rem;max-width:calc(100% - 2rem);text-align:center;transform:translate(-50%,150%);background:var(--cafe);color:var(--crema);padding:.8rem 1.2rem;border-radius:999px;font-weight:800;z-index:95;transition:transform .25s ease;box-shadow:4px 4px 0 var(--naranja)}
-.toast.ver{transform:translate(-50%,0);visibility:visible}
-body.carrito-abierto{overflow:hidden}
+.nota{font-size:.9rem;margin-top:1.25rem;opacity:.9}
+.vacio-tienda{grid-column:1/-1;text-align:center;padding:3rem 1rem;border:2px dashed var(--cafe);border-radius:20px;font-weight:700}
 @media (max-width:599px){
-  .productos{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
-  .producto{padding:.7rem;border-radius:16px;gap:.45rem}
-  .producto h3{font-size:.95rem}
-  .precio{font-size:1.35rem}
-  .producto-cat{font-size:.7rem}
-  .producto select{font-size:.85rem;padding:.35rem .4rem}
+  .productos{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+  .producto{padding:.65rem;border-radius:16px;gap:.4rem}
+  .producto h3{font-size:.93rem}
+  .precio{font-size:1.3rem}
+  .producto-cat{font-size:.66rem}
+  .producto select{font-size:.83rem;padding:.3rem .35rem}
   .producto-pie{flex-wrap:wrap}
   .producto-pie .cantidad{width:100%;justify-content:space-between}
   .btn-agregar{width:100%}
+  .insignia{font-size:.62rem;top:.5rem;left:.5rem}
 }
 
-/* Diferenciadores */
-.diferenciadores{background:var(--naranja);border-block:3px solid var(--cafe)}
-.dif-rejilla{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.dif{background:var(--crema);border:2px solid var(--cafe);border-radius:var(--radio);padding:1.75rem;box-shadow:var(--sombra)}
-.dif .num{font-family:var(--titulo);font-weight:800;font-size:2.75rem;line-height:1;color:var(--olivo-texto)}
-.dif h3{margin:.5rem 0 .6rem}
-
-/* Prueba social */
-.testimonios{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.testimonio{margin:0;background:var(--blanco);border:2px solid var(--cafe);border-radius:var(--radio);padding:1.75rem;display:flex;flex-direction:column;gap:1rem}
-.testimonio blockquote{margin:0;font-size:1.1rem;font-weight:600}
+/* ===== Nosotros ===== */
+.dif-rejilla{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.dif{background:var(--blanco);border:2px solid var(--cafe);border-radius:var(--radio);padding:1.6rem;box-shadow:var(--sombra)}
+.dif .num{font-family:var(--titulo);font-weight:800;font-size:2.5rem;line-height:1;color:var(--olivo-texto)}
+.dif h3{margin:.45rem 0 .5rem}
+.bloque-naranja{background:var(--naranja);border-block:3px solid var(--cafe)}
+.testimonios{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.testimonio{margin:0;background:var(--crema);border:2px solid var(--cafe);border-radius:var(--radio);padding:1.6rem;display:flex;flex-direction:column;gap:1rem;box-shadow:var(--sombra)}
+.testimonio blockquote{margin:0;font-size:1.08rem;font-weight:600}
 .testimonio figcaption{font-weight:800}
-.testimonio figcaption span{display:block;font-weight:600;font-size:.95rem;color:var(--olivo-texto)}
-.marcas{margin-top:3rem}
-.marcas h3{margin-bottom:1rem}
-.marcas ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}
-.marcas li{border:2px solid var(--cafe);border-radius:999px;padding:.55rem 1.2rem;font-family:var(--titulo);font-weight:700;font-size:1.15rem;background:var(--blanco)}
+.testimonio figcaption span{display:block;font-weight:600;font-size:.93rem;color:var(--olivo-texto)}
+.marcas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.marcas li{border:2px solid var(--cafe);border-radius:999px;padding:.5rem 1.15rem;font-family:var(--titulo);font-weight:700;font-size:1.12rem;background:var(--blanco)}
 
-/* Proceso */
-.pasos{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:paso}
-.paso{counter-increment:paso;position:relative;padding:1.75rem;border-radius:var(--radio);background:var(--cafe);color:var(--crema)}
-.paso::before{content:counter(paso);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--naranja);color:var(--cafe);font-family:var(--titulo);font-weight:800;font-size:1.6rem;margin-bottom:1rem}
-.paso h3{margin-bottom:.5rem}
-
-/* FAQ */
-.faq{max-width:820px}
-.faq details{border:2px solid var(--cafe);border-radius:18px;background:var(--blanco);margin-bottom:.9rem}
-.faq summary{cursor:pointer;list-style:none;padding:1.15rem 1.4rem;font-weight:800;font-size:1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+/* ===== Cómo pedir / FAQ ===== */
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:paso}
+.paso{counter-increment:paso;padding:1.6rem;border-radius:var(--radio);background:var(--cafe);color:var(--crema)}
+.paso::before{content:counter(paso);display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--naranja);color:var(--cafe);font-family:var(--titulo);font-weight:800;font-size:1.5rem;margin-bottom:.9rem}
+.paso h3{margin-bottom:.45rem}
+.paso a{color:var(--naranja);font-weight:800}
+.faq{max-width:840px}
+.faq details{border:2px solid var(--cafe);border-radius:18px;background:var(--blanco);margin-bottom:.8rem;transition:box-shadow .15s ease}
+.faq details[open]{box-shadow:var(--sombra)}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 1.3rem;font-weight:800;font-size:1.06rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:56px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--titulo);font-size:1.8rem;line-height:1;transition:transform .2s ease}
+.faq summary::after{content:"+";font-family:var(--titulo);font-size:1.8rem;line-height:1;transition:transform .2s ease;flex:none}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 1.4rem 1.3rem}
+.faq details p{padding:0 1.3rem 1.2rem}
 
-/* CTA final + formulario */
-.cta{background:var(--cafe);color:var(--crema)}
-.cta .contenedor{display:grid;gap:3rem;align-items:start}
-.cta h2 span{color:var(--naranja)}
-.cta-texto p{margin-top:1rem;font-size:1.15rem;max-width:30rem}
-.cta-datos{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
-.cta-datos li{display:flex;gap:.8rem;align-items:flex-start}
-.cta-datos svg{width:24px;height:24px;color:var(--naranja);flex:none;margin-top:2px}
-.cta-datos strong{display:block;color:var(--naranja);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
-.formulario{background:var(--crema);color:var(--cafe);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem);border:3px solid var(--naranja)}
-.formulario h3{margin-bottom:1.25rem;font-size:1.7rem}
-.campo{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1rem}
+/* ===== Contacto ===== */
+.contacto-rejilla{display:grid;gap:2rem;align-items:start}
+@media (min-width:900px){.contacto-rejilla{grid-template-columns:1fr 1fr}}
+.tarjeta-datos{background:var(--cafe);color:var(--crema);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem)}
+.datos{list-style:none;padding:0;margin:0;display:grid;gap:1.2rem}
+.datos li{display:flex;gap:.85rem;align-items:flex-start}
+.datos svg{width:26px;height:26px;color:var(--naranja);flex:none;margin-top:2px}
+.datos strong{display:block;color:var(--naranja);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.datos a{text-decoration:none}.datos a:hover{text-decoration:underline}
+.mapa{margin-top:1.5rem;border-radius:18px;border:2px dashed rgba(245,244,224,.5);min-height:180px;display:grid;place-items:center;text-align:center;padding:1rem;font-weight:700}
+.formulario{background:var(--blanco);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem);border:2px solid var(--cafe);box-shadow:var(--sombra)}
+.formulario h3{margin-bottom:1.1rem;font-size:1.65rem}
+.campo{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem}
 .campo label{font-weight:800}
-.campo input,.campo select,.campo textarea{font:inherit;color:var(--cafe);background:var(--blanco);border:2px solid var(--cafe);border-radius:12px;padding:.8rem .95rem;min-height:50px}
+.campo input,.campo select,.campo textarea{font:inherit;color:var(--cafe);background:var(--crema);border:2px solid var(--cafe);border-radius:12px;padding:.75rem .9rem;min-height:50px;width:100%}
 .campo textarea{min-height:110px;resize:vertical}
-.campo [aria-invalid="true"]{border-color:#B42318;background:#FFF5F4}
-.error{color:#B42318;font-weight:700;font-size:.92rem;min-height:1.2em}
-.aviso-form{font-size:.9rem;margin-top:.9rem}
+[aria-invalid="true"]{border-color:var(--rojo)!important;background:#FFF5F4!important}
+.error{color:var(--rojo);font-weight:700;font-size:.9rem;min-height:1.2em}
 .formulario .btn{width:100%}
-@media (min-width:900px){.cta .contenedor{grid-template-columns:1fr 1fr}}
+.aviso-form{font-size:.88rem;margin-top:.8rem}
 
-/* Pie */
-.pie{background:#1E0F05;color:var(--crema);padding-block:3rem 2rem;font-size:.98rem}
-.pie-rejilla{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.pie h3{font-size:1.15rem;margin-bottom:.8rem;color:var(--naranja)}
+
+/* ===== Espacios para fotos ===== */
+.foto{position:relative;overflow:hidden;background:var(--naranja-suave);background-image:repeating-linear-gradient(-45deg,rgba(252,141,12,.18) 0 14px,transparent 14px 28px);border:3px solid var(--cafe);display:grid;place-items:center;isolation:isolate}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.foto-hueco{display:flex;flex-direction:column;align-items:center;gap:.35rem;text-align:center;padding:.75rem;font-weight:800;font-size:.82rem;line-height:1.25;color:var(--cafe);max-width:90%}
+.foto-hueco svg{width:34px;height:34px;opacity:.75}
+.foto.con-foto .foto-hueco{display:none}
+.f-arco{border-radius:999px 999px 28px 28px}
+.f-circulo{border-radius:50%;aspect-ratio:1}
+.f-mancha{border-radius:58% 42% 51% 49%/45% 55% 45% 55%}
+.f-redondo{border-radius:26px}
+.f-hoja{border-radius:60px 8px 60px 8px}
+.sombra{box-shadow:var(--sombra)}
+
+/* Decoración */
+.deco{position:absolute;pointer-events:none;z-index:0}
+.huella{width:48px;height:48px;color:var(--cafe);opacity:.08}
+.huella.naranja{color:var(--naranja);opacity:.35}
+.relativo{position:relative;overflow:hidden}
+.relativo > .contenedor{position:relative;z-index:1}
+.onda{display:block;width:100%;height:clamp(28px,5vw,64px)}
+.puntos{background-image:radial-gradient(rgba(45,23,9,.12) 1.6px,transparent 1.7px);background-size:22px 22px}
+.estrella{display:grid;place-items:center;text-align:center;width:128px;height:128px;font-family:var(--titulo);font-weight:800;line-height:1;color:var(--cafe);font-size:1.05rem;position:relative}
+.estrella svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.estrella span{position:relative;transform:rotate(-8deg)}
+.sticker{display:inline-block;background:var(--crema);border:3px solid var(--cafe);border-radius:16px;padding:.5rem .85rem;font-weight:800;box-shadow:4px 4px 0 var(--cafe);transform:rotate(-4deg)}
+.subrayado{background:linear-gradient(transparent 62%,var(--naranja) 62% 90%,transparent 90%)}
+
+/* Hero collage */
+.collage{position:relative;width:100%;max-width:540px;aspect-ratio:1/1;justify-self:center}
+.collage .c1{position:absolute;left:8%;top:4%;width:62%;height:86%}
+.collage .c2{position:absolute;right:0;top:12%;width:36%}
+.collage .c3{position:absolute;right:4%;bottom:2%;width:40%;height:40%}
+.collage .logo-sticker{position:absolute;left:-2%;bottom:6%;width:44%;transform:rotate(-8deg);filter:drop-shadow(4px 5px 0 rgba(45,23,9,.4));z-index:3}
+.collage .estrella{position:absolute;right:30%;top:-4%;z-index:3}
+.collage .c1,.collage .c2,.collage .c3{z-index:2}
+
+/* Conoce la tienda */
+.split{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr}.split.invertido > :first-child{order:2}}
+.mosaico{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:180px 180px;gap:.9rem}
+.mosaico .m1{grid-row:1/3}
+.mosaico .foto,.galeria .foto{height:100%;aspect-ratio:auto}
+.lista-check{list-style:none;padding:0;margin:1.4rem 0;display:grid;gap:.7rem}
+.lista-check li{display:flex;gap:.6rem;align-items:flex-start;font-weight:700}
+.lista-check svg{width:24px;height:24px;flex:none;color:var(--blanco);background:var(--olivo-texto);border-radius:50%;padding:3px}
+.texto-grande{font-size:1.12rem;margin-top:1rem}
+
+/* Categorías con foto */
+.cat .cat-foto{width:72px;height:72px;border-width:2px}
+.cat .cat-foto .foto-hueco{padding:0}
+.cat .cat-foto .foto-hueco svg{width:30px;height:30px;opacity:1}
+
+/* Promo */
+.promo{background:var(--cafe);color:var(--crema);border-radius:32px;padding:clamp(1.75rem,4vw,3rem);display:grid;gap:2rem;align-items:center;position:relative;overflow:hidden}
+.promo h2{color:var(--crema)}
+.promo h2 span{color:var(--naranja)}
+.promo p{font-size:1.12rem;margin:1rem 0 1.5rem;max-width:30rem}
+.promo .foto{height:300px;border-color:var(--naranja)}
+.promo .estrella{position:absolute;right:1.25rem;top:1.25rem;z-index:3}
+@media (min-width:900px){.promo{grid-template-columns:1.1fr .9fr}}
+
+/* Galería */
+.galeria{display:grid;gap:.9rem;grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+.galeria .g-alta{grid-row:span 2}
+@media (min-width:760px){.galeria{grid-template-columns:repeat(4,1fr);grid-auto-rows:200px}.galeria .g-ancha{grid-column:span 2}}
+
+/* Tienda: cabecera con fotos */
+.tienda-cab{display:grid;gap:1.5rem;align-items:center}
+.tienda-fotos{display:flex;gap:.8rem;justify-content:flex-start}
+.tienda-fotos .foto{width:clamp(84px,12vw,130px)}
+.tienda-fotos .foto:nth-child(2){transform:translateY(14px)}
+@media (min-width:900px){.tienda-cab{grid-template-columns:1fr auto}}
+
+/* Testimonios con foto */
+.testimonio .persona{display:flex;gap:.8rem;align-items:center}
+.testimonio .persona .foto{width:58px;flex:none;border-width:2px}
+.testimonio .persona .foto-hueco svg{width:22px;height:22px}
+.estrellas{color:var(--cafe);letter-spacing:2px;font-size:1.1rem}
+
+/* Iconos en diferenciadores */
+.dif .dif-icono{width:56px;height:56px;border-radius:16px;background:var(--naranja);border:2px solid var(--cafe);display:grid;place-items:center;margin-bottom:.9rem}
+.dif .dif-icono svg{width:30px;height:30px}
+.dif:nth-child(2) .dif-icono{background:var(--olivo-suave)}
+.dif:nth-child(4) .dif-icono{background:var(--olivo-suave)}
+
+/* FAQ con foto */
+.faq-split{display:grid;gap:2rem;align-items:start}
+@media (min-width:900px){.faq-split{grid-template-columns:1.5fr 1fr}}
+.faq-lado{position:sticky;top:calc(var(--alto-enc) + 1.5rem);display:grid;gap:1rem}
+.faq-lado .foto{height:340px}
+.ayuda-caja{background:var(--naranja);border:2px solid var(--cafe);border-radius:22px;padding:1.3rem;box-shadow:var(--sombra)}
+.ayuda-caja strong{font-family:var(--titulo);font-size:1.35rem;display:block;margin-bottom:.3rem}
+
+.historia-foto{height:clamp(340px,40vw,480px);max-width:440px;margin-inline:auto!important}
+.contacto-foto{height:220px;margin-bottom:1.5rem;border-color:var(--naranja)}
+@media (max-width:599px){
+  .collage .estrella{width:96px;height:96px;font-size:.85rem;right:26%}
+  .mosaico{grid-template-rows:140px 140px}
+  .promo .estrella{width:96px;height:96px;font-size:.85rem;top:auto;bottom:1rem;right:1rem}
+  .faq-lado{position:static}
+}
+
+/* ===== Pie ===== */
+.pie{background:var(--cafe-2);color:var(--crema);padding-block:3rem 2rem;font-size:.97rem}
+.pie-rejilla{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pie h3{font-size:1.1rem;margin-bottom:.75rem;color:var(--naranja)}
 .pie ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
 .pie a{text-decoration:none}.pie a:hover{color:var(--naranja);text-decoration:underline}
-.pie-legal{border-top:1px solid rgba(245,244,224,.2);margin-top:2.5rem;padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.9rem}
+.pie-legal{border-top:1px solid rgba(245,244,224,.2);margin-top:2.25rem;padding-top:1.4rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.88rem}
+
+/* ===== Carrito ===== */
+.fondo{position:fixed;inset:0;background:rgba(30,15,5,.55);z-index:80;opacity:0;pointer-events:none;transition:opacity .2s}
+.carrito{position:fixed;top:0;right:0;height:100%;height:100dvh;width:min(440px,100%);background:var(--crema);z-index:90;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s ease;border-left:3px solid var(--cafe);visibility:hidden}
+.carrito-abierto .carrito{transform:none;visibility:visible}
+.carrito-abierto .fondo{opacity:1;pointer-events:auto}
+body.carrito-abierto{overflow:hidden}
+.carrito-cab{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;background:var(--cafe);color:var(--crema)}
+.carrito-cab h2{font-size:1.55rem}
+.cerrar{width:44px;height:44px;border-radius:12px;border:2px solid var(--crema);background:none;color:var(--crema);font-size:1.5rem;cursor:pointer}
+.carrito-cuerpo{flex:1;overflow-y:auto;padding:.5rem 1.25rem 1rem}
+.linea{display:grid;grid-template-columns:1fr auto;gap:.3rem .75rem;padding:.85rem 0;border-bottom:1px dashed rgba(45,23,9,.35)}
+.linea-nombre{font-weight:800;line-height:1.3}
+.linea-op{font-size:.88rem}
+.linea-total{font-weight:800;text-align:right}
+.linea-acc{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
+.quitar{background:none;border:0;color:var(--rojo);font-weight:700;text-decoration:underline;cursor:pointer;min-height:40px}
+.vacio{text-align:center;padding:2.5rem 1rem;font-weight:700;display:grid;gap:1rem;justify-items:center}
+.carrito-pie{border-top:3px solid var(--cafe);padding:1rem 1.25rem calc(1.1rem + env(safe-area-inset-bottom));background:var(--blanco);display:grid;gap:.7rem}
+.total{display:flex;justify-content:space-between;font-family:var(--titulo);font-weight:800;font-size:1.45rem}
+.entrega{display:flex;gap:.5rem;border:0;padding:0;margin:0}
+.entrega legend{font-weight:800;margin-bottom:.3rem;padding:0}
+.entrega label{flex:1;display:flex;gap:.45rem;align-items:center;border:2px solid var(--cafe);border-radius:12px;padding:.45rem .7rem;font-weight:700;cursor:pointer;min-height:46px;font-size:.95rem}
+.entrega label:has(input:checked){background:var(--naranja-suave)}
+.entrega input{accent-color:var(--cafe);width:20px;height:20px;margin:0;flex:none}
+.carrito-pie input:not([type=radio]){font:inherit;border:2px solid var(--cafe);border-radius:10px;padding:.55rem .8rem;min-height:46px;width:100%;color:var(--cafe);background:var(--crema)}
+.carrito-pie .btn{width:100%}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:calc(var(--alto-barra) + 1.25rem);transform:translate(-50%,160%);max-width:calc(100% - 2rem);text-align:center;background:var(--cafe);color:var(--crema);padding:.75rem 1.15rem;border-radius:999px;font-weight:800;z-index:95;transition:transform .25s ease;box-shadow:4px 4px 0 var(--naranja)}
+.toast.ver{transform:translate(-50%,0);visibility:visible}
+.toast button{background:none;border:0;color:var(--naranja);font-weight:800;text-decoration:underline;cursor:pointer;margin-left:.5rem}
 
 /* WhatsApp flotante */
-.wa-flotante{position:fixed;right:1rem;bottom:1rem;z-index:60;width:60px;height:60px;border-radius:50%;background:#1F8F4A;color:#fff;display:grid;place-items:center;border:3px solid var(--cafe);box-shadow:4px 4px 0 var(--cafe)}
+.wa-flotante{position:fixed;right:1rem;bottom:calc(var(--alto-barra) + 1rem);z-index:55;width:58px;height:58px;border-radius:50%;background:#1F8F4A;color:#fff;display:grid;place-items:center;border:3px solid var(--cafe);box-shadow:4px 4px 0 var(--cafe)}
 .wa-flotante svg{width:30px;height:30px}
 
-/* Animaciones al hacer scroll */
-.revelar{opacity:0;transform:translateY(24px);transition:opacity .6s ease, transform .6s ease}
+/* Animación al hacer scroll */
+.revelar{opacity:0;transform:translateY(20px);transition:opacity .55s ease, transform .55s ease}
 .revelar.visible{opacity:1;transform:none}
+.no-js .revelar{opacity:1;transform:none}
+.no-js .panel[hidden]{display:block}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .revelar{opacity:1;transform:none;transition:none}
-  .btn,.tarjeta{transition:none}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revelar{opacity:1;transform:none}
 }
-.no-js .revelar{opacity:1;transform:none}
 </style>
 </head>
 <body class="no-js">
-<a class="saltar" href="#contenido">Saltar al contenido</a>
+<a class="saltar" href="#principal">Saltar al contenido</a>
 
-<!-- Íconos reutilizables -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z M12 12.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4Z"/></symbol>
   <symbol id="i-reloj" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M12 7v5l3.5 2"/></symbol>
   <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h3.5l1.7 4.5-2.3 1.6a11 11 0 0 0 7 7l1.6-2.3L21 15.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-carrito" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11h10.8L20.5 8H6.3 M9 20a1 1 0 1 0 0-.01 M17 20a1 1 0 1 0 0-.01"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 11l9-7 9 7 M5 9.5V20h14V9.5 M10 20v-5h4v5"/></symbol>
+  <symbol id="i-tienda" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 9l1.5-5h13L20 9 M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0 M5 11v9h14v-9 M10 20v-5h4v5"/></symbol>
+  <symbol id="i-huella" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6" cy="9" rx="2" ry="2.6"/><ellipse cx="10" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9" rx="2" ry="2.6"/><path d="M12 11c-3 0-6 4-6 6.5 0 2 1.5 3 3 3 1.2 0 2-.6 3-.6s1.8.6 3 .6c1.5 0 3-1 3-3 0-2.5-3-6.5-6-6.5Z"/></g></symbol>
+  <symbol id="i-ayuda" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7 M12 17h.01"/></symbol>
+  <symbol id="i-sobre" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3Z M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-lupa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z M20 20l-4-4"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 7h3l1.5-2h7L17 7h3v12H4Z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/></symbol>
+  <symbol id="i-hueso" viewBox="0 0 24 24"><path fill="currentColor" d="M6.5 4a2.5 2.5 0 0 0-2.2 3.7A2.5 2.5 0 0 0 6 12c.9 0 1.6-.4 2.1-1.1l5 5c-.7.5-1.1 1.2-1.1 2.1a2.5 2.5 0 0 0 4.3 1.7A2.5 2.5 0 1 0 20 16.3a2.5 2.5 0 0 0-3.9.8l-5-5A2.5 2.5 0 1 0 7.7 4.3 2.5 2.5 0 0 0 6.5 4Z"/></symbol>
+  <symbol id="i-corazon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M17.5 6.5h.01"/></symbol>
+  <symbol id="i-estrella" viewBox="0 0 100 100"><polygon fill="#FC8D0C" stroke="#2D1709" stroke-width="3" stroke-linejoin="round" points="50,3 59,22 79,13 76,35 97,40 81,55 93,73 71,74 68,96 50,84 32,96 29,74 7,73 19,55 3,40 24,35 21,13 41,22"/></symbol>
   <symbol id="c-alimento" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 11h18a9 9 0 0 1-18 0Z M8 7c0-2 2-2 2-4 M14 7c0-2 2-2 2-4"/></symbol>
   <symbol id="c-premios" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9a2.5 2.5 0 1 1 3-3h6a2.5 2.5 0 1 1 3 3v6a2.5 2.5 0 1 1-3 3H9a2.5 2.5 0 1 1-3-3Z"/></symbol>
   <symbol id="c-arena" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 10h18l-2 9H5Z M8 10l2-4 M14 10l1-3"/></symbol>
@@ -311,233 +459,387 @@ body.carrito-abierto{overflow:hidden}
   <symbol id="c-camas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 11l9-7 9 7v9H3Z M9 20v-5h6v5"/></symbol>
   <symbol id="c-platos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 13h18 M5 13c0 3 3 6 7 6s7-3 7-6 M8 9h8"/></symbol>
   <symbol id="c-juguetes" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M4 9c5 1 9 5 10 11 M20 15c-5-1-9-5-10-11"/></symbol>
-  <symbol id="i-carrito" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11h10.8L20.5 8H6.3 M9 20a1 1 0 1 0 0-.01 M17 20a1 1 0 1 0 0-.01"/></symbol>
 </svg>
 
 <header class="encabezado">
   <div class="contenedor">
-    <a href="#inicio" class="logo" aria-label="Esta Perrón, ir al inicio">
+    <a href="#inicio" class="logo" data-ir="inicio" aria-label="Esta Perrón, ir al inicio">
       <img src="esta-perron-logo.webp" alt="Esta Perrón, alimento para mascotas" width="480" height="300">
     </a>
-    <div class="acciones-enc">
-    <button class="btn-carrito" type="button" aria-label="Abrir carrito, 0 productos" aria-controls="carrito" aria-expanded="false">
-      <svg aria-hidden="true"><use href="#i-carrito"/></svg><span class="contador" hidden>0</span>
-    </button>
-    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
-      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    </div>
-    <nav id="menu" class="menu" aria-label="Principal">
-      <a href="#tienda">Tienda</a>
-      <a href="#por-que">Por qué nosotros</a>
-      <a href="#como-pedir">Cómo pedir</a>
-      <a href="#preguntas">Preguntas</a>
-      <a href="#contacto">Contacto</a>
-      <a class="btn btn-primario" href="#" data-whatsapp="Hola Esta Perrón, quiero hacer un pedido">
-        <svg aria-hidden="true"><use href="#i-wa"/></svg>Pide por WhatsApp
-      </a>
+    <nav class="pestanas" aria-label="Secciones">
+      <a class="pestana" href="#inicio" data-ir="inicio">Inicio</a>
+      <a class="pestana" href="#tienda" data-ir="tienda">Tienda</a>
+      <a class="pestana" href="#nosotros" data-ir="nosotros">Nosotros</a>
+      <a class="pestana" href="#como-pedir" data-ir="como-pedir">Cómo pedir</a>
+      <a class="pestana" href="#contacto" data-ir="contacto">Contacto</a>
     </nav>
+    <div class="acciones-enc">
+      <a class="btn btn-primario btn-wa-enc" href="#" data-whatsapp="Hola Esta Perrón, quiero hacer un pedido"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="btn-carrito" type="button" aria-controls="carrito" aria-expanded="false" aria-label="Abrir carrito, 0 productos">
+        <svg aria-hidden="true"><use href="#i-carrito"/></svg><span class="contador" hidden>0</span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="contenido">
+<main id="principal">
 
-  <section class="hero" id="inicio" aria-labelledby="titulo-hero">
-    <div class="contenedor">
-      <div class="revelar">
-        <span class="etiqueta">Tienda de mascotas en [TU COLONIA / CIUDAD]</span>
-        <h1 id="titulo-hero">La croqueta de tu mascota, <span>por kilo o por bulto</span>, sin salir de tu barrio.</h1>
-        <p class="hero-sub">Compra solo lo que necesitas o ahorra con el costal completo. Además, antipulgas, collares, camas y premios en un mismo lugar.</p>
-        <div class="hero-acciones">
-          <a class="btn btn-primario" href="#" data-whatsapp="Hola Esta Perrón, quiero cotizar alimento para mi mascota">
-            <svg aria-hidden="true"><use href="#i-wa"/></svg>Cotiza por WhatsApp
-          </a>
-          <a class="btn btn-secundario" href="#tienda">Ver productos y precios</a>
+  <!-- ================= INICIO ================= -->
+  <div class="panel" id="panel-inicio" data-panel="inicio" tabindex="-1" aria-labelledby="titulo-hero">
+    <section class="hero relativo puntos"><svg class="deco huella " style="left:3%;top:12%;transform:rotate(-20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="left:44%;bottom:6%;transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="right:2%;bottom:30%;transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg>
+      <div class="contenedor">
+        <div class="revelar">
+          <span class="etiqueta">Tienda de mascotas en [TU COLONIA / CIUDAD]</span>
+          <h1 id="titulo-hero">La croqueta de tu mascota, <span>por kilo o por bulto</span>, sin salir de tu barrio.</h1>
+          <p class="hero-sub">Compra solo lo que necesitas o ahorra con el costal completo. Arma tu pedido en línea y te lo confirmamos por WhatsApp.</p>
+          <div class="hero-acciones">
+            <a class="btn btn-primario" href="#tienda" data-ir="tienda"><svg aria-hidden="true"><use href="#i-tienda"/></svg>Ver productos y precios</a>
+            <a class="btn btn-secundario" href="#como-pedir" data-ir="como-pedir">¿Cómo pido?</a>
+          </div>
+          <ul class="hero-datos">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Venta a granel</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Marcas originales</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pedidos por WhatsApp</li>
+          </ul>
+          <p style="margin-top:1.5rem"><span class="sticker">+120 productos con precio en línea</span></p>
         </div>
-        <ul class="hero-datos">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Venta a granel</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Marcas originales</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Te asesoramos en tienda</li>
-        </ul>
+        <div class="collage revelar">
+          <figure class="foto f-arco c1 sombra" style="margin:0"><img src="img/fotos/portada-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto principal: tu mascota o tu tienda<br><small style="font-weight:600">img/fotos/portada-1.webp</small></figcaption></figure>
+          <figure class="foto f-circulo c2 sombra" style="margin:0"><img src="img/fotos/portada-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 2<br><small style="font-weight:600">img/fotos/portada-2.webp</small></figcaption></figure>
+          <figure class="foto f-hoja c3 sombra" style="margin:0"><img src="img/fotos/portada-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 3<br><small style="font-weight:600">img/fotos/portada-3.webp</small></figcaption></figure>
+          <img class="logo-sticker" src="esta-perron-logo.webp" alt="" width="480" height="300">
+          <div class="estrella" aria-hidden="true"><svg><use href="#i-estrella"/></svg><span>¡A<br>granel!</span></div>
+        </div>
       </div>
-      <div class="hero-visual revelar" aria-hidden="true">
-        <div class="hero-mancha"></div>
-        <img class="hero-logo" src="esta-perron-logo.webp" alt="" width="480" height="300">
-        <div class="hero-chip chip-1"><strong>+170</strong>productos en tienda</div>
-        <div class="hero-chip chip-2"><strong>A granel</strong>o costal completo</div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <div class="franja" aria-label="Marcas destacadas">
-    <ul>
-      <li>Pedigree</li><li>Dog Chow</li><li>Ganador</li><li>Nupec</li><li>Whiskas</li><li>Cat Chow</li><li>Nexgard</li>
-    </ul>
+<svg class="onda" style="margin-bottom:-1px;background:var(--crema)" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#2D1709" d="M0 60V30C120 10 240 0 360 12s240 40 360 36 240-36 360-40 240 20 360 30v22Z"/></svg>
+    <div class="franja" aria-label="Marcas que manejamos">
+      <div class="franja-pista" aria-hidden="true">
+        <span>Pedigree</span><span>Dog Chow</span><span>Ganador</span><span>Nupec</span><span>Nucan</span><span>Minino</span><span>Cat Chow</span><span>Whiskas</span><span>Nexgard</span><span>Endogard</span>
+        <span>Pedigree</span><span>Dog Chow</span><span>Ganador</span><span>Nupec</span><span>Nucan</span><span>Minino</span><span>Cat Chow</span><span>Whiskas</span><span>Nexgard</span><span>Endogard</span>
+      </div>
+      <p class="sr">Pedigree, Dog Chow, Ganador, Nupec, Nucan, Minino, Cat Chow, Whiskas, Nexgard y Endogard.</p>
+    </div>
+    <svg class="onda" style="margin-top:-1px" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#2D1709" d="M0 0v30c120 20 240 30 360 18S600 8 720 12s240 36 360 40 240-20 360-30V0Z"/></svg>
+
+    <section class="seccion relativo" aria-labelledby="titulo-conoce">
+      <svg class="deco huella naranja" style="right:4%;top:8%;transform:rotate(20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="left:2%;bottom:10%;transform:rotate(-10deg)" aria-hidden="true"><use href="#i-huella"/></svg>
+      <div class="contenedor split">
+        <div class="mosaico revelar">
+          <figure class="foto f-redondo m1 sombra" style="margin:0"><img src="img/fotos/tienda-fachada.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Fachada de tu tienda<br><small style="font-weight:600">img/fotos/tienda-fachada.webp</small></figcaption></figure>
+          <figure class="foto f-hoja" style="margin:0"><img src="img/fotos/tienda-anaquel.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Anaqueles o mostrador<br><small style="font-weight:600">img/fotos/tienda-anaquel.webp</small></figcaption></figure>
+          <figure class="foto f-mancha" style="margin:0"><img src="img/fotos/tienda-granel.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Croquetas a granel<br><small style="font-weight:600">img/fotos/tienda-granel.webp</small></figcaption></figure>
+        </div>
+        <div class="revelar">
+          <span class="etiqueta">Conoce la tienda</span>
+          <h2 id="titulo-conoce">Tu tienda de mascotas <span class="subrayado">de confianza</span></h2>
+          <p class="texto-grande">[Cuéntale a tus clientes quién eres: desde cuándo abriste, en qué colonia estás y por qué te gustan los animales.]</p>
+          <ul class="lista-check">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Croqueta por kilo para probar antes de comprar el bulto</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Antipulgas por peso: te decimos cuál le toca</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Collares, ropa, camas y juguetes en un mismo lugar</li>
+          </ul>
+          <a class="btn btn-primario" href="#nosotros" data-ir="nosotros">Más sobre nosotros</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion puntos" aria-labelledby="titulo-cats" style="padding-top:clamp(3rem,6vw,4.5rem)">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Categorías</span><h2 id="titulo-cats">¿Qué necesita hoy?</h2></div>
+          <a class="enlace-flecha" href="#tienda" data-ir="tienda">Ver toda la tienda →</a>
+        </div>
+        <div class="categorias revelar" id="lista-categorias"></div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-top" style="padding-top:0">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Favoritos</span><h2 id="titulo-top">Los más pedidos</h2></div>
+          <p>Lo que más se llevan nuestros clientes. Agrégalo directo a tu carrito.</p>
+        </div>
+        <div class="productos" id="destacados"></div>
+      </div>
+    </section>
+
+    <section class="seccion" style="padding-top:0" aria-labelledby="titulo-promo">
+      <div class="contenedor">
+        <div class="promo revelar">
+          <div class="estrella" aria-hidden="true"><svg><use href="#i-estrella"/></svg><span>Precio<br>perrón</span></div>
+          <div>
+            <span class="etiqueta" style="background:var(--naranja);color:var(--cafe)">Promoción del mes</span>
+            <h2 id="titulo-promo">[NOMBRE DE LA PROMO] <span>[DESCUENTO]</span></h2>
+            <p>[Describe tu promoción: por ejemplo, un regalo al comprar un bulto o un descuento en antipulgas. Vigencia: hasta el [FECHA].]</p>
+            <a class="btn btn-primario" href="#" data-whatsapp="Hola Esta Perrón, me interesa la promoción del mes"><svg aria-hidden="true"><use href="#i-wa"/></svg>Aprovechar promoción</a>
+          </div>
+          <figure class="foto f-mancha" style="margin:0"><img src="img/fotos/promo.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto del producto en promoción<br><small style="font-weight:600">img/fotos/promo.webp</small></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion relativo" style="padding-top:0" aria-labelledby="titulo-galeria">
+      <svg class="deco huella naranja" style="left:2%;top:0;transform:rotate(-15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="right:3%;bottom:4%;transform:rotate(30deg)" aria-hidden="true"><use href="#i-huella"/></svg>
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Clientes perrones</span><h2 id="titulo-galeria">Los consentidos de la casa</h2></div>
+          <p>Mándanos la foto de tu mascota con su compra y aparece aquí. <a class="enlace-flecha" href="[URL INSTAGRAM]">Síguenos en Instagram</a></p>
+        </div>
+        <div class="galeria revelar">
+          <figure class="foto f-redondo g-alta" style="margin:0"><img src="img/galeria/cliente-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 1<br><small style="font-weight:600">img/galeria/cliente-1.webp</small></figcaption></figure>
+          <figure class="foto f-redondo g-ancha" style="margin:0"><img src="img/galeria/cliente-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 2<br><small style="font-weight:600">img/galeria/cliente-2.webp</small></figcaption></figure>
+          <figure class="foto f-mancha" style="margin:0"><img src="img/galeria/cliente-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 3<br><small style="font-weight:600">img/galeria/cliente-3.webp</small></figcaption></figure>
+          <figure class="foto f-hoja" style="margin:0"><img src="img/galeria/cliente-4.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 4<br><small style="font-weight:600">img/galeria/cliente-4.webp</small></figcaption></figure>
+          <figure class="foto f-redondo g-alta" style="margin:0"><img src="img/galeria/cliente-5.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 5<br><small style="font-weight:600">img/galeria/cliente-5.webp</small></figcaption></figure>
+          <figure class="foto f-redondo g-ancha" style="margin:0"><img src="img/galeria/cliente-6.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 6<br><small style="font-weight:600">img/galeria/cliente-6.webp</small></figcaption></figure>
+          <figure class="foto f-redondo" style="margin:0"><img src="img/galeria/cliente-7.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 7<br><small style="font-weight:600">img/galeria/cliente-7.webp</small></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" style="padding-top:0" aria-labelledby="titulo-banda">
+      <div class="contenedor">
+        <div class="banda-pasos revelar">
+          <h2 id="titulo-banda">Pedir es <span>así de fácil</span></h2>
+          <ol>
+            <li>Agrega tus productos al carrito.</li>
+            <li>Envía tu pedido por WhatsApp.</li>
+            <li>Te confirmamos y pasas por él.</li>
+          </ol>
+          <a class="btn btn-primario" href="#tienda" data-ir="tienda">Empezar pedido</a>
+        </div>
+      </div>
+    </section>
   </div>
 
-  <section class="seccion" id="tienda" aria-labelledby="titulo-tienda">
-    <div class="contenedor">
-      <div class="encabezado-seccion revelar">
-        <div><span class="etiqueta">Tienda</span><h2 id="titulo-tienda">Arma tu pedido</h2></div>
-        <p>Elige la presentación, agrega al carrito y envíanos tu pedido por WhatsApp. Te confirmamos existencia y total.</p>
-      </div>
-      <div class="tienda-filtros" role="search">
-        <div class="chips" role="group" aria-label="Filtrar por mascota">
-          <button class="chip" type="button" data-mascota="" aria-pressed="true">Todos</button>
-          <button class="chip" type="button" data-mascota="Perro" aria-pressed="false">Perro</button>
-          <button class="chip" type="button" data-mascota="Gato" aria-pressed="false">Gato</button>
-          <button class="chip" type="button" data-mascota="Peces y tortugas" aria-pressed="false">Peces y tortugas</button>
-        </div>
-        <div class="filtro-campo">
-          <label for="filtro-cat" class="sr">Categoría</label>
-          <select id="filtro-cat"><option value="">Todas las categorías</option></select>
-        </div>
-        <div class="filtro-campo">
-          <label for="buscar" class="sr">Buscar producto</label>
-          <input id="buscar" type="search" placeholder="Buscar: Ganador, Nexgard, suéter…" autocomplete="off">
+  <!-- ================= TIENDA ================= -->
+  <div class="panel" id="panel-tienda" data-panel="tienda" tabindex="-1" aria-labelledby="titulo-tienda" hidden>
+    <section class="seccion" style="padding-top:2.5rem">
+      <div class="contenedor">
+        <div class="tienda-cab" style="margin-bottom:2rem">
+          <div><span class="etiqueta">Tienda</span><h2 id="titulo-tienda">Arma tu pedido</h2><p class="texto-grande" style="max-width:34rem">Elige presentación y cantidad, agrega al carrito y envíanos tu pedido por WhatsApp.</p></div>
+          <div class="tienda-fotos" aria-hidden="true">
+            <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-perro.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Perro<br><small style="font-weight:600">img/fotos/tienda-perro.webp</small></figcaption></figure>
+            <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-gato.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Gato<br><small style="font-weight:600">img/fotos/tienda-gato.webp</small></figcaption></figure>
+            <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-peces.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Peces<br><small style="font-weight:600">img/fotos/tienda-peces.webp</small></figcaption></figure>
+          </div>
         </div>
       </div>
-      <p class="resultados" id="resultados" aria-live="polite"></p>
-      <div class="productos" id="productos"></div>
-      <div class="ver-mas"><button class="btn btn-secundario" type="button" id="ver-mas">Ver más productos</button></div>
-      <p class="nota-precios">Precios en pesos mexicanos, sujetos a cambio y a existencia. La venta por kilo se despacha en múltiplos de medio kilo.</p>
-      <noscript><p>Activa JavaScript para ver el catálogo o escríbenos por WhatsApp.</p></noscript>
-    </div>
-  </section>
+      <div class="tienda-barra">
+        <div class="contenedor tienda-filtros" role="search">
+          <div class="chips" role="group" aria-label="Filtrar por mascota">
+            <button class="chip" type="button" data-mascota="" aria-pressed="true">Todos</button>
+            <button class="chip" type="button" data-mascota="Perro" aria-pressed="false">Perro</button>
+            <button class="chip" type="button" data-mascota="Gato" aria-pressed="false">Gato</button>
+            <button class="chip" type="button" data-mascota="Peces y tortugas" aria-pressed="false">Peces y tortugas</button>
+          </div>
+          <div class="campos">
+            <div class="buscar">
+              <label for="buscar" class="sr">Buscar producto</label>
+              <svg aria-hidden="true"><use href="#i-lupa"/></svg>
+              <input id="buscar" type="search" placeholder="Buscar: Ganador, Nexgard, suéter…" autocomplete="off">
+            </div>
+            <div>
+              <label for="filtro-cat" class="sr">Categoría</label>
+              <select id="filtro-cat"><option value="">Todas las categorías</option></select>
+            </div>
+            <div>
+              <label for="orden" class="sr">Ordenar</label>
+              <select id="orden">
+                <option value="">Más pedidos primero</option>
+                <option value="asc">Precio: menor a mayor</option>
+                <option value="desc">Precio: mayor a menor</option>
+                <option value="az">Nombre: A–Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contenedor">
+        <div class="resultados"><span id="resultados" aria-live="polite"></span><button class="limpiar" type="button" id="limpiar" hidden>Quitar filtros</button></div>
+        <div class="productos" id="productos"></div>
+        <div class="ver-mas"><button class="btn btn-secundario" type="button" id="ver-mas">Ver más productos</button></div>
+        <p class="nota">Precios en pesos mexicanos, sujetos a cambio y a existencia. La venta por kilo se despacha en múltiplos de medio kilo.</p>
+        <noscript><p>Activa JavaScript para ver el catálogo o escríbenos por WhatsApp.</p></noscript>
+      </div>
+    </section>
+  </div>
 
-  <section class="seccion diferenciadores" id="por-que" aria-labelledby="titulo-porque">
-    <div class="contenedor">
-      <div class="encabezado-seccion revelar">
-        <div><span class="etiqueta">Por qué Esta Perrón</span><h2 id="titulo-porque">Comprar para tu mascota, sin complicarte</h2></div>
+  <!-- ================= NOSOTROS ================= -->
+  <div class="panel" id="panel-nosotros" data-panel="nosotros" tabindex="-1" aria-labelledby="titulo-nosotros" hidden>
+    <section class="seccion relativo puntos" aria-labelledby="titulo-historia">
+      <svg class="deco huella naranja" style="right:5%;top:10%;transform:rotate(18deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="left:40%;bottom:6%;transform:rotate(-12deg)" aria-hidden="true"><use href="#i-huella"/></svg>
+      <div class="contenedor split invertido">
+        <div class="revelar" style="position:relative">
+          <figure class="foto f-arco sombra historia-foto" style="margin:0"><img src="img/fotos/equipo.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto tuya o de tu equipo en la tienda<br><small style="font-weight:600">img/fotos/equipo.webp</small></figcaption></figure>
+          <span class="sticker" style="position:absolute;left:-.5rem;bottom:1.5rem;z-index:3">Desde [AÑO]</span>
+        </div>
+        <div class="revelar">
+          <span class="etiqueta">Nuestra historia</span>
+          <h2 id="titulo-historia">Hecho por amantes de los animales</h2>
+          <p class="texto-grande">[Escribe aquí tu historia: cómo empezó Esta Perrón, quién atiende y qué te hace diferente.]</p>
+          <p class="texto-grande">[Puedes contar de tus propias mascotas: a los clientes les encanta conocerlas.]</p>
+        </div>
       </div>
-      <div class="dif-rejilla">
-        <div class="dif revelar"><div class="num">01</div><h3>Pagas solo lo que necesitas</h3><p>Vendemos croqueta por kilo. Ideal para probar una marca nueva o cuando el bulto no cabe en la quincena.</p></div>
-        <div class="dif revelar"><div class="num">02</div><h3>Ahorras con el costal</h3><p>Si ya sabes cuál le gusta, llévate el bulto completo a mejor precio por kilo.</p></div>
-        <div class="dif revelar"><div class="num">03</div><h3>Marcas que ya conoces</h3><p>Pedigree, Nupec, Ganador, Whiskas, Cat Chow, Nexgard y más, en presentaciones originales.</p></div>
-        <div class="dif revelar"><div class="num">04</div><h3>Te orientamos de verdad</h3><p>Te ayudamos a elegir alimento por edad y tamaño, y antipulgas según el peso de tu mascota.</p></div>
+    </section>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Por qué Esta Perrón</span><h2 id="titulo-nosotros">Comprar para tu mascota, sin complicarte</h2></div>
+          <p>Somos la tienda de mascotas de tu barrio: precios claros, marcas que conoces y alguien que te orienta.</p>
+        </div>
+        <div class="dif-rejilla">
+          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#i-hueso"/></svg></div><div class="num">01</div><h3>Pagas solo lo que necesitas</h3><p>Vendemos croqueta por kilo. Ideal para probar una marca nueva o cuando el bulto no cabe en la quincena.</p></div>
+          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#c-alimento"/></svg></div><div class="num">02</div><h3>Ahorras con el costal</h3><p>Si ya sabes cuál le gusta, llévate el bulto completo a mejor precio por kilo.</p></div>
+          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#i-check"/></svg></div><div class="num">03</div><h3>Marcas que ya conoces</h3><p>Pedigree, Nupec, Ganador, Minino, Cat Chow, Nexgard y más, en presentaciones originales.</p></div>
+          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#i-corazon"/></svg></div><div class="num">04</div><h3>Te orientamos de verdad</h3><p>Te ayudamos a elegir alimento por edad y tamaño, y antipulgas según el peso de tu mascota.</p></div>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="seccion" id="opiniones" aria-labelledby="titulo-opiniones">
-    <div class="contenedor">
-      <div class="encabezado-seccion revelar">
-        <div><span class="etiqueta">Clientes</span><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div>
+    </section>
+    <section class="seccion bloque-naranja" aria-labelledby="titulo-opiniones">
+      <div class="contenedor">
+        <div class="cabeza revelar"><div><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div></div>
+        <div class="testimonios">
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 1: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota, p. ej. dueña de Max, labrador]</span></figcaption></div></figure>
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 2: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></div></figure>
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 3: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></div></figure>
+        </div>
       </div>
-      <div class="testimonios">
-        <figure class="testimonio revelar"><blockquote><p>“[TESTIMONIO 1: reseña real de un cliente]”</p></blockquote><figcaption>[NOMBRE]<span>[Mascota, p. ej. dueña de Max, labrador]</span></figcaption></figure>
-        <figure class="testimonio revelar"><blockquote><p>“[TESTIMONIO 2: reseña real de un cliente]”</p></blockquote><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></figure>
-        <figure class="testimonio revelar"><blockquote><p>“[TESTIMONIO 3: reseña real de un cliente]”</p></blockquote><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></figure>
-      </div>
-      <div class="marcas revelar">
-        <h3>Marcas que manejamos</h3>
-        <ul>
-          <li>Pedigree</li><li>Dog Chow</li><li>Ganador</li><li>Nupec</li><li>Nucan</li><li>Campeón</li><li>Fidus</li><li>Whiskas</li><li>Cat Chow</li><li>Minino</li><li>Felix</li><li>Nexgard</li><li>Endogard</li>
+    </section>
+    <section class="seccion" aria-labelledby="titulo-marcas">
+      <div class="contenedor">
+        <div class="cabeza revelar"><div><span class="etiqueta">Marcas</span><h2 id="titulo-marcas">Las marcas que manejamos</h2></div></div>
+        <ul class="marcas revelar">
+          <li>Pedigree</li><li>Dog Chow</li><li>Ganador</li><li>Nupec</li><li>Nucan</li><li>Campeón</li><li>Fidus</li><li>Canpro</li><li>Whiskas</li><li>Cat Chow</li><li>Minino</li><li>Beriscat</li><li>Felix</li><li>Nexgard</li><li>Endogard</li>
         </ul>
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
-  <section class="seccion" id="como-pedir" aria-labelledby="titulo-pasos" style="padding-top:0">
-    <div class="contenedor">
-      <div class="encabezado-seccion revelar">
-        <div><span class="etiqueta">Cómo pedir</span><h2 id="titulo-pasos">Tu pedido en 3 pasos</h2></div>
-        <p>Sin registros ni apps: el pedido se envía por WhatsApp.</p>
+  <!-- ================= CÓMO PEDIR ================= -->
+  <div class="panel" id="panel-como-pedir" data-panel="como-pedir" tabindex="-1" aria-labelledby="titulo-pasos" hidden>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Cómo pedir</span><h2 id="titulo-pasos">Tu pedido en 3 pasos</h2></div>
+          <p>Sin registros ni apps: el pedido se envía por WhatsApp.</p>
+        </div>
+        <ol class="pasos">
+          <li class="paso revelar"><h3>Arma tu carrito</h3><p>Elige tus productos en la <a href="#tienda" data-ir="tienda">tienda</a>: croqueta por kilo o bulto, tallas y presentaciones.</p></li>
+          <li class="paso revelar"><h3>Envíalo por WhatsApp</h3><p>Tu pedido llega con cantidades y total. Te confirmamos existencia y lo apartamos.</p></li>
+          <li class="paso revelar"><h3>Recoge o recibe</h3><p>Pasa por él a la tienda [o te lo llevamos a domicilio en [ZONA DE ENTREGA]].</p></li>
+        </ol>
       </div>
-      <ol class="pasos">
-        <li class="paso revelar"><h3>Arma tu carrito</h3><p>Elige tus productos en la <a href="#tienda" style="color:var(--naranja)">tienda</a>: croqueta por kilo o bulto, tallas y presentaciones.</p></li>
-        <li class="paso revelar"><h3>Envíalo por WhatsApp</h3><p>Tu pedido llega con cantidades y total. Te confirmamos existencia y lo apartamos.</p></li>
-        <li class="paso revelar"><h3>Recoge o recibe</h3><p>Pasa por él a la tienda [o te lo llevamos a domicilio en [ZONA DE ENTREGA]].</p></li>
-      </ol>
-    </div>
-  </section>
+    </section>
+    <section class="seccion" style="padding-top:0" aria-labelledby="titulo-faq">
+      <div class="contenedor">
+        <div class="cabeza revelar"><div><span class="etiqueta">Preguntas frecuentes</span><h2 id="titulo-faq">Resolvemos tus dudas</h2></div></div>
+        <div class="faq-split">
+        <div class="faq revelar">
+          <details><summary>¿Puedo comprar croqueta por kilo?</summary><p>Sí. La mayoría de nuestras croquetas para perro y gato se venden a granel, en múltiplos de medio kilo, y también por bulto completo. En la tienda ves ambos precios.</p></details>
+          <details><summary>¿Los precios de la página son los finales?</summary><p>Son nuestros precios vigentes, pero pueden cambiar. Al recibir tu pedido por WhatsApp te confirmamos existencia y total antes de apartarlo.</p></details>
+          <details><summary>¿Cómo sé qué Nexgard le toca a mi perro?</summary><p>Depende de su peso: hay presentaciones de 2 a 3.5 kg, de 3.6 a 7.5 kg, de 7.6 a 15 kg, de 15.1 a 30 kg y de 30.1 a 60 kg. Si no sabes cuánto pesa, pregúntanos. Ante cualquier duda de salud, consulta a tu veterinario.</p></details>
+          <details><summary>¿Hacen entregas a domicilio?</summary><p>[CONFIRMAR: sí/no, zonas y costo de envío].</p></details>
+          <details><summary>¿Qué formas de pago aceptan?</summary><p>[CONFIRMAR: efectivo, transferencia, tarjeta].</p></details>
+          <details><summary>¿Cuál es su horario?</summary><p>Lunes a sábado de [HORA] a [HORA].</p></details>
+        </div>
+        <aside class="faq-lado revelar">
+          <figure class="foto f-mancha sombra" style="margin:0"><img src="img/fotos/entrega.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto entregando un pedido<br><small style="font-weight:600">img/fotos/entrega.webp</small></figcaption></figure>
+          <div class="ayuda-caja"><strong>¿No encuentras tu duda?</strong>Escríbenos y te contestamos rápido.<br><a class="btn btn-secundario" style="margin-top:.8rem" href="#" data-whatsapp="Hola Esta Perrón, tengo una pregunta"><svg aria-hidden="true"><use href="#i-wa"/></svg>Preguntar</a></div>
+        </aside>
+        </div>
+      </div>
+    </section>
+  </div>
 
-  <section class="seccion" id="preguntas" aria-labelledby="titulo-faq" style="padding-top:0">
-    <div class="contenedor">
-      <div class="encabezado-seccion revelar">
-        <div><span class="etiqueta">Preguntas frecuentes</span><h2 id="titulo-faq">Resolvemos tus dudas</h2></div>
+  <!-- ================= CONTACTO ================= -->
+  <div class="panel" id="panel-contacto" data-panel="contacto" tabindex="-1" aria-labelledby="titulo-contacto" hidden>
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Contacto</span><h2 id="titulo-contacto">Ven a vernos o escríbenos</h2></div>
+          <p>¿Dudas con una marca, una talla o un antipulgas? Te contestamos por WhatsApp.</p>
+        </div>
+        <div class="contacto-rejilla">
+          <div class="tarjeta-datos revelar">
+            <figure class="foto f-redondo contacto-foto" style="margin:0"><img src="img/fotos/tienda-fachada.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto de la fachada (para que te ubiquen)<br><small style="font-weight:600">img/fotos/tienda-fachada.webp</small></figcaption></figure>
+            <ul class="datos">
+              <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>[CALLE Y NÚMERO, COLONIA, CIUDAD]</div></li>
+              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lunes a sábado, [HORA] a [HORA]</div></li>
+              <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
+              <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[TU NÚMERO]</a></div></li>
+            </ul>
+            <div class="mapa">[Aquí va el mapa de Google Maps: en Maps busca tu tienda › Compartir › Insertar un mapa, y pega ese código en este lugar]</div>
+          </div>
+          <form class="formulario revelar" id="form-contacto" novalidate>
+            <h3>Mándanos un mensaje</h3>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="err-nombre">
+              <span class="error" id="err-nombre" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono (10 dígitos)</label>
+              <input id="telefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel-national" required aria-describedby="err-telefono">
+              <span class="error" id="err-telefono" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="mascota">Tu mascota</label>
+              <select id="mascota" name="mascota" required aria-describedby="err-mascota">
+                <option value="">Elige una opción</option>
+                <option>Perro</option><option>Gato</option><option>Perro y gato</option><option>Peces o tortugas</option>
+              </select>
+              <span class="error" id="err-mascota" aria-live="polite"></span>
+            </div>
+            <div class="campo">
+              <label for="mensaje">¿En qué te ayudamos?</label>
+              <textarea id="mensaje" name="mensaje" required placeholder="Ej. ¿Tienen Nupec senior de 8 kg?" aria-describedby="err-mensaje"></textarea>
+              <span class="error" id="err-mensaje" aria-live="polite"></span>
+            </div>
+            <button class="btn btn-primario" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+            <p class="aviso-form">Al enviar se abre WhatsApp con tu mensaje listo. Consulta nuestro <a href="[URL AVISO DE PRIVACIDAD]">aviso de privacidad</a>.</p>
+          </form>
+        </div>
       </div>
-      <div class="faq revelar">
-        <details><summary>¿Puedo comprar croqueta por kilo?</summary><p>Sí. Vendemos a granel la mayoría de nuestras marcas de perro y gato, y también el bulto completo. Pregunta por la marca que buscas.</p></details>
-        <details><summary>¿Qué marcas de alimento tienen?</summary><p>Para perro: Pedigree, Dog Chow, Ganador, Nupec, Nucan, Campeón, Fidus y otras. Para gato: Whiskas, Cat Chow, Minino, Nupec, Felix y más. Las existencias cambian, así que confírmanos por WhatsApp.</p></details>
-        <details><summary>¿Cómo sé qué Nexgard le toca a mi perro?</summary><p>Depende de su peso: hay presentaciones de 2 a 3.5 kg, de 3.6 a 7.5 kg, de 7.6 a 15 kg, de 15.1 a 30 kg y de 30.1 a 60 kg. Si no sabes cuánto pesa, pregúntanos y te orientamos. Ante cualquier duda de salud, consulta a tu veterinario.</p></details>
-        <details><summary>¿Hacen entregas a domicilio?</summary><p>[CONFIRMAR: sí/no, zonas y costo de envío].</p></details>
-        <details><summary>¿Qué formas de pago aceptan?</summary><p>[CONFIRMAR: efectivo, transferencia, tarjeta].</p></details>
-        <details><summary>¿Cuál es su horario?</summary><p>Lunes a sábado de [HORA] a [HORA].</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="seccion cta" id="contacto" aria-labelledby="titulo-cta">
-    <div class="contenedor">
-      <div class="cta-texto revelar">
-        <h2 id="titulo-cta">¿Se le está acabando la croqueta? <span>Escríbenos hoy.</span></h2>
-        <p>Te confirmamos existencia y precio en minutos, y te apartamos tu pedido.</p>
-        <ul class="cta-datos">
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>[CALLE Y NÚMERO, COLONIA, CIUDAD]</div></li>
-          <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lunes a sábado, [HORA] a [HORA]</div></li>
-          <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
-        </ul>
-      </div>
-      <form class="formulario revelar" id="form-contacto" novalidate>
-        <h3>Haz tu pedido</h3>
-        <div class="campo">
-          <label for="nombre">Nombre</label>
-          <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="err-nombre">
-          <span class="error" id="err-nombre" aria-live="polite"></span>
-        </div>
-        <div class="campo">
-          <label for="telefono">Teléfono (10 dígitos)</label>
-          <input id="telefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel-national" required aria-describedby="err-telefono">
-          <span class="error" id="err-telefono" aria-live="polite"></span>
-        </div>
-        <div class="campo">
-          <label for="mascota">Tu mascota</label>
-          <select id="mascota" name="mascota" required aria-describedby="err-mascota">
-            <option value="">Elige una opción</option>
-            <option>Perro</option><option>Gato</option><option>Perro y gato</option><option>Peces o tortugas</option>
-          </select>
-          <span class="error" id="err-mascota" aria-live="polite"></span>
-        </div>
-        <div class="campo">
-          <label for="mensaje">¿Qué necesitas?</label>
-          <textarea id="mensaje" name="mensaje" required placeholder="Ej. 5 kg de Ganador cachorro" aria-describedby="err-mensaje"></textarea>
-          <span class="error" id="err-mensaje" aria-live="polite"></span>
-        </div>
-        <button class="btn btn-primario" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
-        <p class="aviso-form">Al enviar, se abre WhatsApp con tu mensaje listo. Consulta nuestro <a href="#aviso-privacidad">aviso de privacidad</a>.</p>
-      </form>
-    </div>
-  </section>
+    </section>
+  </div>
 </main>
 
 <footer class="pie">
   <div class="contenedor">
     <div class="pie-rejilla">
+      <div><img src="esta-perron-logo.webp" alt="Esta Perrón" width="480" height="300" style="width:170px;height:auto" loading="lazy"></div>
       <div>
-        <img src="esta-perron-logo.webp" alt="Esta Perrón" width="480" height="300" style="width:180px;height:auto" loading="lazy">
+        <h3>Navega</h3>
+        <ul><li><a href="#tienda" data-ir="tienda">Tienda</a></li><li><a href="#nosotros" data-ir="nosotros">Nosotros</a></li><li><a href="#como-pedir" data-ir="como-pedir">Cómo pedir</a></li><li><a href="#contacto" data-ir="contacto">Contacto</a></li></ul>
       </div>
       <div>
         <h3>Visítanos</h3>
         <ul><li>[CALLE Y NÚMERO]</li><li>[COLONIA, CIUDAD, C.P.]</li><li>Lunes a sábado, [HORA] a [HORA]</li></ul>
       </div>
       <div>
-        <h3>Contacto</h3>
-        <ul><li><a href="#" data-whatsapp="Hola Esta Perrón">WhatsApp: [TU NÚMERO]</a></li><li><a href="tel:+52[TU NÚMERO]">Tel: [TU NÚMERO]</a></li></ul>
-      </div>
-      <div>
         <h3>Síguenos</h3>
-        <ul><li><a href="[URL FACEBOOK]" rel="noopener">Facebook</a></li><li><a href="[URL INSTAGRAM]" rel="noopener">Instagram</a></li><li><a href="[URL TIKTOK]" rel="noopener">TikTok</a></li></ul>
+        <ul><li><a href="[URL FACEBOOK]" rel="noopener">Facebook</a></li><li><a href="[URL INSTAGRAM]" rel="noopener">Instagram</a></li><li><a href="#" data-whatsapp="Hola Esta Perrón">WhatsApp</a></li></ul>
       </div>
     </div>
     <div class="pie-legal">
       <span>© <span id="anio">2026</span> Esta Perrón. Todos los derechos reservados.</span>
-      <a id="aviso-privacidad" href="[URL AVISO DE PRIVACIDAD]">Aviso de privacidad</a>
+      <a href="[URL AVISO DE PRIVACIDAD]">Aviso de privacidad</a>
     </div>
   </div>
 </footer>
 
-<div class="carrito-fondo" data-cerrar-carrito></div>
+<nav class="barra-movil" aria-label="Secciones">
+  <a href="#inicio" data-ir="inicio"><svg aria-hidden="true"><use href="#i-casa"/></svg>Inicio</a>
+  <a href="#tienda" data-ir="tienda"><svg aria-hidden="true"><use href="#i-tienda"/></svg>Tienda</a>
+  <a href="#nosotros" data-ir="nosotros"><svg aria-hidden="true"><use href="#i-huella"/></svg>Nosotros</a>
+  <a href="#como-pedir" data-ir="como-pedir"><svg aria-hidden="true"><use href="#i-ayuda"/></svg>Cómo pedir</a>
+  <a href="#contacto" data-ir="contacto"><svg aria-hidden="true"><use href="#i-sobre"/></svg>Contacto</a>
+</nav>
+
+<div class="fondo" data-cerrar-carrito></div>
 <aside class="carrito" id="carrito" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito">
   <div class="carrito-cab">
     <h2 id="titulo-carrito">Tu pedido</h2>
@@ -552,7 +854,7 @@ body.carrito-abierto{overflow:hidden}
       <label><input type="radio" name="entrega" value="A domicilio"> A domicilio</label>
     </fieldset>
     <label for="ped-nombre" class="sr">Tu nombre</label>
-    <input id="ped-nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+    <input id="ped-nombre" name="nombre" placeholder="Tu nombre" autocomplete="name">
     <label for="ped-dir" class="sr">Dirección de entrega</label>
     <input id="ped-dir" name="direccion" placeholder="Dirección de entrega" autocomplete="street-address" hidden>
     <span class="error" id="err-pedido" aria-live="polite"></span>
@@ -561,155 +863,193 @@ body.carrito-abierto{overflow:hidden}
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="application/json" id="datos-productos">[{"id":"p1","n":"Nucan raza grande","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 20 + 2 kg","p":1100.0,"k":0}],"f":"nucan-raza-grande"},{"id":"p2","n":"Nucan cachorro raza grande","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 + 2 kg","p":990.0,"k":0}],"f":"nucan-cachorro-raza-grande"},{"id":"p3","n":"Pedigree adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 12 kg","p":576.0,"k":0},{"l":"Bulto 20 kg","p":960.0,"k":0}],"f":"pedigree-adulto"},{"id":"p4","n":"Pedigree adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 10 kg","p":480.0,"k":0}],"f":"pedigree-adulto-razas-pequenas"},{"id":"p5","n":"Pedigree cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 kg","p":1000.0,"k":0}],"f":"pedigree-cachorro"},{"id":"p6","n":"Pedigree razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1}],"f":"pedigree-razas-pequenas"},{"id":"p7","n":"Bio Plus Nutrescan","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":45.0,"k":1},{"l":"Bulto 25 kg","p":950.0,"k":0}],"f":"bio-plus-nutrescan"},{"id":"p8","n":"Campidog","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":28.0,"k":1},{"l":"Bulto 25 kg","p":630.0,"k":0}],"f":"campidog"},{"id":"p9","n":"Canpro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":24.0,"k":1},{"l":"Bulto 25 kg","p":500.0,"k":0}],"f":"canpro"},{"id":"p10","n":"Canpro Max","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":22.0,"k":1},{"l":"Bulto 20 kg","p":390.0,"k":0}],"f":"canpro-max"},{"id":"p11","n":"Campeón adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":45.0,"k":1},{"l":"Bulto 18 kg","p":690.0,"k":0}],"f":"campeon-adulto"},{"id":"p12","n":"Champ","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":42.0,"k":1},{"l":"Bulto 15 kg","p":575.0,"k":0}],"f":"champ"},{"id":"p13","n":"Dog Chow adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":805.0,"k":0}],"f":"dog-chow-adulto"},{"id":"p14","n":"Dog Chow adulto Minis y pequeños","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":52.0,"k":1},{"l":"Bulto 25 kg","p":1210.0,"k":0}],"f":"dog-chow-adulto-minis-y-pequenos"},{"id":"p15","n":"Poder Canino Forte","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":30.0,"k":1},{"l":"Bulto 20 kg","p":470.0,"k":0}],"f":"poder-canino-forte"},{"id":"p16","n":"Alimento Mainstay","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":38.0,"k":1},{"l":"Bulto 20 kg","p":660.0,"k":0}],"f":"alimento-mainstay"},{"id":"p17","n":"Ganador Original adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":980.0,"k":0}],"f":"ganador-original-adulto"},{"id":"p18","n":"Ganador Original cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":1100.0,"k":0}],"f":"ganador-original-cachorro"},{"id":"p19","n":"Ganador Original adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":1000.0,"k":0}],"f":"ganador-original-adulto-razas-pequenas"},{"id":"p20","n":"Ganador Premium adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":69.0,"k":1},{"l":"Bulto 20 kg","p":1260.0,"k":0}],"f":"ganador-premium-adulto-razas-pequenas"},{"id":"p21","n":"Ganador Premium cachorro razas medianas y grandes","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":69.0,"k":1},{"l":"Bulto 20 kg","p":1260.0,"k":0}],"f":"ganador-premium-cachorro-razas-medianas-y-grandes"},{"id":"p22","n":"Ganador Premium Superfoods adulto razas medianas y grandes","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":75.0,"k":1},{"l":"Bulto 20 kg","p":1360.0,"k":0}],"f":"ganador-premium-superfoods-adulto-razas-medianas-y-grandes"},{"id":"p23","n":"Fidus Pro cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":35.0,"k":1},{"l":"Bulto 25 kg","p":680.0,"k":0}],"f":"fidus-pro-cachorro"},{"id":"p24","n":"Perruno adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":35.0,"k":1},{"l":"Bulto 20 kg","p":620.0,"k":0}],"f":"perruno-adulto"},{"id":"p25","n":"Bolsa Pedigree cachorro 500 g","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"bolsa-pedigree-cachorro-500-g"},{"id":"p26","n":"Campi Peek adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":25.0,"k":1},{"l":"Bulto completo","p":480.0,"k":0}],"f":"campi-peek-adulto"},{"id":"p27","n":"Minino Plus gato","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":65.0,"k":1},{"l":"Bulto 10 kg","p":600.0,"k":0}],"f":"minino-plus-gato"},{"id":"p28","n":"Whiskas gatos adultos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 kg","p":990.0,"k":0}],"f":"whiskas-gatos-adultos"},{"id":"p29","n":"Kattos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":36.0,"k":1},{"l":"Bulto 15 kg","p":500.0,"k":0}],"f":"kattos"},{"id":"p30","n":"Master Cat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":40.0,"k":1},{"l":"Bulto 15 kg","p":570.0,"k":0}],"f":"master-cat"},{"id":"p31","n":"Nutrescat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":660.0,"k":0}],"f":"nutrescat"},{"id":"p32","n":"Cat Chow","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":65.0,"k":1},{"l":"Bulto 20 kg","p":1090.0,"k":0}],"f":"cat-chow"},{"id":"p33","n":"Minino Original","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":57.0,"k":1},{"l":"Bulto 15 kg","p":750.0,"k":0}],"f":"minino-original"},{"id":"p34","n":"Nucat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":63.0,"k":1},{"l":"Bulto 15 kg","p":800.0,"k":0}],"f":"nucat"},{"id":"p35","n":"Cat Chow gatitos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":70.0,"k":1},{"l":"Bulto 7.5 kg","p":510.0,"k":0}],"f":"cat-chow-gatitos"},{"id":"p36","n":"Gatina","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto completo","p":420.0,"k":0}],"f":"gatina"},{"id":"p37","n":"Beriscat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":690.0,"k":0}],"f":"beriscat"},{"id":"p38","n":"Bolsa Whiskas 500 g","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":35.0,"k":0}],"f":"bolsa-whiskas-500-g"},{"id":"p39","n":"Alimento húmedo Fidus Pro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-pro"},{"id":"p40","n":"Alimento húmedo Fidus razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-razas-pequenas"},{"id":"p41","n":"Alimento húmedo Pedigree Pancita Saludable","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-pancita-saludable"},{"id":"p42","n":"Alimento húmedo Pedigree raza pequeña","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-raza-pequena"},{"id":"p43","n":"Alimento húmedo Pedigree cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-cachorro"},{"id":"p44","n":"Alimento húmedo Pedigree adulto","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-adulto"},{"id":"p45","n":"Alimento húmedo Dog Chow","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-dog-chow"},{"id":"p46","n":"Alimento húmedo Dog Chow cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-dog-chow-cachorro"},{"id":"p47","n":"Alimento húmedo gato Felix","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-gato-felix"},{"id":"p48","n":"Alimento húmedo Whiskas","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-whiskas"},{"id":"p49","n":"Alimento húmedo Minino Plus","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"alimento-humedo-minino-plus"},{"id":"p50","n":"Alimento húmedo Cat Chow","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-cat-chow"},{"id":"p51","n":"Alimento húmedo Misho","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-misho"},{"id":"p52","n":"Botana perro Pedigree","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"botana-perro-pedigree"},{"id":"p53","n":"Botana Pedigree Dentastix","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"botana-pedigree-dentastix"},{"id":"p54","n":"Plato de plástico","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Chico","p":30.0,"k":0},{"l":"Mediano","p":50.0,"k":0}],"f":"plato-de-plastico"},{"id":"p55","n":"Alimento para peces tropical 90 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":24.0,"k":0}],"f":"alimento-para-peces-tropical-90-g"},{"id":"p56","n":"Alimento para peces tropical 300 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":66.0,"k":0}],"f":"alimento-para-peces-tropical-300-g"},{"id":"p57","n":"Alimento tortuga Turtoteen 4 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":24.0,"k":0}],"f":"alimento-tortuga-turtoteen-4-g"},{"id":"p58","n":"Cepillo mango fino mediano","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":91.0,"k":0}],"f":"cepillo-mango-fino-mediano"},{"id":"p59","n":"Plato portátil chico","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"plato-portatil-chico"},{"id":"p60","n":"Perfume para mascota","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Cachorro","p":100.0,"k":0},{"l":"Hembra","p":100.0,"k":0},{"l":"Macho","p":100.0,"k":0}],"f":"perfume-para-mascota"},{"id":"p61","n":"Shampoo repelente antipulgas","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":70.0,"k":0}],"f":"shampoo-repelente-antipulgas"},{"id":"p62","n":"Collar antipulgas perro","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":17.0,"k":0}],"f":"collar-antipulgas-perro"},{"id":"p63","n":"Correa con pechera de colores chico","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":60.0,"k":0}],"f":"correa-con-pechera-de-colores-chico"},{"id":"p64","n":"Correa reforzada colores","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":130.0,"k":0}],"f":"correa-reforzada-colores"},{"id":"p65","n":"Collar paliacate","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":25.0,"k":0}],"f":"collar-paliacate"},{"id":"p66","n":"Collar plástico con cascabel","m":"Perro y gato","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"collar-plastico-con-cascabel"},{"id":"p67","n":"Collar moño con cascabel","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"collar-mono-con-cascabel"},{"id":"p68","n":"Almohaza masajeadora","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":60.0,"k":0}],"f":"almohaza-masajeadora"},{"id":"p69","n":"Placa de hueso grande","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":17.0,"k":0}],"f":"placa-de-hueso-grande"},{"id":"p70","n":"Corbata para mascotas grande","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":44.0,"k":0}],"f":"corbata-para-mascotas-grande"},{"id":"p71","n":"Cortaúñas","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Triangular","p":65.0,"k":0},{"l":"Abierto","p":85.0,"k":0}],"f":"cortaunas"},{"id":"p72","n":"Shampoo Lassy insecticida","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":111.0,"k":0}],"f":"shampoo-lassy-insecticida"},{"id":"p73","n":"Endogard desparasitante","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Endogard 2.5","p":62.0,"k":0},{"l":"Endogard 10","p":112.0,"k":0},{"l":"Endogard 30","p":247.0,"k":0}],"f":"endogard-desparasitante"},{"id":"p74","n":"Nupec cachorro 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":329.0,"k":0}],"f":"nupec-cachorro-2-kg"},{"id":"p75","n":"Nupec adulto 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":289.0,"k":0}],"f":"nupec-adulto-2-kg"},{"id":"p76","n":"Nupec Senior 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":454.0,"k":0}],"f":"nupec-senior-2-kg"},{"id":"p77","n":"Nupec adulto razas pequeñas 1 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":206.0,"k":0}],"f":"nupec-adulto-razas-pequenas-1-kg"},{"id":"p78","n":"Nupec Indoor gato 1.5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":272.0,"k":0}],"f":"nupec-indoor-gato-1-5-kg"},{"id":"p79","n":"Nupec Senior 8 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":1470.0,"k":0}],"f":"nupec-senior-8-kg"},{"id":"p80","n":"Nupec felino Indoor 3 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":531.0,"k":0}],"f":"nupec-felino-indoor-3-kg"},{"id":"p81","n":"Nupec felino Urinary 1.5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":350.0,"k":0}],"f":"nupec-felino-urinary-1-5-kg"},{"id":"p82","n":"Nupec cachorro razas pequeñas 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":401.0,"k":0}],"f":"nupec-cachorro-razas-pequenas-2-kg"},{"id":"p83","n":"Nupec adulto razas pequeñas 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":349.0,"k":0}],"f":"nupec-adulto-razas-pequenas-2-kg"},{"id":"p84","n":"Collar de piel","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #0","p":22.0,"k":0},{"l":"Talla #1","p":26.0,"k":0},{"l":"Talla #2","p":29.0,"k":0},{"l":"Talla #3","p":36.0,"k":0},{"l":"Talla #4","p":45.0,"k":0},{"l":"Talla #5","p":51.0,"k":0},{"l":"Talla #6","p":64.0,"k":0}],"f":"collar-de-piel"},{"id":"p85","n":"Collar cinta ribete","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #2","p":29.0,"k":0},{"l":"Talla #3","p":33.0,"k":0},{"l":"Talla #4","p":42.0,"k":0},{"l":"Talla #5","p":45.0,"k":0},{"l":"Talla #6","p":49.0,"k":0}],"f":"collar-cinta-ribete"},{"id":"p86","n":"Casa para gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Café","p":250.0,"k":0},{"l":"Verde","p":250.0,"k":0}],"f":"casa-para-gato"},{"id":"p87","n":"Corral para mascota","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":340.0,"k":0}],"f":"corral-para-mascota"},{"id":"p88","n":"Cama mediana café","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":250.0,"k":0}],"f":"cama-mediana-cafe"},{"id":"p89","n":"Bolsa transportadora para gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"bolsa-transportadora-para-gato"},{"id":"p90","n":"Cama chica gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":150.0,"k":0}],"f":"cama-chica-gato"},{"id":"p91","n":"Bolsa transportadora colores","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"bolsa-transportadora-colores"},{"id":"p92","n":"Cangurera transportadora","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"cangurera-transportadora"},{"id":"p93","n":"Bolsas para desechos","m":"Perro","c":"Higiene y estética","o":[{"l":"Negras","p":18.0,"k":0},{"l":"Verdes","p":18.0,"k":0},{"l":"Colores (paquete chico)","p":13.0,"k":0},{"l":"Colores","p":18.0,"k":0}],"f":"bolsas-para-desechos"},{"id":"p94","n":"Premios de palitos","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":5.0,"k":0}],"f":"premios-de-palitos"},{"id":"p95","n":"Correa cinto","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"correa-cinto"},{"id":"p96","n":"Chicken Meat Balls","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"chicken-meat-balls"},{"id":"p97","n":"Pure Nutrition gato","m":"Gato","c":"Premios y snacks","o":[{"l":"Pieza","p":200.0,"k":0}],"f":"pure-nutrition-gato"},{"id":"p98","n":"Dispersador para gato","m":"Gato","c":"Platos y comederos","o":[{"l":"Pieza","p":170.0,"k":0}],"f":"dispersador-para-gato"},{"id":"p99","n":"Arena especial para gato 3 kg","m":"Gato","c":"Arena","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"arena-especial-para-gato-3-kg"},{"id":"p100","n":"Arena para gato a granel 2 kg","m":"Gato","c":"Arena","o":[{"l":"Pieza","p":35.0,"k":0}],"f":"arena-para-gato-a-granel-2-kg"},{"id":"p101","n":"Cadena de castigo para perro","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"#2","p":30.0,"k":0},{"l":"#3","p":40.0,"k":0}],"f":"cadena-de-castigo-para-perro"},{"id":"p102","n":"Correa delgada con bandola peq","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":80.0,"k":0}],"f":"correa-delgada-con-bandola-peq"},{"id":"p103","n":"Pechera cinta ribete","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #1","p":90.0,"k":0},{"l":"Talla #2","p":100.0,"k":0},{"l":"Talla #3","p":105.0,"k":0},{"l":"Talla #4","p":145.0,"k":0},{"l":"Talla #5","p":155.0,"k":0},{"l":"Talla #6","p":165.0,"k":0}],"f":"pechera-cinta-ribete"},{"id":"p104","n":"Nexgard para perro","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"2 a 3.5 kg","p":290.0,"k":0},{"l":"3.6 a 7.5 kg","p":300.0,"k":0},{"l":"7.6 a 15 kg","p":305.0,"k":0},{"l":"15.1 a 30 kg","p":320.0,"k":0},{"l":"30.1 a 60 kg","p":350.0,"k":0}],"f":"nexgard-para-perro"},{"id":"p105","n":"Nexgard Combo para gato","m":"Gato","c":"Salud y antiparasitarios","o":[{"l":"0.8 a 2.5 kg","p":323.0,"k":0},{"l":"2.5 a 7.5 kg","p":344.0,"k":0}],"f":"nexgard-combo-para-gato"},{"id":"p106","n":"Correa redonda grande","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"correa-redonda-grande"},{"id":"p107","n":"Correa plana grande","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"correa-plana-grande"},{"id":"p108","n":"Collar de recuperación (isabelino)","m":"Perro y gato","c":"Salud y antiparasitarios","o":[{"l":"Talla XS","p":50.0,"k":0},{"l":"Talla M","p":75.0,"k":0},{"l":"Talla L","p":105.0,"k":0}],"f":"collar-de-recuperacion-isabelino"},{"id":"p109","n":"Shampoo insecticida Scabisin","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":220.0,"k":0}],"f":"shampoo-insecticida-scabisin"},{"id":"p110","n":"Jabón insecticida Scabisin","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":90.0,"k":0}],"f":"jabon-insecticida-scabisin"},{"id":"p111","n":"Premios carnaza perro mediano","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"premios-carnaza-perro-mediano"},{"id":"p112","n":"Premio para perro patitas deshidratadas","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":8.0,"k":0}],"f":"premio-para-perro-patitas-deshidratadas"},{"id":"p113","n":"Túnel para gato juguete","m":"Gato","c":"Juguetes","o":[{"l":"Pieza","p":80.0,"k":0}],"f":"tunel-para-gato-juguete"},{"id":"p114","n":"Juguetes varios gato","m":"Gato","c":"Juguetes","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"juguetes-varios-gato"},{"id":"p115","n":"Juguete perro mordedera","m":"Perro","c":"Juguetes","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"juguete-perro-mordedera"},{"id":"p116","n":"Collar reflejante para gato","m":"Gato","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"collar-reflejante-para-gato"},{"id":"p117","n":"Nupec felino Indoor 5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":855.0,"k":0}],"f":"nupec-felino-indoor-5-kg"},{"id":"p118","n":"Nupec alimento húmedo cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-cachorro"},{"id":"p119","n":"Nupec alimento húmedo adulto","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-adulto"},{"id":"p120","n":"Nupec alimento húmedo felino Indoor","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-felino-indoor"},{"id":"p121","n":"Suéter polar","m":"Perro","c":"Ropa y accesorios","o":[{"l":"Talla #0","p":50.0,"k":0},{"l":"Talla #1","p":60.0,"k":0},{"l":"Talla #2","p":70.0,"k":0},{"l":"Talla #3","p":90.0,"k":0},{"l":"Talla #4","p":100.0,"k":0},{"l":"Talla #5","p":110.0,"k":0},{"l":"Talla #6","p":120.0,"k":0},{"l":"Talla #7","p":130.0,"k":0},{"l":"Talla #8","p":140.0,"k":0},{"l":"Talla #10","p":150.0,"k":0},{"l":"Talla #12","p":160.0,"k":0},{"l":"Talla #14","p":170.0,"k":0}],"f":"sueter-polar"},{"id":"p122","n":"Deslanador forma de garra","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":110.0,"k":0}],"f":"deslanador-forma-de-garra"},{"id":"p123","n":"Cadena de paseo","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"3 mm","p":50.0,"k":0},{"l":"3.5 mm","p":70.0,"k":0},{"l":"4 mm","p":80.0,"k":0},{"l":"4.5 mm","p":90.0,"k":0}],"f":"cadena-de-paseo"},{"id":"p124","n":"Plato de acero inoxidable","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Chico","p":80.0,"k":0},{"l":"Mediano","p":100.0,"k":0},{"l":"Grande","p":120.0,"k":0}],"f":"plato-de-acero-inoxidable"},{"id":"p125","n":"Bozal de cono","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Chico","p":90.0,"k":0},{"l":"Mediano","p":120.0,"k":0},{"l":"Grande","p":135.0,"k":0}],"f":"bozal-de-cono"},{"id":"p126","n":"Alimento húmedo Fidus cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-cachorro"}]</script>
+<a class="wa-flotante" href="#" data-whatsapp="Hola Esta Perrón, tengo una pregunta" aria-label="Escríbenos por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
-<a class="wa-flotante" href="#" data-whatsapp="Hola Esta Perrón, quiero hacer un pedido" aria-label="Escríbenos por WhatsApp">
-  <svg aria-hidden="true"><use href="#i-wa"/></svg>
-</a>
-
+<script type="application/json" id="datos-productos">[{"id":"p1","n":"Nucan raza grande","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 20 + 2 kg","p":1100.0,"k":0}],"f":"nucan-raza-grande","t":6},{"id":"p2","n":"Nucan cachorro raza grande","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 + 2 kg","p":990.0,"k":0}],"f":"nucan-cachorro-raza-grande"},{"id":"p3","n":"Pedigree adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 12 kg","p":576.0,"k":0},{"l":"Bulto 20 kg","p":960.0,"k":0}],"f":"pedigree-adulto"},{"id":"p4","n":"Pedigree adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 10 kg","p":480.0,"k":0}],"f":"pedigree-adulto-razas-pequenas"},{"id":"p5","n":"Pedigree cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 kg","p":1000.0,"k":0}],"f":"pedigree-cachorro"},{"id":"p6","n":"Pedigree razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1}],"f":"pedigree-razas-pequenas"},{"id":"p7","n":"Bio Plus Nutrescan","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":45.0,"k":1},{"l":"Bulto 25 kg","p":950.0,"k":0}],"f":"bio-plus-nutrescan"},{"id":"p8","n":"Campidog","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":28.0,"k":1},{"l":"Bulto 25 kg","p":630.0,"k":0}],"f":"campidog"},{"id":"p9","n":"Canpro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":24.0,"k":1},{"l":"Bulto 25 kg","p":500.0,"k":0}],"f":"canpro"},{"id":"p10","n":"Canpro Max","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":22.0,"k":1},{"l":"Bulto 20 kg","p":390.0,"k":0}],"f":"canpro-max"},{"id":"p11","n":"Campeón adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":45.0,"k":1},{"l":"Bulto 18 kg","p":690.0,"k":0}],"f":"campeon-adulto"},{"id":"p12","n":"Champ","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":42.0,"k":1},{"l":"Bulto 15 kg","p":575.0,"k":0}],"f":"champ"},{"id":"p13","n":"Dog Chow adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":805.0,"k":0}],"f":"dog-chow-adulto","t":8},{"id":"p14","n":"Dog Chow adulto Minis y pequeños","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":52.0,"k":1},{"l":"Bulto 25 kg","p":1210.0,"k":0}],"f":"dog-chow-adulto-minis-y-pequenos"},{"id":"p15","n":"Poder Canino Forte","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":30.0,"k":1},{"l":"Bulto 20 kg","p":470.0,"k":0}],"f":"poder-canino-forte"},{"id":"p16","n":"Alimento Mainstay","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":38.0,"k":1},{"l":"Bulto 20 kg","p":660.0,"k":0}],"f":"alimento-mainstay"},{"id":"p17","n":"Ganador Original adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":980.0,"k":0}],"f":"ganador-original-adulto"},{"id":"p18","n":"Ganador Original cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":1100.0,"k":0}],"f":"ganador-original-cachorro"},{"id":"p19","n":"Ganador Original adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto 20 kg","p":1000.0,"k":0}],"f":"ganador-original-adulto-razas-pequenas"},{"id":"p20","n":"Ganador Premium adulto razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":69.0,"k":1},{"l":"Bulto 20 kg","p":1260.0,"k":0}],"f":"ganador-premium-adulto-razas-pequenas","t":7},{"id":"p21","n":"Ganador Premium cachorro razas medianas y grandes","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":69.0,"k":1},{"l":"Bulto 20 kg","p":1260.0,"k":0}],"f":"ganador-premium-cachorro-razas-medianas-y-grandes"},{"id":"p22","n":"Ganador Premium Superfoods adulto razas medianas y grandes","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":75.0,"k":1},{"l":"Bulto 20 kg","p":1360.0,"k":0}],"f":"ganador-premium-superfoods-adulto-razas-medianas-y-grandes"},{"id":"p23","n":"Fidus Pro cachorro","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":35.0,"k":1},{"l":"Bulto 25 kg","p":680.0,"k":0}],"f":"fidus-pro-cachorro"},{"id":"p24","n":"Perruno adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":35.0,"k":1},{"l":"Bulto 20 kg","p":620.0,"k":0}],"f":"perruno-adulto"},{"id":"p25","n":"Bolsa Pedigree cachorro 500 g","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"bolsa-pedigree-cachorro-500-g"},{"id":"p26","n":"Campi Peek adulto","m":"Perro","c":"Alimento","o":[{"l":"Por kilo","p":25.0,"k":1},{"l":"Bulto completo","p":480.0,"k":0}],"f":"campi-peek-adulto"},{"id":"p27","n":"Minino Plus gato","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":65.0,"k":1},{"l":"Bulto 10 kg","p":600.0,"k":0}],"f":"minino-plus-gato","t":1},{"id":"p28","n":"Whiskas gatos adultos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":55.0,"k":1},{"l":"Bulto 20 kg","p":990.0,"k":0}],"f":"whiskas-gatos-adultos"},{"id":"p29","n":"Kattos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":36.0,"k":1},{"l":"Bulto 15 kg","p":500.0,"k":0}],"f":"kattos"},{"id":"p30","n":"Master Cat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":40.0,"k":1},{"l":"Bulto 15 kg","p":570.0,"k":0}],"f":"master-cat"},{"id":"p31","n":"Nutrescat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":660.0,"k":0}],"f":"nutrescat"},{"id":"p32","n":"Cat Chow","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":65.0,"k":1},{"l":"Bulto 20 kg","p":1090.0,"k":0}],"f":"cat-chow","t":3},{"id":"p33","n":"Minino Original","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":57.0,"k":1},{"l":"Bulto 15 kg","p":750.0,"k":0}],"f":"minino-original","t":4},{"id":"p34","n":"Nucat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":63.0,"k":1},{"l":"Bulto 15 kg","p":800.0,"k":0}],"f":"nucat"},{"id":"p35","n":"Cat Chow gatitos","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":70.0,"k":1},{"l":"Bulto 7.5 kg","p":510.0,"k":0}],"f":"cat-chow-gatitos"},{"id":"p36","n":"Gatina","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":60.0,"k":1},{"l":"Bulto completo","p":420.0,"k":0}],"f":"gatina"},{"id":"p37","n":"Beriscat","m":"Gato","c":"Alimento","o":[{"l":"Por kilo","p":50.0,"k":1},{"l":"Bulto 15 kg","p":690.0,"k":0}],"f":"beriscat","t":5},{"id":"p38","n":"Bolsa Whiskas 500 g","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":35.0,"k":0}],"f":"bolsa-whiskas-500-g"},{"id":"p39","n":"Alimento húmedo Fidus Pro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-pro"},{"id":"p40","n":"Alimento húmedo Fidus razas pequeñas","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-razas-pequenas"},{"id":"p41","n":"Alimento húmedo Pedigree Pancita Saludable","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-pancita-saludable"},{"id":"p42","n":"Alimento húmedo Pedigree raza pequeña","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-raza-pequena"},{"id":"p43","n":"Alimento húmedo Pedigree cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-cachorro"},{"id":"p44","n":"Alimento húmedo Pedigree adulto","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-pedigree-adulto"},{"id":"p45","n":"Alimento húmedo Dog Chow","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-dog-chow"},{"id":"p46","n":"Alimento húmedo Dog Chow cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-dog-chow-cachorro"},{"id":"p47","n":"Alimento húmedo gato Felix","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-gato-felix"},{"id":"p48","n":"Alimento húmedo Whiskas","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-whiskas"},{"id":"p49","n":"Alimento húmedo Minino Plus","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"alimento-humedo-minino-plus"},{"id":"p50","n":"Alimento húmedo Cat Chow","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"alimento-humedo-cat-chow"},{"id":"p51","n":"Alimento húmedo Misho","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-misho"},{"id":"p52","n":"Botana perro Pedigree","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"botana-perro-pedigree"},{"id":"p53","n":"Botana Pedigree Dentastix","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"botana-pedigree-dentastix"},{"id":"p54","n":"Plato de plástico","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Chico","p":30.0,"k":0},{"l":"Mediano","p":50.0,"k":0}],"f":"plato-de-plastico"},{"id":"p55","n":"Alimento para peces tropical 90 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":24.0,"k":0}],"f":"alimento-para-peces-tropical-90-g"},{"id":"p56","n":"Alimento para peces tropical 300 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":66.0,"k":0}],"f":"alimento-para-peces-tropical-300-g"},{"id":"p57","n":"Alimento tortuga Turtoteen 4 g","m":"Peces y tortugas","c":"Alimento","o":[{"l":"Pieza","p":24.0,"k":0}],"f":"alimento-tortuga-turtoteen-4-g"},{"id":"p58","n":"Cepillo mango fino mediano","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":91.0,"k":0}],"f":"cepillo-mango-fino-mediano"},{"id":"p59","n":"Plato portátil chico","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"plato-portatil-chico"},{"id":"p60","n":"Perfume para mascota","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Cachorro","p":100.0,"k":0},{"l":"Hembra","p":100.0,"k":0},{"l":"Macho","p":100.0,"k":0}],"f":"perfume-para-mascota"},{"id":"p61","n":"Shampoo repelente antipulgas","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":70.0,"k":0}],"f":"shampoo-repelente-antipulgas"},{"id":"p62","n":"Collar antipulgas perro","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":17.0,"k":0}],"f":"collar-antipulgas-perro"},{"id":"p63","n":"Correa con pechera de colores chico","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":60.0,"k":0}],"f":"correa-con-pechera-de-colores-chico"},{"id":"p64","n":"Correa reforzada colores","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":130.0,"k":0}],"f":"correa-reforzada-colores"},{"id":"p65","n":"Collar paliacate","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":25.0,"k":0}],"f":"collar-paliacate"},{"id":"p66","n":"Collar plástico con cascabel","m":"Perro y gato","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"collar-plastico-con-cascabel"},{"id":"p67","n":"Collar moño con cascabel","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"collar-mono-con-cascabel"},{"id":"p68","n":"Almohaza masajeadora","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":60.0,"k":0}],"f":"almohaza-masajeadora"},{"id":"p69","n":"Placa de hueso grande","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":17.0,"k":0}],"f":"placa-de-hueso-grande"},{"id":"p70","n":"Corbata para mascotas grande","m":"Perro y gato","c":"Ropa y accesorios","o":[{"l":"Pieza","p":44.0,"k":0}],"f":"corbata-para-mascotas-grande"},{"id":"p71","n":"Cortaúñas","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Triangular","p":65.0,"k":0},{"l":"Abierto","p":85.0,"k":0}],"f":"cortaunas"},{"id":"p72","n":"Shampoo Lassy insecticida","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":111.0,"k":0}],"f":"shampoo-lassy-insecticida"},{"id":"p73","n":"Endogard desparasitante","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Endogard 2.5","p":62.0,"k":0},{"l":"Endogard 10","p":112.0,"k":0},{"l":"Endogard 30","p":247.0,"k":0}],"f":"endogard-desparasitante"},{"id":"p74","n":"Nupec cachorro 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":329.0,"k":0}],"f":"nupec-cachorro-2-kg"},{"id":"p75","n":"Nupec adulto 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":289.0,"k":0}],"f":"nupec-adulto-2-kg"},{"id":"p76","n":"Nupec Senior 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":454.0,"k":0}],"f":"nupec-senior-2-kg"},{"id":"p77","n":"Nupec adulto razas pequeñas 1 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":206.0,"k":0}],"f":"nupec-adulto-razas-pequenas-1-kg"},{"id":"p78","n":"Nupec Indoor gato 1.5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":272.0,"k":0}],"f":"nupec-indoor-gato-1-5-kg"},{"id":"p79","n":"Nupec Senior 8 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":1470.0,"k":0}],"f":"nupec-senior-8-kg"},{"id":"p80","n":"Nupec felino Indoor 3 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":531.0,"k":0}],"f":"nupec-felino-indoor-3-kg"},{"id":"p81","n":"Nupec felino Urinary 1.5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":350.0,"k":0}],"f":"nupec-felino-urinary-1-5-kg"},{"id":"p82","n":"Nupec cachorro razas pequeñas 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":401.0,"k":0}],"f":"nupec-cachorro-razas-pequenas-2-kg"},{"id":"p83","n":"Nupec adulto razas pequeñas 2 kg","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":349.0,"k":0}],"f":"nupec-adulto-razas-pequenas-2-kg"},{"id":"p84","n":"Collar de piel","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #0","p":22.0,"k":0},{"l":"Talla #1","p":26.0,"k":0},{"l":"Talla #2","p":29.0,"k":0},{"l":"Talla #3","p":36.0,"k":0},{"l":"Talla #4","p":45.0,"k":0},{"l":"Talla #5","p":51.0,"k":0},{"l":"Talla #6","p":64.0,"k":0}],"f":"collar-de-piel"},{"id":"p85","n":"Collar cinta ribete","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #2","p":29.0,"k":0},{"l":"Talla #3","p":33.0,"k":0},{"l":"Talla #4","p":42.0,"k":0},{"l":"Talla #5","p":45.0,"k":0},{"l":"Talla #6","p":49.0,"k":0}],"f":"collar-cinta-ribete"},{"id":"p86","n":"Casa para gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Café","p":250.0,"k":0},{"l":"Verde","p":250.0,"k":0}],"f":"casa-para-gato"},{"id":"p87","n":"Corral para mascota","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":340.0,"k":0}],"f":"corral-para-mascota"},{"id":"p88","n":"Cama mediana café","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":250.0,"k":0}],"f":"cama-mediana-cafe"},{"id":"p89","n":"Bolsa transportadora para gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"bolsa-transportadora-para-gato"},{"id":"p90","n":"Cama chica gato","m":"Gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":150.0,"k":0}],"f":"cama-chica-gato"},{"id":"p91","n":"Bolsa transportadora colores","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"bolsa-transportadora-colores"},{"id":"p92","n":"Cangurera transportadora","m":"Perro y gato","c":"Camas, casas y transporte","o":[{"l":"Pieza","p":270.0,"k":0}],"f":"cangurera-transportadora"},{"id":"p93","n":"Bolsas para desechos","m":"Perro","c":"Higiene y estética","o":[{"l":"Negras","p":18.0,"k":0},{"l":"Verdes","p":18.0,"k":0},{"l":"Colores (paquete chico)","p":13.0,"k":0},{"l":"Colores","p":18.0,"k":0}],"f":"bolsas-para-desechos"},{"id":"p94","n":"Premios de palitos","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":5.0,"k":0}],"f":"premios-de-palitos"},{"id":"p95","n":"Correa cinto","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"correa-cinto"},{"id":"p96","n":"Chicken Meat Balls","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"chicken-meat-balls"},{"id":"p97","n":"Pure Nutrition gato","m":"Gato","c":"Premios y snacks","o":[{"l":"Pieza","p":200.0,"k":0}],"f":"pure-nutrition-gato"},{"id":"p98","n":"Dispersador para gato","m":"Gato","c":"Platos y comederos","o":[{"l":"Pieza","p":170.0,"k":0}],"f":"dispersador-para-gato"},{"id":"p99","n":"Arena especial para gato 3 kg","m":"Gato","c":"Arena","o":[{"l":"Pieza","p":50.0,"k":0}],"f":"arena-especial-para-gato-3-kg"},{"id":"p100","n":"Arena para gato a granel 2 kg","m":"Gato","c":"Arena","o":[{"l":"Pieza","p":35.0,"k":0}],"f":"arena-para-gato-a-granel-2-kg"},{"id":"p101","n":"Cadena de castigo para perro","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"#2","p":30.0,"k":0},{"l":"#3","p":40.0,"k":0}],"f":"cadena-de-castigo-para-perro"},{"id":"p102","n":"Correa delgada con bandola peq","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":80.0,"k":0}],"f":"correa-delgada-con-bandola-peq"},{"id":"p103","n":"Pechera cinta ribete","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Talla #1","p":90.0,"k":0},{"l":"Talla #2","p":100.0,"k":0},{"l":"Talla #3","p":105.0,"k":0},{"l":"Talla #4","p":145.0,"k":0},{"l":"Talla #5","p":155.0,"k":0},{"l":"Talla #6","p":165.0,"k":0}],"f":"pechera-cinta-ribete"},{"id":"p104","n":"Nexgard para perro","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"2 a 3.5 kg","p":290.0,"k":0},{"l":"3.6 a 7.5 kg","p":300.0,"k":0},{"l":"7.6 a 15 kg","p":305.0,"k":0},{"l":"15.1 a 30 kg","p":320.0,"k":0},{"l":"30.1 a 60 kg","p":350.0,"k":0}],"f":"nexgard-para-perro","t":2},{"id":"p105","n":"Nexgard Combo para gato","m":"Gato","c":"Salud y antiparasitarios","o":[{"l":"0.8 a 2.5 kg","p":323.0,"k":0},{"l":"2.5 a 7.5 kg","p":344.0,"k":0}],"f":"nexgard-combo-para-gato"},{"id":"p106","n":"Correa redonda grande","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"correa-redonda-grande"},{"id":"p107","n":"Correa plana grande","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":120.0,"k":0}],"f":"correa-plana-grande"},{"id":"p108","n":"Collar de recuperación (isabelino)","m":"Perro y gato","c":"Salud y antiparasitarios","o":[{"l":"Talla XS","p":50.0,"k":0},{"l":"Talla M","p":75.0,"k":0},{"l":"Talla L","p":105.0,"k":0}],"f":"collar-de-recuperacion-isabelino"},{"id":"p109","n":"Shampoo insecticida Scabisin","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":220.0,"k":0}],"f":"shampoo-insecticida-scabisin"},{"id":"p110","n":"Jabón insecticida Scabisin","m":"Perro","c":"Salud y antiparasitarios","o":[{"l":"Pieza","p":90.0,"k":0}],"f":"jabon-insecticida-scabisin"},{"id":"p111","n":"Premios carnaza perro mediano","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"premios-carnaza-perro-mediano"},{"id":"p112","n":"Premio para perro patitas deshidratadas","m":"Perro","c":"Premios y snacks","o":[{"l":"Pieza","p":8.0,"k":0}],"f":"premio-para-perro-patitas-deshidratadas"},{"id":"p113","n":"Túnel para gato juguete","m":"Gato","c":"Juguetes","o":[{"l":"Pieza","p":80.0,"k":0}],"f":"tunel-para-gato-juguete"},{"id":"p114","n":"Juguetes varios gato","m":"Gato","c":"Juguetes","o":[{"l":"Pieza","p":12.0,"k":0}],"f":"juguetes-varios-gato"},{"id":"p115","n":"Juguete perro mordedera","m":"Perro","c":"Juguetes","o":[{"l":"Pieza","p":20.0,"k":0}],"f":"juguete-perro-mordedera"},{"id":"p116","n":"Collar reflejante para gato","m":"Gato","c":"Collares, correas y paseo","o":[{"l":"Pieza","p":15.0,"k":0}],"f":"collar-reflejante-para-gato"},{"id":"p117","n":"Nupec felino Indoor 5 kg","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":855.0,"k":0}],"f":"nupec-felino-indoor-5-kg"},{"id":"p118","n":"Nupec alimento húmedo cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-cachorro"},{"id":"p119","n":"Nupec alimento húmedo adulto","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-adulto"},{"id":"p120","n":"Nupec alimento húmedo felino Indoor","m":"Gato","c":"Alimento","o":[{"l":"Pieza","p":30.0,"k":0}],"f":"nupec-alimento-humedo-felino-indoor"},{"id":"p121","n":"Suéter polar","m":"Perro","c":"Ropa y accesorios","o":[{"l":"Talla #0","p":50.0,"k":0},{"l":"Talla #1","p":60.0,"k":0},{"l":"Talla #2","p":70.0,"k":0},{"l":"Talla #3","p":90.0,"k":0},{"l":"Talla #4","p":100.0,"k":0},{"l":"Talla #5","p":110.0,"k":0},{"l":"Talla #6","p":120.0,"k":0},{"l":"Talla #7","p":130.0,"k":0},{"l":"Talla #8","p":140.0,"k":0},{"l":"Talla #10","p":150.0,"k":0},{"l":"Talla #12","p":160.0,"k":0},{"l":"Talla #14","p":170.0,"k":0}],"f":"sueter-polar"},{"id":"p122","n":"Deslanador forma de garra","m":"Perro y gato","c":"Higiene y estética","o":[{"l":"Pieza","p":110.0,"k":0}],"f":"deslanador-forma-de-garra"},{"id":"p123","n":"Cadena de paseo","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"3 mm","p":50.0,"k":0},{"l":"3.5 mm","p":70.0,"k":0},{"l":"4 mm","p":80.0,"k":0},{"l":"4.5 mm","p":90.0,"k":0}],"f":"cadena-de-paseo"},{"id":"p124","n":"Plato de acero inoxidable","m":"Perro y gato","c":"Platos y comederos","o":[{"l":"Chico","p":80.0,"k":0},{"l":"Mediano","p":100.0,"k":0},{"l":"Grande","p":120.0,"k":0}],"f":"plato-de-acero-inoxidable"},{"id":"p125","n":"Bozal de cono","m":"Perro","c":"Collares, correas y paseo","o":[{"l":"Chico","p":90.0,"k":0},{"l":"Mediano","p":120.0,"k":0},{"l":"Grande","p":135.0,"k":0}],"f":"bozal-de-cono"},{"id":"p126","n":"Alimento húmedo Fidus cachorro","m":"Perro","c":"Alimento","o":[{"l":"Pieza","p":10.0,"k":0}],"f":"alimento-humedo-fidus-cachorro"}]</script>
 <script>
 (function () {
-  // Cambia este número por el de tu negocio: 52 + 10 dígitos, sin espacios.
-  var WHATSAPP = '52XXXXXXXXXX';
-  var waUrl = function (texto) { return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto); };
+  'use strict';
+  /* ===== CONFIGURACIÓN: cambia estos datos ===== */
+  var WHATSAPP = '52XXXXXXXXXX';          // 52 + 10 dígitos, sin espacios
+  var CARPETA_IMG = 'img/productos/';     // fotos: nombre-del-producto.webp (ver lista de fotos)
 
+  var waUrl = function (t) { return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t); };
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   document.body.classList.remove('no-js');
-  document.getElementById('anio').textContent = new Date().getFullYear();
+  $('#anio').textContent = new Date().getFullYear();
+  $$('[data-whatsapp]').forEach(function (a) { a.href = waUrl(a.getAttribute('data-whatsapp')); a.target = '_blank'; a.rel = 'noopener'; });
 
-  // Enlaces de WhatsApp
-  document.querySelectorAll('[data-whatsapp]').forEach(function (a) {
-    a.href = waUrl(a.getAttribute('data-whatsapp'));
-    a.target = '_blank';
-    a.rel = 'noopener';
-  });
+  /* ===== Animaciones al hacer scroll ===== */
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }) : null;
+  function observar(raiz) { $$('.revelar:not(.visible)', raiz).forEach(function (el) { io ? io.observe(el) : el.classList.add('visible'); }); }
 
-  // Menú móvil
-  var boton = document.querySelector('.menu-boton');
-  var menu = document.getElementById('menu');
-  var cerrar = function () { menu.classList.remove('abierto'); boton.setAttribute('aria-expanded', 'false'); boton.setAttribute('aria-label', 'Abrir menú'); };
-  boton.addEventListener('click', function () {
-    var abierto = menu.classList.toggle('abierto');
-    boton.setAttribute('aria-expanded', String(abierto));
-    boton.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-  });
-  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', cerrar); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('abierto')) { cerrar(); boton.focus(); } });
-
-  // Animaciones al hacer scroll
-  var elementos = document.querySelectorAll('.revelar');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entradas) {
-      entradas.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    elementos.forEach(function (el) { io.observe(el); });
-  } else {
-    elementos.forEach(function (el) { el.classList.add('visible'); });
+  /* ===== Pestañas (navegación por secciones) ===== */
+  var PANELES = ['inicio', 'tienda', 'nosotros', 'como-pedir', 'contacto'];
+  var TITULOS = { inicio: 'Esta Perrón | Alimento para mascotas a granel o por bulto', tienda: 'Tienda y precios | Esta Perrón', nosotros: 'Nosotros | Esta Perrón', 'como-pedir': 'Cómo pedir y preguntas | Esta Perrón', contacto: 'Contacto | Esta Perrón' };
+  var actual = null;
+  function leerHash() {
+    var h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+    var partes = h.split('?'), id = partes[0] || 'inicio', q = {};
+    (partes[1] || '').split('&').forEach(function (kv) { if (kv) { var p = kv.split('='); q[p[0]] = p[1] || ''; } });
+    return { id: PANELES.indexOf(id) >= 0 ? id : 'inicio', q: q };
   }
+  function mostrar(estado, enfocar) {
+    var id = estado.id;
+    if (id === 'tienda' && estado.q.cat !== undefined) aplicarFiltros({ cat: estado.q.cat, mascota: estado.q.mascota || '' });
+    if (id !== actual) {
+      PANELES.forEach(function (p) { $('#panel-' + p).hidden = p !== id; });
+      $$('[data-ir]').forEach(function (a) { if (a.closest('.pestanas, .barra-movil')) { a.getAttribute('data-ir') === id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); } });
+      document.title = TITULOS[id];
+      window.scrollTo(0, 0);
+      observar($('#panel-' + id));
+      if (enfocar) $('#panel-' + id).focus({ preventScroll: true });
+      actual = id;
+    }
+  }
+  window.addEventListener('hashchange', function () { mostrar(leerHash(), true); });
 
-  /* ===== Tienda y carrito ===== */
-  var PRODUCTOS = JSON.parse(document.getElementById('datos-productos').textContent);
+  /* ===== Datos de productos ===== */
+  var PRODUCTOS = JSON.parse($('#datos-productos').textContent);
+  var POR_ID = {}; PRODUCTOS.forEach(function (p) { POR_ID[p.id] = p; });
   var ICONO = {'Alimento':'c-alimento','Premios y snacks':'c-premios','Arena':'c-arena','Salud y antiparasitarios':'c-salud','Higiene y estética':'c-higiene','Collares, correas y paseo':'c-collares','Ropa y accesorios':'c-ropa','Camas, casas y transporte':'c-camas','Platos y comederos':'c-platos','Juguetes':'c-juguetes'};
-  var FONDO = ['#FC8D0C','#D3D98F','#F5F4E0'];
-  // Fotos: guarda cada imagen en esta carpeta con el nombre de archivo de la lista (ej. pedigree-adulto.webp).
-  var CARPETA_IMG = 'img/productos/';
-  var POR_PAGINA = 12, mostrados = POR_PAGINA, filtroMascota = '', filtroCat = '', texto = '';
-  var $grid = document.getElementById('productos'), $res = document.getElementById('resultados'), $mas = document.getElementById('ver-mas');
+  var FONDO = ['#FC8D0C', '#D3D98F', '#F5F4E0'];
   var pesos = function (n) { return '$' + n.toLocaleString('es-MX', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
-  var esc = function (t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; };
+  var esc = function (t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var norm = function (t) { return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var cantTxt = function (q, kg) { return kg ? (q % 1 ? q.toFixed(1) : q) + ' kg' : q + ' pza' + (q > 1 ? 's' : ''); };
+  var slug = function (t) { return norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); };
+  var minPrecio = function (p) { return Math.min.apply(null, p.o.map(function (o) { return o.p; })); };
 
+  /* Categorías en Inicio */
   var cats = [];
   PRODUCTOS.forEach(function (p) { if (cats.indexOf(p.c) < 0) cats.push(p.c); });
-  var $cat = document.getElementById('filtro-cat');
+  var conteo = {}; PRODUCTOS.forEach(function (p) { conteo[p.c] = (conteo[p.c] || 0) + 1; });
+  $('#lista-categorias').innerHTML = cats.map(function (c, i) {
+    return '<a class="cat" href="#tienda?cat=' + encodeURIComponent(c) + '"><span class="foto f-circulo cat-foto" style="background:' + FONDO[i % 3] + '"><img src="img/categorias/' + slug(c) + '.webp" alt="" loading="lazy" onload="this.parentNode.classList.add(\'con-foto\')" onerror="fotoError(this)"><span class="foto-hueco"><svg aria-hidden="true"><use href="#' + ICONO[c] + '"/></svg></span></span><strong>' + esc(c) + '</strong><small>' + conteo[c] + ' productos</small></a>';
+  }).join('');
+  var $cat = $('#filtro-cat');
   cats.forEach(function (c) { var o = document.createElement('option'); o.value = o.textContent = c; $cat.appendChild(o); });
 
+  /* Tarjeta de producto */
+  var estado = {};
+  function st(id) { return estado[id] || (estado[id] = { op: 0, q: 1 }); }
+  function precioHTML(o) { return pesos(o.p) + (o.k ? ' <small>por kg</small>' : ''); }
+  function tarjeta(p, i) {
+    var s = st(p.id), o = p.o[s.op];
+    var sel = p.o.length > 1 ? '<label class="sr" for="op-' + p.id + '-' + i + '">Presentación</label><select id="op-' + p.id + '-' + i + '" data-op>' +
+      p.o.map(function (x, j) { return '<option value="' + j + '"' + (j === s.op ? ' selected' : '') + '>' + esc(x.l) + ' · ' + pesos(x.p) + (x.k ? '/kg' : '') + '</option>'; }).join('') + '</select>' : '';
+    return '<article class="producto" data-id="' + p.id + '">' + (p.t ? '<span class="insignia">Más pedido</span>' : '') +
+      '<div class="producto-img" style="background:' + FONDO[i % 3] + '"><svg aria-hidden="true"><use href="#' + (ICONO[p.c] || 'c-alimento') + '"/></svg>' +
+      '<img src="' + CARPETA_IMG + p.f + '.webp" alt="' + esc(p.n) + '" loading="lazy" decoding="async" width="400" height="300" onload="this.parentNode.classList.add(\'con-foto\')" onerror="fotoError(this)"></div>' +
+      '<span class="producto-cat">' + esc(p.c) + '</span><h3>' + esc(p.n) + '</h3>' +
+      '<p class="precio" data-precio>' + precioHTML(o) + '</p>' + sel +
+      '<div class="producto-pie"><div class="cantidad"><button type="button" data-menos aria-label="Menos">−</button><output data-cant>' + cantTxt(s.q, o.k) + '</output><button type="button" data-mas aria-label="Más">+</button></div>' +
+      '<button class="btn btn-primario btn-agregar" type="button" data-agregar>Agregar</button></div></article>';
+  }
+  function conectarGrid(grid) {
+    grid.addEventListener('change', function (e) {
+      if (!e.target.matches('[data-op]')) return;
+      var card = e.target.closest('.producto'), p = POR_ID[card.dataset.id], s = st(p.id);
+      s.op = +e.target.value; s.q = 1; var o = p.o[s.op];
+      card.querySelector('[data-precio]').innerHTML = precioHTML(o);
+      card.querySelector('[data-cant]').textContent = cantTxt(s.q, o.k);
+    });
+    grid.addEventListener('click', function (e) {
+      var card = e.target.closest('.producto'); if (!card) return;
+      var p = POR_ID[card.dataset.id], s = st(p.id), o = p.o[s.op], paso = o.k ? 0.5 : 1, b;
+      if (e.target.closest('[data-mas]')) s.q = Math.min(s.q + paso, 99);
+      else if (e.target.closest('[data-menos]')) s.q = Math.max(s.q - paso, paso);
+      else if ((b = e.target.closest('[data-agregar]'))) {
+        agregar(p, s.op, s.q); s.q = 1;
+        b.textContent = '¡Listo!'; b.classList.add('listo');
+        setTimeout(function () { b.textContent = 'Agregar'; b.classList.remove('listo'); }, 1200);
+      } else return;
+      card.querySelector('[data-cant]').textContent = cantTxt(s.q, o.k);
+    });
+  }
+
+  /* Destacados */
+  var $dest = $('#destacados');
+  $dest.innerHTML = PRODUCTOS.filter(function (p) { return p.t; }).sort(function (a, b) { return a.t - b.t; }).map(tarjeta).join('');
+  conectarGrid($dest);
+
+  /* Tienda: filtros */
+  var POR_PAGINA = 12, mostrados = POR_PAGINA, filtro = { mascota: '', cat: '', texto: '', orden: '' };
+  var $grid = $('#productos'), $res = $('#resultados'), $mas = $('#ver-mas'), $buscar = $('#buscar'), $orden = $('#orden'), $limpiar = $('#limpiar');
   function filtrados() {
-    var q = norm(texto.trim());
-    return PRODUCTOS.filter(function (p) {
-      if (filtroMascota && p.m !== filtroMascota && !(p.m === 'Perro y gato' && filtroMascota !== 'Peces y tortugas')) return false;
-      if (filtroCat && p.c !== filtroCat) return false;
+    var q = norm(filtro.texto.trim());
+    var l = PRODUCTOS.filter(function (p) {
+      if (filtro.mascota && p.m !== filtro.mascota && !(p.m === 'Perro y gato' && filtro.mascota !== 'Peces y tortugas')) return false;
+      if (filtro.cat && p.c !== filtro.cat) return false;
       if (q && norm(p.n + ' ' + p.c).indexOf(q) < 0) return false;
       return true;
     });
-  }
-  function tarjeta(p, i) {
-    var o = p.o[0], varias = p.o.length > 1;
-    var sel = varias ? '<label class="sr" for="op-' + p.id + '">Presentación</label><select id="op-' + p.id + '" data-op>' +
-      p.o.map(function (x, j) { return '<option value="' + j + '">' + esc(x.l) + ' · ' + pesos(x.p) + (x.k ? '/kg' : '') + '</option>'; }).join('') + '</select>' : '';
-    return '<article class="producto" data-id="' + p.id + '">' +
-      '<div class="producto-img" style="background:' + FONDO[i % 3] + '"><svg aria-hidden="true"><use href="#' + (ICONO[p.c] || 'c-alimento') + '"/></svg>' +
-        '<img src="' + CARPETA_IMG + p.f + '.webp" alt="' + esc(p.n) + '" loading="lazy" decoding="async" width="400" height="300" onload="this.parentNode.classList.add(\'con-foto\')" onerror="this.remove()"></div>' +
-      '<span class="producto-cat">' + esc(p.c) + '</span>' +
-      '<h3>' + esc(p.n) + '</h3>' +
-      '<p class="precio" data-precio>' + pesos(o.p) + (o.k ? ' <small>por kg</small>' : '') + '</p>' + sel +
-      '<div class="producto-pie"><div class="cantidad"><button type="button" data-menos aria-label="Menos">−</button><output data-cant>' + cantTxt(o.k ? 1 : 1, o.k) + '</output><button type="button" data-mas aria-label="Más">+</button></div>' +
-      '<button class="btn btn-primario btn-agregar" type="button" data-agregar>Agregar</button></div></article>';
+    if (filtro.orden === 'asc') l.sort(function (a, b) { return minPrecio(a) - minPrecio(b); });
+    else if (filtro.orden === 'desc') l.sort(function (a, b) { return minPrecio(b) - minPrecio(a); });
+    else if (filtro.orden === 'az') l.sort(function (a, b) { return a.n.localeCompare(b.n, 'es'); });
+    else l.sort(function (a, b) { return (a.t || 99) - (b.t || 99); });
+    return l;
   }
   function pintar() {
-    var lista = filtrados();
-    $grid.innerHTML = lista.slice(0, mostrados).map(tarjeta).join('');
-    $res.textContent = lista.length ? lista.length + (lista.length === 1 ? ' producto' : ' productos') : 'No encontramos productos. Prueba con otra búsqueda o pregúntanos por WhatsApp.';
-    $mas.parentElement.hidden = lista.length <= mostrados;
+    var l = filtrados();
+    $grid.innerHTML = l.length ? l.slice(0, mostrados).map(tarjeta).join('') :
+      '<div class="vacio-tienda">No encontramos productos con esos filtros.<br>Prueba otra búsqueda o <a href="' + waUrl('Hola Esta Perrón, ¿tienen ' + filtro.texto + '?') + '" target="_blank" rel="noopener">pregúntanos por WhatsApp</a>.</div>';
+    $res.textContent = l.length + (l.length === 1 ? ' producto' : ' productos');
+    $mas.parentElement.hidden = l.length <= mostrados;
+    $limpiar.hidden = !(filtro.mascota || filtro.cat || filtro.texto || filtro.orden);
   }
-  document.querySelectorAll('.chip').forEach(function (b) {
-    b.addEventListener('click', function () {
-      document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      filtroMascota = b.getAttribute('data-mascota'); mostrados = POR_PAGINA; pintar();
-    });
-  });
-  $cat.addEventListener('change', function () { filtroCat = $cat.value; mostrados = POR_PAGINA; pintar(); });
-  var t0; document.getElementById('buscar').addEventListener('input', function (e) { clearTimeout(t0); t0 = setTimeout(function () { texto = e.target.value; mostrados = POR_PAGINA; pintar(); }, 150); });
+  function aplicarFiltros(f) {
+    if (f.mascota !== undefined) { filtro.mascota = f.mascota; $$('.chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-mascota') === f.mascota)); }); }
+    if (f.cat !== undefined) { filtro.cat = f.cat; $cat.value = f.cat; }
+    if (f.texto !== undefined) { filtro.texto = f.texto; $buscar.value = f.texto; }
+    if (f.orden !== undefined) { filtro.orden = f.orden; $orden.value = f.orden; }
+    mostrados = POR_PAGINA; pintar();
+  }
+  $$('.chip').forEach(function (b) { b.addEventListener('click', function () { aplicarFiltros({ mascota: b.getAttribute('data-mascota') }); }); });
+  $cat.addEventListener('change', function () { aplicarFiltros({ cat: $cat.value }); });
+  $orden.addEventListener('change', function () { aplicarFiltros({ orden: $orden.value }); });
+  var t0; $buscar.addEventListener('input', function () { clearTimeout(t0); t0 = setTimeout(function () { filtro.texto = $buscar.value; mostrados = POR_PAGINA; pintar(); }, 150); });
+  $limpiar.addEventListener('click', function () { aplicarFiltros({ mascota: '', cat: '', texto: '', orden: '' }); });
   $mas.addEventListener('click', function () { mostrados += POR_PAGINA; pintar(); });
+  conectarGrid($grid);
 
-  // estado de cantidad por tarjeta
-  var estado = {};
-  function st(id) { return estado[id] || (estado[id] = { op: 0, q: 1 }); }
-  $grid.addEventListener('change', function (e) {
-    if (!e.target.matches('[data-op]')) return;
-    var card = e.target.closest('.producto'), p = PRODUCTOS.find(function (x) { return x.id === card.dataset.id; }), s = st(p.id);
-    s.op = +e.target.value; s.q = 1; var o = p.o[s.op];
-    card.querySelector('[data-precio]').innerHTML = pesos(o.p) + (o.k ? ' <small>por kg</small>' : '');
-    card.querySelector('[data-cant]').textContent = cantTxt(s.q, o.k);
-  });
-  $grid.addEventListener('click', function (e) {
-    var card = e.target.closest('.producto'); if (!card) return;
-    var p = PRODUCTOS.find(function (x) { return x.id === card.dataset.id; }), s = st(p.id), o = p.o[s.op], paso = o.k ? 0.5 : 1;
-    if (e.target.closest('[data-mas]')) { s.q = Math.min(s.q + paso, 99); }
-    else if (e.target.closest('[data-menos]')) { s.q = Math.max(s.q - paso, paso); }
-    else if (e.target.closest('[data-agregar]')) { agregar(p, s.op, s.q); s.q = 1; }
-    else return;
-    card.querySelector('[data-cant]').textContent = cantTxt(s.q, o.k);
-  });
-
-  // carrito
+  /* ===== Carrito ===== */
   var CLAVE = 'estaperron-carrito', carrito = [];
   try { carrito = JSON.parse(localStorage.getItem(CLAVE)) || []; } catch (e) { carrito = []; }
-  carrito = carrito.filter(function (l) { var p = PRODUCTOS.find(function (x) { return x.id === l.id; }); return p && p.o[l.op]; });
+  carrito = carrito.filter(function (l) { return POR_ID[l.id] && POR_ID[l.id].o[l.op]; });
   function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(carrito)); } catch (e) {} }
-  function info(l) { var p = PRODUCTOS.find(function (x) { return x.id === l.id; }); return { p: p, o: p.o[l.op] }; }
+  function info(l) { var p = POR_ID[l.id]; return { p: p, o: p.o[l.op] }; }
   function total() { return carrito.reduce(function (t, l) { return t + info(l).o.p * l.q; }, 0); }
-  var $lineas = document.getElementById('carrito-lineas'), $total = document.getElementById('carrito-total'), $cont = document.querySelector('.contador'), $btnCar = document.querySelector('.btn-carrito');
+  var $lineas = $('#carrito-lineas'), $total = $('#carrito-total'), $cont = $('.contador'), $btnCar = $('.btn-carrito');
+  function etiquetaOp(x) { return x.o.k ? 'A granel' : x.p.o.length > 1 ? x.o.l : ''; }
   function pintarCarrito() {
     var n = carrito.length;
     $cont.hidden = !n; $cont.textContent = n;
     $btnCar.setAttribute('aria-label', 'Abrir carrito, ' + n + ' producto' + (n === 1 ? '' : 's'));
     $total.textContent = pesos(total());
-    if (!n) { $lineas.innerHTML = '<p class="vacio">Tu carrito está vacío.<br>Agrega productos desde la tienda.</p>'; return; }
+    if (!n) { $lineas.innerHTML = '<div class="vacio"><p>Tu carrito está vacío.</p><a class="btn btn-secundario" href="#tienda" data-ir="tienda" data-cerrar-carrito>Ir a la tienda</a></div>'; return; }
     $lineas.innerHTML = carrito.map(function (l, i) {
-      var x = info(l), paso = x.o.k ? 0.5 : 1;
-      return '<div class="linea"><div><div class="linea-nombre">' + esc(x.p.n) + '</div><div class="linea-op">' + (x.o.k ? 'A granel · ' : x.p.o.length > 1 ? esc(x.o.l) + ' · ' : '') + pesos(x.o.p) + (x.o.k ? '/kg' : '') + '</div></div>' +
+      var x = info(l), op = etiquetaOp(x);
+      return '<div class="linea"><div><div class="linea-nombre">' + esc(x.p.n) + '</div><div class="linea-op">' + (op ? esc(op) + ' · ' : '') + pesos(x.o.p) + (x.o.k ? '/kg' : '') + '</div></div>' +
         '<div class="linea-total">' + pesos(x.o.p * l.q) + '</div>' +
         '<div class="linea-acc"><div class="cantidad"><button type="button" data-l-menos="' + i + '" aria-label="Menos ' + esc(x.p.n) + '">−</button><output>' + cantTxt(l.q, x.o.k) + '</output><button type="button" data-l-mas="' + i + '" aria-label="Más ' + esc(x.p.n) + '">+</button></div>' +
         '<button type="button" class="quitar" data-l-quitar="' + i + '">Quitar</button></div></div>';
     }).join('');
   }
-  var $toast = document.getElementById('toast'), tt;
-  function aviso(m) { $toast.textContent = m; $toast.classList.add('ver'); clearTimeout(tt); tt = setTimeout(function () { $toast.classList.remove('ver'); }, 2200); }
+  var $toast = $('#toast'), tt;
+  function aviso(m) {
+    $toast.innerHTML = esc(m) + '<button type="button" data-abrir-carrito>Ver carrito</button>';
+    $toast.classList.add('ver'); clearTimeout(tt); tt = setTimeout(function () { $toast.classList.remove('ver'); }, 2600);
+  }
+  $toast.addEventListener('click', function (e) { if (e.target.closest('[data-abrir-carrito]')) abrir(); });
   function agregar(p, op, q) {
     var l = carrito.find(function (x) { return x.id === p.id && x.op === op; });
     if (l) l.q = Math.min(l.q + q, 99); else carrito.push({ id: p.id, op: op, q: q });
     guardar(); pintarCarrito(); aviso('Agregado: ' + p.n);
+    $cont.classList.remove('salto'); void $cont.offsetWidth; $cont.classList.add('salto');
   }
   $lineas.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
@@ -721,63 +1061,57 @@ body.carrito-abierto{overflow:hidden}
     guardar(); pintarCarrito();
   });
   var ultimoFoco;
-  function abrir() { $toast.classList.remove('ver'); ultimoFoco = document.activeElement; document.body.classList.add('carrito-abierto'); $btnCar.setAttribute('aria-expanded', 'true'); setTimeout(function () { document.querySelector('.carrito .cerrar').focus(); }, 50); }
-  function cerrarCarrito() { document.body.classList.remove('carrito-abierto'); $btnCar.setAttribute('aria-expanded', 'false'); if (ultimoFoco) ultimoFoco.focus(); }
+  function abrir() { $toast.classList.remove('ver'); ultimoFoco = document.activeElement; document.body.classList.add('carrito-abierto'); $btnCar.setAttribute('aria-expanded', 'true'); setTimeout(function () { $('.carrito .cerrar').focus(); }, 60); }
+  function cerrarCarrito() { document.body.classList.remove('carrito-abierto'); $btnCar.setAttribute('aria-expanded', 'false'); if (ultimoFoco && document.contains(ultimoFoco)) ultimoFoco.focus(); }
   $btnCar.addEventListener('click', abrir);
-  document.querySelectorAll('[data-cerrar-carrito]').forEach(function (b) { b.addEventListener('click', cerrarCarrito); });
+  document.addEventListener('click', function (e) { if (e.target.closest('[data-cerrar-carrito]')) cerrarCarrito(); });
   document.addEventListener('keydown', function (e) {
     if (!document.body.classList.contains('carrito-abierto')) return;
     if (e.key === 'Escape') cerrarCarrito();
-    if (e.key === 'Tab') { // mantener el foco dentro del carrito
-      var f = document.querySelectorAll('#carrito button, #carrito input:not([hidden])'), pri = f[0], ult = f[f.length - 1];
+    if (e.key === 'Tab') {
+      var f = $$('#carrito button, #carrito a, #carrito input:not([hidden])'), pri = f[0], ult = f[f.length - 1];
       if (e.shiftKey && document.activeElement === pri) { e.preventDefault(); ult.focus(); }
       else if (!e.shiftKey && document.activeElement === ult) { e.preventDefault(); pri.focus(); }
     }
   });
-  var $ped = document.getElementById('form-pedido'), $dir = document.getElementById('ped-dir'), $err = document.getElementById('err-pedido');
+  var $ped = $('#form-pedido'), $dir = $('#ped-dir'), $err = $('#err-pedido');
   $ped.addEventListener('change', function (e) { if (e.target.name === 'entrega') $dir.hidden = e.target.value !== 'A domicilio'; });
   $ped.addEventListener('submit', function (e) {
     e.preventDefault();
     var nombre = $ped.nombre.value.trim(), entrega = $ped.entrega.value, dir = $dir.value.trim();
     var msg = !carrito.length ? 'Agrega al menos un producto.' : !nombre ? 'Escribe tu nombre.' : (entrega === 'A domicilio' && !dir) ? 'Escribe la dirección de entrega.' : '';
-    $err.textContent = msg; if (msg) return;
+    $err.textContent = msg;
+    $ped.nombre.setAttribute('aria-invalid', String(!nombre && !!carrito.length));
+    if (msg) { (!nombre ? $ped.nombre : $dir).focus(); return; }
     var txt = 'Hola Esta Perrón, quiero hacer este pedido:\n\n' + carrito.map(function (l) {
-      var x = info(l); return '• ' + cantTxt(l.q, x.o.k) + ' — ' + x.p.n + (x.o.k ? ' (a granel)' : x.p.o.length > 1 ? ' (' + x.o.l + ')' : '') + ' = ' + pesos(x.o.p * l.q);
+      var x = info(l), op = etiquetaOp(x);
+      return '• ' + cantTxt(l.q, x.o.k) + ' — ' + x.p.n + (op ? ' (' + op.toLowerCase() + ')' : '') + ' = ' + pesos(x.o.p * l.q);
     }).join('\n') + '\n\nTotal estimado: ' + pesos(total()) + '\nEntrega: ' + entrega + (dir ? ' — ' + dir : '') + '\nNombre: ' + nombre;
     window.open(waUrl(txt), '_blank', 'noopener');
   });
-  pintar(); pintarCarrito();
 
-  // Formulario con validación
-  var form = document.getElementById('form-contacto');
+  /* ===== Formulario de contacto ===== */
+  var form = $('#form-contacto');
   var reglas = {
     nombre: function (v) { return v.trim().length >= 2 ? '' : 'Escribe tu nombre.'; },
     telefono: function (v) { return /^\d{10}$/.test(v.replace(/\D/g, '')) ? '' : 'Escribe un teléfono de 10 dígitos.'; },
     mascota: function (v) { return v ? '' : 'Elige tu mascota.'; },
-    mensaje: function (v) { return v.trim().length >= 5 ? '' : 'Cuéntanos qué necesitas.'; }
+    mensaje: function (v) { return v.trim().length >= 5 ? '' : 'Cuéntanos en qué te ayudamos.'; }
   };
-  var validar = function (campo) {
-    var msg = reglas[campo.name](campo.value);
-    document.getElementById('err-' + campo.name).textContent = msg;
-    campo.setAttribute('aria-invalid', msg ? 'true' : 'false');
-    return !msg;
-  };
-  Object.keys(reglas).forEach(function (n) {
-    form.elements[n].addEventListener('blur', function () { validar(form.elements[n]); });
-  });
+  function validar(c) { var m = reglas[c.name](c.value); $('#err-' + c.name).textContent = m; c.setAttribute('aria-invalid', m ? 'true' : 'false'); return !m; }
+  Object.keys(reglas).forEach(function (n) { form.elements[n].addEventListener('blur', function () { validar(form.elements[n]); }); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var primeroInvalido = null;
-    Object.keys(reglas).forEach(function (n) {
-      if (!validar(form.elements[n]) && !primeroInvalido) primeroInvalido = form.elements[n];
-    });
-    if (primeroInvalido) { primeroInvalido.focus(); return; }
+    var malo = null;
+    Object.keys(reglas).forEach(function (n) { if (!validar(form.elements[n]) && !malo) malo = form.elements[n]; });
+    if (malo) { malo.focus(); return; }
     var f = form.elements;
-    var texto = 'Hola Esta Perrón, soy ' + f.nombre.value.trim() +
-      ' (tel. ' + f.telefono.value.replace(/\D/g, '') + ').\nMascota: ' + f.mascota.value +
-      '\nNecesito: ' + f.mensaje.value.trim();
-    window.open(waUrl(texto), '_blank', 'noopener');
+    window.open(waUrl('Hola Esta Perrón, soy ' + f.nombre.value.trim() + ' (tel. ' + f.telefono.value.replace(/\D/g, '') + ').\nMascota: ' + f.mascota.value + '\n' + f.mensaje.value.trim()), '_blank', 'noopener');
   });
+
+  /* ===== Inicio ===== */
+  pintar(); pintarCarrito();
+  mostrar(leerHash(), false);
 })();
 </script>
 </body>

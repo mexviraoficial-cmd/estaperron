@@ -117,12 +117,13 @@ button{font-family:inherit}
 .panel:focus{outline:none}
 
 /* ===== Inicio ===== */
-.hero{padding-block:clamp(2.5rem,7vw,5rem)}
-.hero .contenedor{display:grid;gap:2.5rem;align-items:center}
-.hero h1{font-size:clamp(2.5rem,6.6vw,4.4rem)}
-.titular{display:flex;flex-direction:column;align-items:flex-start;gap:.08em;font-size:clamp(2.4rem,6.2vw,4.3rem)}
+.hero{padding-block:clamp(1.75rem,4vw,3rem)}
+.hero .contenedor{display:grid;gap:1.75rem;align-items:center}
+.hero .etiqueta{margin-bottom:.55rem}
+
+.titular{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:.98;font-size:clamp(2.1rem,4.6vw,3.35rem)}
 .titular .t1{display:block}
-.titular .t2{display:block;font-size:1.22em;line-height:1;color:var(--naranja);-webkit-text-stroke:.07em var(--cafe);paint-order:stroke fill;text-shadow:.06em .07em 0 var(--cafe);transform:rotate(-2.5deg);transform-origin:left center;margin:.12em 0 .14em -.02em;animation:rebote .7s cubic-bezier(.3,1.6,.5,1) .15s both}
+.titular .t2{display:block;font-size:1.22em;line-height:1;color:var(--naranja);-webkit-text-stroke:.07em var(--cafe);paint-order:stroke fill;text-shadow:.06em .07em 0 var(--cafe);transform:rotate(-2.5deg);transform-origin:left center;margin:.06em 0 0 -.02em;animation:rebote .7s cubic-bezier(.3,1.6,.5,1) .15s both}
 .titular .t2b{transform:rotate(1.5deg);margin-top:0;margin-left:.35em;animation-name:rebote2;animation-delay:.3s}
 @keyframes rebote2{from{opacity:0;transform:rotate(1.5deg) scale(.6)}to{opacity:1;transform:rotate(1.5deg) scale(1)}}
 .titular .t2 .o{font-size:.62em;color:var(--cafe);-webkit-text-stroke:0;text-shadow:none;vertical-align:.18em;margin:0 .08em}
@@ -131,9 +132,9 @@ button{font-family:inherit}
 .titular .pincel::before{content:"";position:absolute;inset:0;background:var(--olivo);border-radius:.35em .55em .3em .6em/.6em .3em .55em .35em;z-index:-1;box-shadow:.06em .07em 0 var(--cafe)}
 .titular .huella-tit{display:inline-block;width:.62em;height:.62em;color:var(--naranja);vertical-align:.05em;margin-left:.12em;transform:rotate(18deg);filter:drop-shadow(.04em .05em 0 var(--cafe))}
 @keyframes rebote{from{opacity:0;transform:rotate(-2.5deg) scale(.6)}to{opacity:1;transform:rotate(-2.5deg) scale(1)}}
-.hero-sub{font-size:clamp(1.08rem,2.1vw,1.27rem);margin-top:1.1rem;max-width:34rem}
-.hero-acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-.hero-datos{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.8rem;padding:0;list-style:none;font-weight:700}
+.hero-sub{font-size:clamp(1.05rem,1.8vw,1.18rem);margin-top:.9rem;max-width:34rem}
+.hero-acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.25rem}
+.hero-datos{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin-top:1.1rem;padding:0;list-style:none;font-weight:700}
 .hero-datos li{display:flex;align-items:center;gap:.4rem}
 .hero-datos svg{width:20px;height:20px;color:var(--olivo-texto)}
 .hero-visual{position:relative;aspect-ratio:1/.85;max-width:520px;width:100%;justify-self:center}
@@ -325,6 +326,31 @@ button{font-family:inherit}
 .collage .estrella{position:absolute;right:30%;top:-4%;z-index:3}
 .collage .c1,.collage .c2,.collage .c3{z-index:2}
 
+.collage{max-width:500px}
+.collage .c1{left:6%;top:6%;width:58%;height:84%}
+.collage .c2{right:2%;top:4%;width:38%}
+.collage .c3{position:absolute;right:3%;bottom:6%;width:40%;height:38%}
+.collage .estrella{right:auto;left:44%;top:-2%}
+.collage .logo-sticker{left:-3%;bottom:2%;width:40%}
+.tarjeta-granel{background:var(--olivo);color:var(--crema);border:3px solid var(--cafe);border-radius:60px 10px 60px 10px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:1rem 1.1rem;overflow:hidden;z-index:2}
+.tarjeta-granel svg{position:absolute;right:-12%;bottom:-14%;width:70%;height:70%;color:var(--naranja);opacity:.9;transform:rotate(-18deg)}
+.tarjeta-granel strong{font-family:var(--titulo);font-size:clamp(1.25rem,2.3vw,1.7rem);line-height:1;position:relative}
+.tarjeta-granel small{font-weight:800;font-size:.78rem;margin-top:.35rem;position:relative}
+.sticker-collage{position:absolute;left:30%;bottom:-3%;z-index:4;transform:rotate(3deg);font-size:.88rem}
+.forma-deco{position:absolute;border-radius:50%;z-index:1;pointer-events:none}
+.circulo-naranja{width:22%;aspect-ratio:1;background:var(--naranja);opacity:.25;left:-6%;top:20%}
+.anillo{width:30%;aspect-ratio:1;border:3px dashed var(--olivo);opacity:.45;right:-6%;top:42%}
+.circulo-olivo{width:9%;aspect-ratio:1;background:var(--olivo);left:60%;top:46%;opacity:.55}
+.hero-fondo{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+.hf1{width:340px;height:340px;background:var(--naranja);opacity:.08;left:-120px;top:-110px}
+.hf2{width:260px;height:260px;border:3px dashed var(--naranja);opacity:.25;left:38%;bottom:-150px}
+.hf3{width:420px;height:420px;background:var(--olivo);opacity:.07;right:-140px;bottom:-200px}
+.hf4{width:18px;height:18px;background:var(--naranja);opacity:.5;left:41%;top:16%}
+.hf5{width:12px;height:12px;background:var(--olivo);opacity:.6;left:6%;top:52%}
+.hf6{width:14px;height:14px;background:var(--cafe);opacity:.25;right:46%;top:8%}
+@media (min-width:900px){.hero .contenedor{grid-template-columns:1.12fr .88fr}}
+@media (max-width:599px){.sticker-collage{font-size:.75rem;left:24%}.hf2,.hf4{display:none}.collage .estrella{left:40%}}
+
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}
 @media (min-width:900px){.split{grid-template-columns:1fr 1fr}.split.invertido > :first-child{order:2}}
@@ -503,11 +529,11 @@ body.carrito-abierto{overflow:hidden}
 
   <!-- ================= INICIO ================= -->
   <div class="panel" id="panel-inicio" data-panel="inicio" tabindex="-1" aria-labelledby="titulo-hero">
-    <section class="hero relativo puntos"><svg class="deco huella naranja" style="left:2%;top:7%;width:46px;height:46px;--r:rotate(-20deg);transform:rotate(-20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:9%;top:2%;width:30px;height:30px;--r:rotate(-5deg);transform:rotate(-5deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="left:30%;top:3%;width:36px;height:36px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:30%;width:58px;height:58px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="left:52%;top:46%;width:34px;height:34px;--r:rotate(-25deg);transform:rotate(-25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="left:46%;bottom:5%;width:52px;height:52px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:3%;bottom:6%;width:40px;height:40px;--r:rotate(30deg);transform:rotate(30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe" style="left:20%;bottom:2%;width:28px;height:28px;--r:rotate(-15deg);transform:rotate(-15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="right:2%;top:6%;width:44px;height:44px;--r:rotate(35deg);transform:rotate(35deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="right:1%;bottom:28%;width:50px;height:50px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="right:8%;bottom:4%;width:32px;height:32px;--r:rotate(-30deg);transform:rotate(-30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="right:40%;bottom:16%;width:26px;height:26px;--r:rotate(10deg);transform:rotate(10deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:67%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:74%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:81%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:88%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg>
+    <section class="hero relativo puntos"><span class="hero-fondo hf1"></span><span class="hero-fondo hf2"></span><span class="hero-fondo hf3"></span><span class="hero-fondo hf4"></span><span class="hero-fondo hf5"></span><span class="hero-fondo hf6"></span><svg class="deco huella naranja" style="left:2%;top:7%;width:46px;height:46px;--r:rotate(-20deg);transform:rotate(-20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:9%;top:2%;width:30px;height:30px;--r:rotate(-5deg);transform:rotate(-5deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="left:30%;top:3%;width:36px;height:36px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:30%;width:58px;height:58px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="left:52%;top:46%;width:34px;height:34px;--r:rotate(-25deg);transform:rotate(-25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="left:46%;bottom:5%;width:52px;height:52px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:3%;bottom:6%;width:40px;height:40px;--r:rotate(30deg);transform:rotate(30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe" style="left:20%;bottom:2%;width:28px;height:28px;--r:rotate(-15deg);transform:rotate(-15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="right:2%;top:6%;width:44px;height:44px;--r:rotate(35deg);transform:rotate(35deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="right:1%;bottom:28%;width:50px;height:50px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="right:8%;bottom:4%;width:32px;height:32px;--r:rotate(-30deg);transform:rotate(-30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="right:40%;bottom:16%;width:26px;height:26px;--r:rotate(10deg);transform:rotate(10deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:67%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:74%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:81%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:88%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg>
       <div class="contenedor">
         <div class="revelar">
           <span class="etiqueta">Tienda de mascotas en Las Palmas, Mérida</span>
-          <h1 id="titulo-hero" class="titular"><span class="t1">La croqueta de tu mascota,</span> <span class="t2">por kilo</span> <span class="t2 t2b"><span class="o">o</span> por bulto,</span> <span class="t3">sin salir de <span class="pincel">tu casa</span>.<svg class="huella-tit" aria-hidden="true"><use href="#i-huella"/></svg></span></h1>
+          <h1 id="titulo-hero" class="titular"><span class="t1">La croqueta de tu mascota,</span> <span class="t2">por kilo</span> <span class="t2 t2b"><span class="o">o</span> por bulto,</span> <span class="t3">sin salir de <span style="white-space:nowrap"><span class="pincel">casa</span>.<svg class="huella-tit" aria-hidden="true"><use href="#i-huella"/></svg></span></span></h1>
           <p class="hero-sub">Compra solo lo que necesitas o ahorra con el costal completo. Arma tu pedido en línea y te lo confirmamos por WhatsApp.</p>
           <div class="hero-acciones">
             <a class="btn btn-primario" href="#tienda" data-ir="tienda"><svg aria-hidden="true"><use href="#i-tienda"/></svg>Ver productos y precios</a>
@@ -518,12 +544,13 @@ body.carrito-abierto{overflow:hidden}
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Marcas originales</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pedidos por WhatsApp</li>
           </ul>
-          <p style="margin-top:1.5rem"><span class="sticker">+120 productos con precio en línea</span></p>
         </div>
         <div class="collage revelar">
           <figure class="foto f-arco c1 sombra" style="margin:0"><img src="img/fotos/portada-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto principal: tu mascota o tu tienda<br><small style="font-weight:600">img/fotos/portada-1.webp</small></figcaption></figure>
           <figure class="foto f-circulo c2 sombra" style="margin:0"><img src="img/fotos/portada-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 2<br><small style="font-weight:600">img/fotos/portada-2.webp</small></figcaption></figure>
-          <figure class="foto f-hoja c3 sombra" style="margin:0"><img src="img/fotos/portada-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 3<br><small style="font-weight:600">img/fotos/portada-3.webp</small></figcaption></figure>
+          <div class="c3 tarjeta-granel sombra" aria-hidden="true"><svg><use href="#i-huella"/></svg><strong>Por kilo<br>o bulto</strong><small>Croquetas a granel</small></div>
+          <span class="sticker sticker-collage">+120 productos con precio</span>
+          <span class="forma-deco circulo-naranja"></span><span class="forma-deco anillo"></span><span class="forma-deco circulo-olivo"></span>
           <img class="logo-sticker" src="esta-perron-logo.webp" alt="" width="480" height="300">
           <div class="estrella" aria-hidden="true"><svg><use href="#i-estrella"/></svg><span>¡A<br>granel!</span></div>
         </div>

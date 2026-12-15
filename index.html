@@ -31,6 +31,8 @@ function fotoError(img){ if(!img.dataset.jpg && /\.webp$/.test(img.src)){ img.da
   "url": "https://[TU-DOMINIO].mx/",
   "telephone": "+52 [TU TELÉFONO]",
   "priceRange": "$",
+  "geo": {"@type": "GeoCoordinates","latitude": 20.9497153,"longitude": -89.6202764},
+  "hasMap": "https://maps.app.goo.gl/J4CStqqoeai3Jo7m8",
   "address": {"@type": "PostalAddress","streetAddress": "[CALLE Y NÚMERO]","addressLocality": "[CIUDAD]","addressRegion": "[ESTADO]","postalCode": "[C.P.]","addressCountry": "MX"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "[HH:MM]","closes": "[HH:MM]"}],
   "sameAs": ["[URL FACEBOOK]", "[URL INSTAGRAM]"]
@@ -270,7 +272,8 @@ button{font-family:inherit}
 .datos svg{width:26px;height:26px;color:var(--naranja);flex:none;margin-top:2px}
 .datos strong{display:block;color:var(--naranja);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
 .datos a{text-decoration:none}.datos a:hover{text-decoration:underline}
-.mapa{margin-top:1.5rem;border-radius:18px;border:2px dashed rgba(245,244,224,.5);min-height:180px;display:grid;place-items:center;text-align:center;padding:1rem;font-weight:700}
+.mapa{margin-top:1.5rem;border-radius:18px;border:3px solid var(--naranja);overflow:hidden;height:260px;background:var(--crema)}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
 .formulario{background:var(--blanco);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem);border:2px solid var(--cafe);box-shadow:var(--sombra)}
 .formulario h3{margin-bottom:1.1rem;font-size:1.65rem}
 .campo{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem}
@@ -863,7 +866,8 @@ body.carrito-abierto{overflow:hidden}
               <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
               <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[TU NÚMERO]</a></div></li>
             </ul>
-            <div class="mapa">[Aquí va el mapa de Google Maps: en Maps busca tu tienda › Compartir › Insertar un mapa, y pega ese código en este lugar]</div>
+            <div class="mapa"><iframe title="Ubicación de Esta Perrón en Google Maps" src="https://maps.google.com/maps?q=20.9497153,-89.6202764&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+            <a class="btn btn-primario" style="margin-top:1rem;width:100%" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
           </div>
           <form class="formulario revelar" id="form-contacto" novalidate>
             <h3>Mándanos un mensaje</h3>
@@ -909,7 +913,7 @@ body.carrito-abierto{overflow:hidden}
       </div>
       <div>
         <h3>Visítanos</h3>
-        <ul><li>[CALLE Y NÚMERO]</li><li>[COLONIA, CIUDAD, C.P.]</li><li>Lunes a sábado, [HORA] a [HORA]</li></ul>
+        <ul><li><a href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver ubicación en Google Maps</a></li><li>[CALLE Y NÚMERO]</li><li>[COLONIA, CIUDAD, C.P.]</li><li>Lunes a sábado, [HORA] a [HORA]</li></ul>
       </div>
       <div>
         <h3>Síguenos</h3>

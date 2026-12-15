@@ -352,6 +352,36 @@ button{font-family:inherit}
 @media (min-width:900px){.hero .contenedor{grid-template-columns:1.12fr .88fr}}
 @media (max-width:599px){.sticker-collage{font-size:.72rem;left:3%;bottom:0}.hf2,.hf4{display:none}.collage .estrella{left:44%;top:42%;width:84px;height:84px;font-size:.75rem}}
 
+
+/* ===== Animación de entrada de la portada ===== */
+@keyframes ent-subir{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes ent-izq{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
+@keyframes ent-pop{0%{opacity:0;transform:scale(.55)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes ent-giro{0%{opacity:0;transform:rotate(-14deg) scale(.55)}70%{opacity:1;transform:rotate(5deg) scale(1.05)}100%{opacity:1;transform:rotate(3deg) scale(1)}}
+@keyframes ent-derecha{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes ent-estrella{0%{opacity:0;transform:rotate(-200deg) scale(.2)}75%{opacity:1;transform:rotate(12deg) scale(1.1)}100%{opacity:1;transform:rotate(0) scale(1)}}
+@keyframes balanceo{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg) scale(1.05)}}
+@keyframes ent-caer{0%{opacity:0;transform:translateY(-46px) rotate(-12deg)}70%{opacity:1;transform:translateY(4px) rotate(5deg)}100%{opacity:1;transform:rotate(3deg)}}
+@keyframes ent-pincel{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes ent-huella{0%{opacity:0;transform:rotate(-40deg) scale(0)}70%{opacity:1;transform:rotate(28deg) scale(1.3)}100%{opacity:1;transform:rotate(18deg) scale(1)}}
+@keyframes latido-a{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(-2.5deg) scale(1.045)}}
+@keyframes latido-b{0%,100%{transform:rotate(1.5deg) scale(1)}50%{transform:rotate(1.5deg) scale(1.045)}}
+.hero .etiqueta{animation:ent-izq .6s ease-out .05s both}
+.titular .t1{animation:ent-subir .6s ease-out .15s both}
+.titular .t2{animation:rebote .7s cubic-bezier(.3,1.6,.5,1) .4s both,latido-a 2.8s ease-in-out 2.2s infinite}
+.titular .t2b{animation:rebote2 .7s cubic-bezier(.3,1.6,.5,1) .6s both,latido-b 2.8s ease-in-out 2.6s infinite}
+.titular .t3{animation:ent-subir .6s ease-out .8s both}
+.titular .pincel::before{animation:ent-pincel .55s ease-out 1.05s both}
+.titular .huella-tit{animation:ent-huella .6s ease-out 1.35s both}
+.hero-sub{animation:ent-subir .6s ease-out 1s both}
+.hero-acciones{animation:ent-subir .6s ease-out 1.15s both}
+.hero-datos{animation:ent-subir .6s ease-out 1.3s both}
+.collage .c1{animation:ent-pop .7s ease-out .35s both}
+.collage .c2{animation:ent-giro .8s ease-out .6s both}
+.collage .c3{animation:ent-derecha .65s ease-out .85s both}
+.collage .estrella{animation:ent-estrella .9s ease-out 1.1s both,balanceo 3.2s ease-in-out 2.2s infinite}
+.sticker-collage{animation:ent-caer .7s ease-out 1.4s both}
+
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}
 @media (min-width:900px){.split{grid-template-columns:1fr 1fr}.split.invertido > :first-child{order:2}}
@@ -539,7 +569,7 @@ body.carrito-abierto{overflow:hidden}
   <div class="panel" id="panel-inicio" data-panel="inicio" tabindex="-1" aria-labelledby="titulo-hero">
     <section class="hero relativo puntos"><span class="hero-fondo hf1"></span><span class="hero-fondo hf2"></span><span class="hero-fondo hf3"></span><span class="hero-fondo hf4"></span><span class="hero-fondo hf5"></span><span class="hero-fondo hf6"></span><svg class="deco huella naranja" style="left:2%;top:7%;width:46px;height:46px;--r:rotate(-20deg);transform:rotate(-20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:9%;top:2%;width:30px;height:30px;--r:rotate(-5deg);transform:rotate(-5deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="left:30%;top:3%;width:36px;height:36px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:30%;width:58px;height:58px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="left:52%;top:46%;width:34px;height:34px;--r:rotate(-25deg);transform:rotate(-25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="left:46%;bottom:5%;width:52px;height:52px;--r:rotate(15deg);transform:rotate(15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="left:3%;bottom:6%;width:40px;height:40px;--r:rotate(30deg);transform:rotate(30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe" style="left:20%;bottom:2%;width:28px;height:28px;--r:rotate(-15deg);transform:rotate(-15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo" style="right:2%;top:6%;width:44px;height:44px;--r:rotate(35deg);transform:rotate(35deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja" style="right:1%;bottom:28%;width:50px;height:50px;--r:rotate(25deg);transform:rotate(25deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella cafe oculta-movil" style="right:8%;bottom:4%;width:32px;height:32px;--r:rotate(-30deg);transform:rotate(-30deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella olivo oculta-movil" style="right:40%;bottom:16%;width:26px;height:26px;--r:rotate(10deg);transform:rotate(10deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:60%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:67%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:74%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:81%;top:8%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella naranja oculta-movil" style="left:88%;top:4%;width:22px;height:22px;--r:rotate(70deg);transform:rotate(70deg)" aria-hidden="true"><use href="#i-huella"/></svg>
       <div class="contenedor">
-        <div class="revelar">
+        <div class="hero-texto">
           <span class="etiqueta">Tienda de mascotas en Las Palmas, Mérida</span>
           <h1 id="titulo-hero" class="titular"><span class="t1">La croqueta de tu mascota,</span> <span class="t2">por kilo</span> <span class="t2 t2b"><span class="o">o</span> por bulto,</span> <span class="t3">sin salir de <span style="white-space:nowrap"><span class="pincel">casa</span>.<svg class="huella-tit" aria-hidden="true"><use href="#i-huella"/></svg></span></span></h1>
           <p class="hero-sub">Compra solo lo que necesitas o ahorra con el costal completo. Arma tu pedido en línea y te lo confirmamos por WhatsApp.</p>
@@ -553,7 +583,7 @@ body.carrito-abierto{overflow:hidden}
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Pedidos por WhatsApp</li>
           </ul>
         </div>
-        <div class="collage revelar">
+        <div class="collage">
           <figure class="foto f-arco c1 sombra" style="margin:0"><img src="img/fotos/portada-1.webp" alt="Fachada de la tienda Esta Perrón en Las Palmas, Mérida" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto principal: tu mascota o tu tienda<br><small style="font-weight:600">img/fotos/portada-1.webp</small></figcaption></figure>
           <figure class="foto f-circulo c2" style="margin:0"><img src="img/fotos/portada-2.webp" alt="Esta Perrón: porque son más que una mascota, son familia" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 2<br><small style="font-weight:600">img/fotos/portada-2.webp</small></figcaption></figure>
           <div class="c3 tarjeta-granel sombra" aria-hidden="true"><svg><use href="#i-huella"/></svg><strong>Por kilo<br>o bulto</strong><small>Croquetas a granel</small></div>

@@ -402,7 +402,9 @@ button{font-family:inherit}
 .texto-grande{font-size:1.12rem;margin-top:1rem}
 
 /* Categorías con foto */
-.cat .cat-foto{width:72px;height:72px;border-width:2px}
+.cat .cat-foto{width:96px;height:96px;border-width:2px;background:var(--crema)!important}
+.cat .cat-foto img{object-fit:cover}
+.cat:hover .cat-foto img{transform:scale(1.06);transition:transform .3s var(--suave)}
 .cat .cat-foto .foto-hueco{padding:0}
 .cat .cat-foto .foto-hueco svg{width:30px;height:30px;opacity:1}
 

@@ -353,34 +353,26 @@ button{font-family:inherit}
 @media (max-width:599px){.sticker-collage{font-size:.72rem;left:3%;bottom:0}.hf2,.hf4{display:none}.collage .estrella{left:44%;top:42%;width:84px;height:84px;font-size:.75rem}}
 
 
-/* ===== Animación de entrada de la portada ===== */
-@keyframes ent-subir{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes ent-izq{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
-@keyframes ent-pop{0%{opacity:0;transform:scale(.55)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
-@keyframes ent-giro{0%{opacity:0;transform:rotate(-14deg) scale(.55)}70%{opacity:1;transform:rotate(5deg) scale(1.05)}100%{opacity:1;transform:rotate(3deg) scale(1)}}
-@keyframes ent-derecha{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
-@keyframes ent-estrella{0%{opacity:0;transform:rotate(-200deg) scale(.2)}75%{opacity:1;transform:rotate(12deg) scale(1.1)}100%{opacity:1;transform:rotate(0) scale(1)}}
-@keyframes balanceo{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg) scale(1.05)}}
-@keyframes ent-caer{0%{opacity:0;transform:translateY(-46px) rotate(-12deg)}70%{opacity:1;transform:translateY(4px) rotate(5deg)}100%{opacity:1;transform:rotate(3deg)}}
-@keyframes ent-pincel{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes ent-huella{0%{opacity:0;transform:rotate(-40deg) scale(0)}70%{opacity:1;transform:rotate(28deg) scale(1.3)}100%{opacity:1;transform:rotate(18deg) scale(1)}}
-@keyframes latido-a{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(-2.5deg) scale(1.045)}}
-@keyframes latido-b{0%,100%{transform:rotate(1.5deg) scale(1)}50%{transform:rotate(1.5deg) scale(1.045)}}
-.hero .etiqueta{animation:ent-izq .6s ease-out .05s both}
+/* ===== Animación de entrada de la portada: todo sube en la misma dirección, una sola vez ===== */
+@keyframes ent-subir{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes ent-subir-a{from{opacity:0;transform:translateY(28px) rotate(-2.5deg)}to{opacity:1;transform:rotate(-2.5deg)}}
+@keyframes ent-subir-b{from{opacity:0;transform:translateY(28px) rotate(1.5deg)}to{opacity:1;transform:rotate(1.5deg)}}
+@keyframes ent-subir-3{from{opacity:0;transform:translateY(28px) rotate(3deg)}to{opacity:1;transform:rotate(3deg)}}
+@keyframes ent-subir-h{from{opacity:0;transform:translateY(28px) rotate(18deg)}to{opacity:1;transform:rotate(18deg)}}
+.hero .etiqueta{animation:ent-subir .6s ease-out .05s both}
 .titular .t1{animation:ent-subir .6s ease-out .15s both}
-.titular .t2{animation:rebote .7s cubic-bezier(.3,1.6,.5,1) .4s both,latido-a 2.8s ease-in-out 2.2s infinite}
-.titular .t2b{animation:rebote2 .7s cubic-bezier(.3,1.6,.5,1) .6s both,latido-b 2.8s ease-in-out 2.6s infinite}
-.titular .t3{animation:ent-subir .6s ease-out .8s both}
-.titular .pincel::before{animation:ent-pincel .55s ease-out 1.05s both}
-.titular .huella-tit{animation:ent-huella .6s ease-out 1.35s both}
-.hero-sub{animation:ent-subir .6s ease-out 1s both}
-.hero-acciones{animation:ent-subir .6s ease-out 1.15s both}
-.hero-datos{animation:ent-subir .6s ease-out 1.3s both}
-.collage .c1{animation:ent-pop .7s ease-out .35s both}
-.collage .c2{animation:ent-giro .8s ease-out .6s both}
-.collage .c3{animation:ent-derecha .65s ease-out .85s both}
-.collage .estrella{animation:ent-estrella .9s ease-out 1.1s both,balanceo 3.2s ease-in-out 2.2s infinite}
-.sticker-collage{animation:ent-caer .7s ease-out 1.4s both}
+.titular .t2{animation:ent-subir-a .6s ease-out .3s both}
+.titular .t2b{animation:ent-subir-b .6s ease-out .45s both}
+.titular .t3{animation:ent-subir .6s ease-out .6s both}
+.titular .huella-tit{animation:ent-subir-h .6s ease-out .75s both}
+.hero-sub{animation:ent-subir .6s ease-out .8s both}
+.hero-acciones{animation:ent-subir .6s ease-out .95s both}
+.hero-datos{animation:ent-subir .6s ease-out 1.1s both}
+.collage .c1{animation:ent-subir .7s ease-out .3s both}
+.collage .c2{animation:ent-subir-3 .7s ease-out .5s both}
+.collage .c3{animation:ent-subir .7s ease-out .7s both}
+.collage .estrella{animation:ent-subir .7s ease-out .9s both}
+.sticker-collage{animation:ent-subir-3 .7s ease-out 1.05s both}
 
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}

@@ -33,8 +33,8 @@ function fotoError(img){ if(!img.dataset.jpg && /\.webp$/.test(img.src)){ img.da
   "priceRange": "$",
   "geo": {"@type": "GeoCoordinates","latitude": 20.9497153,"longitude": -89.6202764},
   "hasMap": "https://maps.app.goo.gl/J4CStqqoeai3Jo7m8",
-  "address": {"@type": "PostalAddress","streetAddress": "[CALLE Y NÚMERO]","addressLocality": "[CIUDAD]","addressRegion": "[ESTADO]","postalCode": "[C.P.]","addressCountry": "MX"},
-  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "[HH:MM]","closes": "[HH:MM]"}],
+  "address": {"@type": "PostalAddress","streetAddress": "50 630 100, Centro","addressLocality": "Mérida","addressRegion": "Yucatán","postalCode": "97000","addressCountry": "MX"},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Friday"],"opens": "10:00","closes": "20:00"},{"@type": "OpeningHoursSpecification","dayOfWeek": "Thursday","opens": "11:00","closes": "20:00"},{"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "10:00","closes": "16:00"}],
   "sameAs": ["[URL FACEBOOK]", "[URL INSTAGRAM]"]
 }
 </script>
@@ -436,7 +436,8 @@ button{font-family:inherit}
 .testimonio .persona{display:flex;gap:.8rem;align-items:center}
 .testimonio .persona .foto{width:58px;flex:none;border-width:2px}
 .testimonio .persona .foto-hueco svg{width:22px;height:22px}
-.estrellas{color:var(--cafe);letter-spacing:2px;font-size:1.1rem}
+.estrellas{color:#E8A10C;letter-spacing:2px;font-size:1.2rem}
+.testimonio .inicial{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--titulo);font-weight:800;font-size:1.5rem;flex:none;border:2px solid var(--cafe)}
 
 /* Iconos en diferenciadores */
 .dif .dif-icono{width:56px;height:56px;border-radius:16px;background:var(--naranja);border:2px solid var(--cafe);display:grid;place-items:center;margin-bottom:.9rem}
@@ -795,11 +796,11 @@ body.carrito-abierto{overflow:hidden}
     </section>
     <section class="seccion bloque-naranja" aria-labelledby="titulo-opiniones">
       <div class="contenedor">
-        <div class="cabeza revelar"><div><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div></div>
+        <div class="cabeza revelar"><div><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div><a class="btn btn-secundario" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver reseñas en Google</a></div>
         <div class="testimonios">
-          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 1: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota, p. ej. dueña de Max, labrador]</span></figcaption></div></figure>
-          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 2: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></div></figure>
-          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“[TESTIMONIO 3: reseña real de un cliente]”</p></blockquote><div class="persona"><figure class="foto f-circulo" style="margin:0"><img src="img/testimonios/cliente-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg></figcaption></figure><figcaption>[NOMBRE]<span>[Mascota]</span></figcaption></div></figure>
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“Tienen buen surtido y buena atencion”</p></blockquote><div class="persona"><span class="inicial" style="background:#7B5EA7" aria-hidden="true">S</span><figcaption>Soluciones Personales<span>Reseña en Google · 5 estrellas</span></figcaption></div></figure>
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“Muy buena atencion y sacan algunas ofertas en bultos, hacia falta en la zona”</p></blockquote><div class="persona"><span class="inicial" style="background:#1F5E9C" aria-hidden="true">M</span><figcaption>Maria Luisa Marin<span>Reseña en Google · 5 estrellas</span></figcaption></div></figure>
+          <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“Excelente tienda<br>Buenos precios”</p></blockquote><div class="persona"><span class="inicial" style="background:#3B6E22" aria-hidden="true">C</span><figcaption>carlos dorantes<span>Reseña en Google · 5 estrellas</span></figcaption></div></figure>
         </div>
       </div>
     </section>
@@ -838,7 +839,7 @@ body.carrito-abierto{overflow:hidden}
           <details><summary>¿Cómo sé qué Nexgard le toca a mi perro?</summary><p>Depende de su peso: hay presentaciones de 2 a 3.5 kg, de 3.6 a 7.5 kg, de 7.6 a 15 kg, de 15.1 a 30 kg y de 30.1 a 60 kg. Si no sabes cuánto pesa, pregúntanos. Ante cualquier duda de salud, consulta a tu veterinario.</p></details>
           <details><summary>¿Hacen entregas a domicilio?</summary><p>[CONFIRMAR: sí/no, zonas y costo de envío].</p></details>
           <details><summary>¿Qué formas de pago aceptan?</summary><p>[CONFIRMAR: efectivo, transferencia, tarjeta].</p></details>
-          <details><summary>¿Cuál es su horario?</summary><p>Lunes a sábado de [HORA] a [HORA].</p></details>
+          <details><summary>¿Cuál es su horario?</summary><p>Lunes a viernes de 10:00 am a 8:00 pm (jueves desde las 11:00 am), sábado de 10:00 am a 4:00 pm. Domingo cerrado.</p></details>
         </div>
         <aside class="faq-lado revelar">
           <figure class="foto f-mancha sombra" style="margin:0"><img src="img/fotos/entrega.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto entregando un pedido<br><small style="font-weight:600">img/fotos/entrega.webp</small></figcaption></figure>
@@ -861,8 +862,8 @@ body.carrito-abierto{overflow:hidden}
           <div class="tarjeta-datos revelar">
             <figure class="foto f-redondo contacto-foto" style="margin:0"><img src="img/fotos/tienda-fachada.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto de la fachada (para que te ubiquen)<br><small style="font-weight:600">img/fotos/tienda-fachada.webp</small></figcaption></figure>
             <ul class="datos">
-              <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>[CALLE Y NÚMERO, COLONIA, CIUDAD]</div></li>
-              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lunes a sábado, [HORA] a [HORA]</div></li>
+              <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>50 630 100, Centro, 97000 Mérida, Yuc.</div></li>
+              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lun, mar, mié y vie: 10:00 am – 8:00 pm<br>Jueves: 11:00 am – 8:00 pm<br>Sábado: 10:00 am – 4:00 pm<br>Domingo: cerrado</div></li>
               <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
               <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[TU NÚMERO]</a></div></li>
             </ul>
@@ -913,7 +914,7 @@ body.carrito-abierto{overflow:hidden}
       </div>
       <div>
         <h3>Visítanos</h3>
-        <ul><li><a href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver ubicación en Google Maps</a></li><li>[CALLE Y NÚMERO]</li><li>[COLONIA, CIUDAD, C.P.]</li><li>Lunes a sábado, [HORA] a [HORA]</li></ul>
+        <ul><li><a href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver ubicación en Google Maps</a></li><li>50 630 100, Centro</li><li>97000 Mérida, Yuc.</li><li>Lun a vie 10:00 am – 8:00 pm (jue desde 11:00)</li><li>Sáb 10:00 am – 4:00 pm · Dom cerrado</li></ul>
       </div>
       <div>
         <h3>Síguenos</h3>

@@ -326,21 +326,22 @@ button{font-family:inherit}
 .collage .estrella{position:absolute;right:30%;top:-4%;z-index:3}
 .collage .c1,.collage .c2,.collage .c3{z-index:2}
 
-.collage{max-width:500px}
-.collage .c1{left:6%;top:6%;width:58%;height:84%}
-.collage .c2{right:2%;top:4%;width:38%}
-.collage .c3{position:absolute;right:3%;bottom:6%;width:40%;height:38%}
-.collage .estrella{right:auto;left:44%;top:-2%}
-.collage .logo-sticker{left:-3%;bottom:2%;width:40%}
+.collage{max-width:520px;aspect-ratio:1/1.02}
+.collage .c1{left:0;top:9%;width:58%;height:74%;border-radius:999px 999px 30px 30px}
+.collage .c1 img{object-position:50% 30%}
+.collage .c2{right:0;top:0;width:47%;height:auto;aspect-ratio:1;border-radius:26px;transform:rotate(3deg);border-color:var(--cafe);box-shadow:6px 6px 0 var(--naranja),9px 9px 0 var(--cafe)}
+.collage .c3{position:absolute;right:3%;bottom:7%;width:39%;height:33%}
+.collage .estrella{left:47%;top:44%;right:auto;width:108px;height:108px;font-size:.95rem}
+.collage .logo-sticker{display:none}
 .tarjeta-granel{background:var(--olivo);color:var(--crema);border:3px solid var(--cafe);border-radius:60px 10px 60px 10px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:1rem 1.1rem;overflow:hidden;z-index:2}
 .tarjeta-granel svg{position:absolute;right:-12%;bottom:-14%;width:70%;height:70%;color:var(--naranja);opacity:.9;transform:rotate(-18deg)}
 .tarjeta-granel strong{font-family:var(--titulo);font-size:clamp(1.25rem,2.3vw,1.7rem);line-height:1;position:relative}
 .tarjeta-granel small{font-weight:800;font-size:.78rem;margin-top:.35rem;position:relative}
-.sticker-collage{position:absolute;left:30%;bottom:-3%;z-index:4;transform:rotate(3deg);font-size:.88rem}
+.sticker-collage{position:absolute;left:6%;bottom:2%;z-index:4;transform:rotate(3deg);font-size:.88rem}
 .forma-deco{position:absolute;border-radius:50%;z-index:1;pointer-events:none}
-.circulo-naranja{width:22%;aspect-ratio:1;background:var(--naranja);opacity:.25;left:-6%;top:20%}
-.anillo{width:30%;aspect-ratio:1;border:3px dashed var(--olivo);opacity:.45;right:-6%;top:42%}
-.circulo-olivo{width:9%;aspect-ratio:1;background:var(--olivo);left:60%;top:46%;opacity:.55}
+.circulo-naranja{width:24%;aspect-ratio:1;background:var(--naranja);opacity:.25;left:-8%;top:2%}
+.anillo{width:34%;aspect-ratio:1;border:3px dashed var(--olivo);opacity:.45;right:-8%;top:40%}
+.circulo-olivo{width:9%;aspect-ratio:1;background:var(--olivo);left:56%;top:88%;opacity:.55}
 .hero-fondo{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
 .hf1{width:340px;height:340px;background:var(--naranja);opacity:.08;left:-120px;top:-110px}
 .hf2{width:260px;height:260px;border:3px dashed var(--naranja);opacity:.25;left:38%;bottom:-150px}
@@ -349,7 +350,7 @@ button{font-family:inherit}
 .hf5{width:12px;height:12px;background:var(--olivo);opacity:.6;left:6%;top:52%}
 .hf6{width:14px;height:14px;background:var(--cafe);opacity:.25;right:46%;top:8%}
 @media (min-width:900px){.hero .contenedor{grid-template-columns:1.12fr .88fr}}
-@media (max-width:599px){.sticker-collage{font-size:.75rem;left:24%}.hf2,.hf4{display:none}.collage .estrella{left:40%}}
+@media (max-width:599px){.sticker-collage{font-size:.72rem;left:3%;bottom:0}.hf2,.hf4{display:none}.collage .estrella{left:44%;top:42%;width:84px;height:84px;font-size:.75rem}}
 
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}
@@ -546,8 +547,8 @@ body.carrito-abierto{overflow:hidden}
           </ul>
         </div>
         <div class="collage revelar">
-          <figure class="foto f-arco c1 sombra" style="margin:0"><img src="img/fotos/portada-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto principal: tu mascota o tu tienda<br><small style="font-weight:600">img/fotos/portada-1.webp</small></figcaption></figure>
-          <figure class="foto f-circulo c2 sombra" style="margin:0"><img src="img/fotos/portada-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 2<br><small style="font-weight:600">img/fotos/portada-2.webp</small></figcaption></figure>
+          <figure class="foto f-arco c1 sombra" style="margin:0"><img src="img/fotos/portada-1.webp" alt="Fachada de la tienda Esta Perrón en Las Palmas, Mérida" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto principal: tu mascota o tu tienda<br><small style="font-weight:600">img/fotos/portada-1.webp</small></figcaption></figure>
+          <figure class="foto f-circulo c2" style="margin:0"><img src="img/fotos/portada-2.webp" alt="Esta Perrón: porque son más que una mascota, son familia" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto 2<br><small style="font-weight:600">img/fotos/portada-2.webp</small></figcaption></figure>
           <div class="c3 tarjeta-granel sombra" aria-hidden="true"><svg><use href="#i-huella"/></svg><strong>Por kilo<br>o bulto</strong><small>Croquetas a granel</small></div>
           <span class="sticker sticker-collage">+120 productos con precio</span>
           <span class="forma-deco circulo-naranja"></span><span class="forma-deco anillo"></span><span class="forma-deco circulo-olivo"></span>

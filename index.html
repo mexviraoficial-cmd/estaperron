@@ -374,6 +374,18 @@ button{font-family:inherit}
 .collage .estrella{animation:ent-subir .7s ease-out .9s both}
 .sticker-collage{animation:ent-subir-3 .7s ease-out 1.05s both}
 
+/* ===== Animación de entrada del menú ===== */
+@keyframes logo-despliegue{from{clip-path:inset(0 100% 0 0);opacity:.3}to{clip-path:inset(0 0 0 0);opacity:1}}
+.encabezado .logo img{animation:logo-despliegue 1s cubic-bezier(.25,.8,.3,1) .05s backwards}
+.pestanas .pestana,.acciones-enc > *,.barra-movil a{animation:ent-subir .55s ease-out backwards}
+.pestanas .pestana:nth-child(1),.barra-movil a:nth-child(1){animation-delay:.25s}
+.pestanas .pestana:nth-child(2),.barra-movil a:nth-child(2){animation-delay:.35s}
+.pestanas .pestana:nth-child(3),.barra-movil a:nth-child(3){animation-delay:.45s}
+.pestanas .pestana:nth-child(4),.barra-movil a:nth-child(4){animation-delay:.55s}
+.pestanas .pestana:nth-child(5),.barra-movil a:nth-child(5){animation-delay:.65s}
+.acciones-enc > :nth-child(1){animation-delay:.75s}
+.acciones-enc > :nth-child(2){animation-delay:.85s}
+
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}
 @media (min-width:900px){.split{grid-template-columns:1fr 1fr}.split.invertido > :first-child{order:2}}

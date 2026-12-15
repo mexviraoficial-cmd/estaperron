@@ -42,7 +42,7 @@ function fotoError(img){ if(!img.dataset.jpg && /\.webp$/.test(img.src)){ img.da
   --naranja:#FC8D0C; --naranja-suave:#FFE3BF; --cafe:#2D1709; --cafe-2:#1E0F05; --olivo:#72800A; --olivo-texto:#5B660A; --olivo-suave:#D3D98F; --crema:#F5F4E0; --blanco:#FFFFFF; --rojo:#B42318;
   --radio:22px; --sombra:5px 5px 0 var(--cafe);
   --titulo:'Baloo 2', system-ui, sans-serif; --texto:'Nunito', system-ui, sans-serif;
-  --alto-enc:76px; --alto-barra:0px;
+  --alto-enc:76px;--suave:cubic-bezier(.22,1,.36,1); --alto-barra:0px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -112,7 +112,7 @@ button{font-family:inherit}
 
 /* Paneles */
 .panel[hidden]{display:none}
-.panel{animation:entrar .35s ease}
+
 @keyframes entrar{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .panel:focus{outline:none}
 
@@ -354,30 +354,30 @@ button{font-family:inherit}
 
 
 /* ===== Animación de entrada de la portada: todo sube en la misma dirección, una sola vez ===== */
-@keyframes ent-subir{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes ent-subir-a{from{opacity:0;transform:translateY(28px) rotate(-2.5deg)}to{opacity:1;transform:rotate(-2.5deg)}}
-@keyframes ent-subir-b{from{opacity:0;transform:translateY(28px) rotate(1.5deg)}to{opacity:1;transform:rotate(1.5deg)}}
-@keyframes ent-subir-3{from{opacity:0;transform:translateY(28px) rotate(3deg)}to{opacity:1;transform:rotate(3deg)}}
-@keyframes ent-subir-h{from{opacity:0;transform:translateY(28px) rotate(18deg)}to{opacity:1;transform:rotate(18deg)}}
-.hero .etiqueta{animation:ent-subir .6s ease-out .05s both}
-.titular .t1{animation:ent-subir .6s ease-out .15s both}
-.titular .t2{animation:ent-subir-a .6s ease-out .3s both}
-.titular .t2b{animation:ent-subir-b .6s ease-out .45s both}
-.titular .t3{animation:ent-subir .6s ease-out .6s both}
-.titular .huella-tit{animation:ent-subir-h .6s ease-out .75s both}
-.hero-sub{animation:ent-subir .6s ease-out .8s both}
-.hero-acciones{animation:ent-subir .6s ease-out .95s both}
-.hero-datos{animation:ent-subir .6s ease-out 1.1s both}
-.collage .c1{animation:ent-subir .7s ease-out .3s both}
-.collage .c2{animation:ent-subir-3 .7s ease-out .5s both}
-.collage .c3{animation:ent-subir .7s ease-out .7s both}
-.collage .estrella{animation:ent-subir .7s ease-out .9s both}
-.sticker-collage{animation:ent-subir-3 .7s ease-out 1.05s both}
+@keyframes ent-subir{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes ent-subir-a{from{opacity:0;transform:translateY(16px) rotate(-2.5deg)}to{opacity:1;transform:rotate(-2.5deg)}}
+@keyframes ent-subir-b{from{opacity:0;transform:translateY(16px) rotate(1.5deg)}to{opacity:1;transform:rotate(1.5deg)}}
+@keyframes ent-subir-3{from{opacity:0;transform:translateY(16px) rotate(3deg)}to{opacity:1;transform:rotate(3deg)}}
+@keyframes ent-subir-h{from{opacity:0;transform:translateY(16px) rotate(18deg)}to{opacity:1;transform:rotate(18deg)}}
+.hero .etiqueta{animation:ent-subir .95s var(--suave) .05s both}
+.titular .t1{animation:ent-subir .95s var(--suave) .15s both}
+.titular .t2{animation:ent-subir-a .95s var(--suave) .3s both}
+.titular .t2b{animation:ent-subir-b .95s var(--suave) .45s both}
+.titular .t3{animation:ent-subir .95s var(--suave) .6s both}
+.titular .huella-tit{animation:ent-subir-h .95s var(--suave) .75s both}
+.hero-sub{animation:ent-subir .95s var(--suave) .8s both}
+.hero-acciones{animation:ent-subir .95s var(--suave) .95s both}
+.hero-datos{animation:ent-subir .95s var(--suave) 1.1s both}
+.collage .c1{animation:ent-subir 1s var(--suave) .3s both}
+.collage .c2{animation:ent-subir-3 1s var(--suave) .5s both}
+.collage .c3{animation:ent-subir 1s var(--suave) .7s both}
+.collage .estrella{animation:ent-subir 1s var(--suave) .9s both}
+.sticker-collage{animation:ent-subir-3 1s var(--suave) 1.05s both}
 
 /* ===== Animación de entrada del menú ===== */
 @keyframes logo-despliegue{from{clip-path:inset(0 100% 0 0);opacity:.3}to{clip-path:inset(0 0 0 0);opacity:1}}
-.encabezado .logo img{animation:logo-despliegue 1s cubic-bezier(.25,.8,.3,1) .05s backwards}
-.pestanas .pestana,.acciones-enc > *,.barra-movil a{animation:ent-subir .55s ease-out backwards}
+.encabezado .logo img{animation:logo-despliegue 1.2s var(--suave) .05s backwards}
+.pestanas .pestana,.acciones-enc > *,.barra-movil a{animation:ent-subir .85s var(--suave) backwards}
 .pestanas .pestana:nth-child(1),.barra-movil a:nth-child(1){animation-delay:.25s}
 .pestanas .pestana:nth-child(2),.barra-movil a:nth-child(2){animation-delay:.35s}
 .pestanas .pestana:nth-child(3),.barra-movil a:nth-child(3){animation-delay:.45s}
@@ -385,6 +385,10 @@ button{font-family:inherit}
 .pestanas .pestana:nth-child(5),.barra-movil a:nth-child(5){animation-delay:.65s}
 .acciones-enc > :nth-child(1){animation-delay:.75s}
 .acciones-enc > :nth-child(2){animation-delay:.85s}
+
+@keyframes ent-suave{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.producto.entra{animation:ent-suave .85s var(--suave) backwards}
+.tienda-barra.entra{animation:ent-suave .85s var(--suave) .25s backwards}
 
 /* Conoce la tienda */
 .split{display:grid;gap:2.5rem;align-items:center}
@@ -502,7 +506,7 @@ body.carrito-abierto{overflow:hidden}
 .wa-flotante svg{width:30px;height:30px}
 
 /* Animación al hacer scroll */
-.revelar{opacity:0;transform:translateY(20px);transition:opacity .55s ease, transform .55s ease}
+.revelar{opacity:0;transform:translateY(16px);transition:opacity .9s var(--suave), transform .9s var(--suave)}
 .revelar.visible{opacity:1;transform:none}
 .no-js .revelar{opacity:1;transform:none}
 .no-js .panel[hidden]{display:block}
@@ -705,8 +709,8 @@ body.carrito-abierto{overflow:hidden}
     <section class="seccion" style="padding-top:2.5rem">
       <div class="contenedor">
         <div class="tienda-cab" style="margin-bottom:2rem">
-          <div><span class="etiqueta">Tienda</span><h2 id="titulo-tienda">Arma tu pedido</h2><p class="texto-grande" style="max-width:34rem">Elige presentación y cantidad, agrega al carrito y envíanos tu pedido por WhatsApp.</p></div>
-          <div class="tienda-fotos" aria-hidden="true">
+          <div class="revelar"><span class="etiqueta">Tienda</span><h2 id="titulo-tienda">Arma tu pedido</h2><p class="texto-grande" style="max-width:34rem">Elige presentación y cantidad, agrega al carrito y envíanos tu pedido por WhatsApp.</p></div>
+          <div class="tienda-fotos revelar" aria-hidden="true">
             <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-perro.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Perro<br><small style="font-weight:600">img/fotos/tienda-perro.webp</small></figcaption></figure>
             <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-gato.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Gato<br><small style="font-weight:600">img/fotos/tienda-gato.webp</small></figcaption></figure>
             <figure class="foto f-circulo sombra" style="margin:0"><img src="img/fotos/tienda-peces.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Peces<br><small style="font-weight:600">img/fotos/tienda-peces.webp</small></figcaption></figure>
@@ -968,14 +972,22 @@ body.carrito-abierto{overflow:hidden}
 
   /* ===== Animaciones al hacer scroll ===== */
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (en) {
-    en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }) : null;
+    var k = 0;
+    en.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      el.style.transitionDelay = (k++ * 110) + 'ms';
+      el.classList.add('visible');
+      el.addEventListener('transitionend', function f() { el.style.transitionDelay = ''; el.removeEventListener('transitionend', f); });
+      io.unobserve(el);
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }) : null;
   function observar(raiz) { $$('.revelar:not(.visible)', raiz).forEach(function (el) { io ? io.observe(el) : el.classList.add('visible'); }); }
 
   /* ===== Pestañas (navegación por secciones) ===== */
   var PANELES = ['inicio', 'tienda', 'nosotros', 'como-pedir', 'contacto'];
   var TITULOS = { inicio: 'Esta Perrón | Alimento para mascotas a granel o por bulto', tienda: 'Tienda y precios | Esta Perrón', nosotros: 'Nosotros | Esta Perrón', 'como-pedir': 'Cómo pedir y preguntas | Esta Perrón', contacto: 'Contacto | Esta Perrón' };
-  var actual = null;
+  var actual = null, animarTarjetas = true;
   function leerHash() {
     var h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
     var partes = h.split('?'), id = partes[0] || 'inicio', q = {};
@@ -990,7 +1002,11 @@ body.carrito-abierto{overflow:hidden}
       $$('[data-ir]').forEach(function (a) { if (a.closest('.pestanas, .barra-movil')) { a.getAttribute('data-ir') === id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); } });
       document.title = TITULOS[id];
       window.scrollTo(0, 0);
-      observar($('#panel-' + id));
+      var panel = $('#panel-' + id);
+      $$('.revelar', panel).forEach(function (el) { el.classList.remove('visible'); if (io) io.unobserve(el); });
+      var barra = $('.tienda-barra', panel); if (barra) { barra.classList.remove('entra'); void barra.offsetWidth; barra.classList.add('entra'); }
+      requestAnimationFrame(function () { observar(panel); });
+      if (id === 'tienda') { animarTarjetas = true; pintar(); }
       if (enfocar) $('#panel-' + id).focus({ preventScroll: true });
       actual = id;
     }
@@ -1081,11 +1097,19 @@ body.carrito-abierto{overflow:hidden}
   }
   function pintar() {
     var l = filtrados();
+    var antes = $grid.children.length;
     $grid.innerHTML = l.length ? l.slice(0, mostrados).map(tarjeta).join('') :
       '<div class="vacio-tienda">No encontramos productos con esos filtros.<br>Prueba otra búsqueda o <a href="' + waUrl('Hola Esta Perrón, ¿tienen ' + filtro.texto + '?') + '" target="_blank" rel="noopener">pregúntanos por WhatsApp</a>.</div>';
     $res.textContent = l.length + (l.length === 1 ? ' producto' : ' productos');
     $mas.parentElement.hidden = l.length <= mostrados;
     $limpiar.hidden = !(filtro.mascota || filtro.cat || filtro.texto || filtro.orden);
+    $$('.producto', $grid).forEach(function (c, i) {
+      var nuevo = animarTarjetas || i >= antes;
+      if (!nuevo) return;
+      c.classList.add('entra');
+      c.style.animationDelay = (animarTarjetas ? 300 + (i % 12) * 70 : ((i - antes) % 12) * 70) + 'ms';
+    });
+    animarTarjetas = false;
   }
   function aplicarFiltros(f) {
     if (f.mascota !== undefined) { filtro.mascota = f.mascota; $$('.chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-mascota') === f.mascota)); }); }

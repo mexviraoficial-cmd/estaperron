@@ -455,6 +455,16 @@ button{font-family:inherit}
 .ayuda-caja strong{font-family:var(--titulo);font-size:1.35rem;display:block;margin-bottom:.3rem}
 
 .historia-foto{height:clamp(340px,40vw,480px);max-width:440px;margin-inline:auto!important}
+.familia{position:relative;width:100%;max-width:470px;aspect-ratio:1/.92;margin-inline:auto}
+.familia .perrito{position:absolute;width:48%;border-width:4px;box-shadow:6px 6px 0 var(--cafe)}
+.familia .p1{left:0;top:10%;transform:rotate(-6deg);z-index:2}
+.familia .p2{right:0;top:4%;transform:rotate(6deg);z-index:2}
+.familia .p3{left:26%;top:36%;width:50%;z-index:3;border-color:var(--naranja)}
+.familia-sticker{position:absolute;left:50%;bottom:0;transform:translateX(-50%) rotate(-3deg);z-index:4;white-space:nowrap}
+.familia-huella{position:absolute;color:var(--naranja);width:38px;height:38px;z-index:1}
+.familia-huella.h1{left:44%;top:0;transform:rotate(18deg)}
+.familia-huella.h2{left:2%;bottom:14%;color:var(--olivo);transform:rotate(-20deg)}
+.familia-huella.h3{right:4%;bottom:18%;width:30px;height:30px;transform:rotate(12deg)}
 .contacto-foto{height:220px;margin-bottom:1.5rem;border-color:var(--naranja)}
 @media (max-width:599px){
   .collage .estrella{width:96px;height:96px;font-size:.85rem;right:26%}
@@ -751,10 +761,7 @@ body.carrito-abierto{overflow:hidden}
     <section class="seccion relativo puntos" aria-labelledby="titulo-historia">
       <svg class="deco huella naranja" style="right:5%;top:10%;transform:rotate(18deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="left:40%;bottom:6%;transform:rotate(-12deg)" aria-hidden="true"><use href="#i-huella"/></svg>
       <div class="contenedor split invertido">
-        <div class="revelar" style="position:relative">
-          <figure class="foto f-arco sombra historia-foto" style="margin:0"><img src="img/fotos/equipo.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto tuya o de tu equipo en la tienda<br><small style="font-weight:600">img/fotos/equipo.webp</small></figcaption></figure>
-          <span class="sticker" style="position:absolute;left:-.5rem;bottom:1.5rem;z-index:3">Desde [AÑO]</span>
-        </div>
+        <div class="revelar familia" role="img" aria-label="Los tres perritos de los dueños de Esta Perrón"><figure class="foto f-circulo perrito p1" style="margin:0"><img src="img/fotos/perrito-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><figure class="foto f-circulo perrito p3" style="margin:0"><img src="img/fotos/perrito-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><figure class="foto f-circulo perrito p2" style="margin:0"><img src="img/fotos/perrito-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><span class="sticker familia-sticker">Los consentidos de la casa</span><svg class="familia-huella h1" aria-hidden="true"><use href="#i-huella"/></svg><svg class="familia-huella h2" aria-hidden="true"><use href="#i-huella"/></svg><svg class="familia-huella h3" aria-hidden="true"><use href="#i-corazon"/></svg></div>
         <div class="revelar">
           <span class="etiqueta">Nuestra historia</span>
           <h2 id="titulo-historia">Hecho por amantes de los animales</h2>

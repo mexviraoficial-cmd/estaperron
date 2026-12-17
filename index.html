@@ -35,7 +35,7 @@ function fotoError(img){ if(!img.dataset.jpg && /\.webp$/.test(img.src)){ img.da
   "hasMap": "https://maps.app.goo.gl/J4CStqqoeai3Jo7m8",
   "address": {"@type": "PostalAddress","streetAddress": "50 630 100, Centro","addressLocality": "Mérida","addressRegion": "Yucatán","postalCode": "97000","addressCountry": "MX"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Friday"],"opens": "10:00","closes": "20:00"},{"@type": "OpeningHoursSpecification","dayOfWeek": "Thursday","opens": "11:00","closes": "20:00"},{"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "10:00","closes": "16:00"}],
-  "sameAs": ["[URL FACEBOOK]", "[URL INSTAGRAM]"]
+  "sameAs": ["https://www.facebook.com/share/1EiKW6nzqU/"]
 }
 </script>
 
@@ -542,6 +542,7 @@ body.carrito-abierto{overflow:hidden}
   <symbol id="i-foto" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 7h3l1.5-2h7L17 7h3v12H4Z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/></symbol>
   <symbol id="i-hueso" viewBox="0 0 24 24"><path fill="currentColor" d="M6.5 4a2.5 2.5 0 0 0-2.2 3.7A2.5 2.5 0 0 0 6 12c.9 0 1.6-.4 2.1-1.1l5 5c-.7.5-1.1 1.2-1.1 2.1a2.5 2.5 0 0 0 4.3 1.7A2.5 2.5 0 1 0 20 16.3a2.5 2.5 0 0 0-3.9.8l-5-5A2.5 2.5 0 1 0 7.7 4.3 2.5 2.5 0 0 0 6.5 4Z"/></symbol>
   <symbol id="i-corazon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8Z"/></symbol>
   <symbol id="i-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M17.5 6.5h.01"/></symbol>
   <symbol id="i-estrella" viewBox="0 0 100 100"><polygon fill="#FC8D0C" stroke="#2D1709" stroke-width="3" stroke-linejoin="round" points="50,3 59,22 79,13 76,35 97,40 81,55 93,73 71,74 68,96 50,84 32,96 29,74 7,73 19,55 3,40 24,35 21,13 41,22"/></symbol>
   <symbol id="c-alimento" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 11h18a9 9 0 0 1-18 0Z M8 7c0-2 2-2 2-4 M14 7c0-2 2-2 2-4"/></symbol>
@@ -676,26 +677,7 @@ body.carrito-abierto{overflow:hidden}
       </div>
     </section>
 
-    <section class="seccion relativo" style="padding-top:0" aria-labelledby="titulo-galeria">
-      <svg class="deco huella naranja" style="left:2%;top:0;transform:rotate(-15deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="right:3%;bottom:4%;transform:rotate(30deg)" aria-hidden="true"><use href="#i-huella"/></svg>
-      <div class="contenedor">
-        <div class="cabeza revelar">
-          <div><span class="etiqueta">Clientes perrones</span><h2 id="titulo-galeria">Los consentidos de la casa</h2></div>
-          <p>Mándanos la foto de tu mascota con su compra y aparece aquí. <a class="enlace-flecha" href="[URL INSTAGRAM]">Síguenos en Instagram</a></p>
-        </div>
-        <div class="galeria revelar">
-          <figure class="foto f-redondo g-alta" style="margin:0"><img src="img/galeria/cliente-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 1<br><small style="font-weight:600">img/galeria/cliente-1.webp</small></figcaption></figure>
-          <figure class="foto f-redondo g-ancha" style="margin:0"><img src="img/galeria/cliente-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 2<br><small style="font-weight:600">img/galeria/cliente-2.webp</small></figcaption></figure>
-          <figure class="foto f-mancha" style="margin:0"><img src="img/galeria/cliente-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 3<br><small style="font-weight:600">img/galeria/cliente-3.webp</small></figcaption></figure>
-          <figure class="foto f-hoja" style="margin:0"><img src="img/galeria/cliente-4.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 4<br><small style="font-weight:600">img/galeria/cliente-4.webp</small></figcaption></figure>
-          <figure class="foto f-redondo g-alta" style="margin:0"><img src="img/galeria/cliente-5.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 5<br><small style="font-weight:600">img/galeria/cliente-5.webp</small></figcaption></figure>
-          <figure class="foto f-redondo g-ancha" style="margin:0"><img src="img/galeria/cliente-6.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 6<br><small style="font-weight:600">img/galeria/cliente-6.webp</small></figcaption></figure>
-          <figure class="foto f-redondo" style="margin:0"><img src="img/galeria/cliente-7.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Mascota cliente 7<br><small style="font-weight:600">img/galeria/cliente-7.webp</small></figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion" style="padding-top:0" aria-labelledby="titulo-banda">
+        <section class="seccion" style="padding-top:0" aria-labelledby="titulo-banda">
       <div class="contenedor">
         <div class="banda-pasos revelar">
           <h2 id="titulo-banda">Pedir es <span>así de fácil</span></h2>
@@ -865,6 +847,7 @@ body.carrito-abierto{overflow:hidden}
               <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>50 630 100, Centro, 97000 Mérida, Yuc.</div></li>
               <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lun, mar, mié y vie: 10:00 am – 8:00 pm<br>Jueves: 11:00 am – 8:00 pm<br>Sábado: 10:00 am – 4:00 pm<br>Domingo: cerrado</div></li>
               <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
+              <li><svg aria-hidden="true"><use href="#i-fb"/></svg><div><strong>Facebook</strong><a href="https://www.facebook.com/share/1EiKW6nzqU/" target="_blank" rel="noopener">Esta Perrón en Facebook</a></div></li>
               <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[TU NÚMERO]</a></div></li>
             </ul>
             <div class="mapa"><iframe title="Ubicación de Esta Perrón en Google Maps" src="https://maps.google.com/maps?q=20.9497153,-89.6202764&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
@@ -918,7 +901,7 @@ body.carrito-abierto{overflow:hidden}
       </div>
       <div>
         <h3>Síguenos</h3>
-        <ul><li><a href="[URL FACEBOOK]" rel="noopener">Facebook</a></li><li><a href="[URL INSTAGRAM]" rel="noopener">Instagram</a></li><li><a href="#" data-whatsapp="Hola Esta Perrón">WhatsApp</a></li></ul>
+        <ul><li><a href="https://www.facebook.com/share/1EiKW6nzqU/" target="_blank" rel="noopener">Facebook</a></li><li><a href="#" data-whatsapp="Hola Esta Perrón">WhatsApp</a></li></ul>
       </div>
     </div>
     <div class="pie-legal">

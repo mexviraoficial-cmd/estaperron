@@ -58,8 +58,11 @@ a{color:inherit}
 button{font-family:inherit}
 .contenedor{width:min(1280px,100% - 3rem);margin-inline:auto}
 .seccion{padding-block:clamp(32px,5vw,64px)}
-.cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.75rem 2rem;margin-bottom:1.5rem}
-.cabeza p{max-width:32rem;font-size:1.1rem}
+.cabeza{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin:0 auto 32px;max-width:64rem}
+.cabeza>div{display:flex;flex-direction:column;align-items:center}
+.cabeza .etiqueta{margin-bottom:8px}
+.cabeza h2{margin:0}
+.cabeza p{max-width:40rem;font-size:1.1rem;margin:0 auto}
 .etiqueta{display:inline-block;background:var(--olivo-texto);color:var(--blanco);font-weight:800;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;padding:.38rem .85rem;border-radius:999px;margin-bottom:.9rem}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .saltar{position:absolute;left:-999px;top:0;background:var(--cafe);color:var(--crema);padding:.75rem 1rem;z-index:200}
@@ -470,11 +473,13 @@ button{font-family:inherit}
 @media (min-width:760px){.galeria{grid-template-columns:repeat(4,1fr);grid-auto-rows:200px}.galeria .g-ancha{grid-column:span 2}}
 
 /* Tienda: cabecera con fotos */
-.tienda-cab{display:grid;gap:1.5rem;align-items:center}
-.tienda-fotos{display:flex;gap:.8rem;justify-content:flex-start}
-.tienda-fotos .foto{width:clamp(84px,12vw,130px)}
+.tienda-cab{display:grid;gap:24px;justify-items:center;text-align:center}
+.tienda-cab p{margin-inline:auto}
+.tienda-cab .etiqueta{margin-bottom:8px}
+.tienda-fotos{display:flex;gap:16px;justify-content:center}
+.tienda-fotos .foto{width:clamp(72px,9vw,104px)}
 .tienda-fotos .foto:nth-child(2){transform:translateY(14px)}
-@media (min-width:900px){.tienda-cab{grid-template-columns:1fr auto}}
+
 
 /* Testimonios con foto */
 .testimonio .persona{display:flex;gap:.8rem;align-items:center}
@@ -834,7 +839,7 @@ body.carrito-abierto{overflow:hidden}
     </section>
     <section class="seccion bloque-naranja" aria-labelledby="titulo-opiniones">
       <div class="contenedor">
-        <div class="cabeza revelar"><div><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div><a class="btn btn-secundario" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver reseñas en Google</a></div>
+        <div class="cabeza revelar"><div><span class="etiqueta">Reseñas</span><h2 id="titulo-opiniones">Lo que dicen los vecinos</h2></div><a class="btn btn-secundario" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener">Ver reseñas en Google</a></div>
         <div class="testimonios">
           <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“Tienen buen surtido y buena atencion”</p></blockquote><div class="persona"><span class="inicial" style="background:#7B5EA7" aria-hidden="true">S</span><figcaption>Soluciones Personales<span>Reseña en Google · 5 estrellas</span></figcaption></div></figure>
           <figure class="testimonio revelar"><div class="estrellas" aria-label="5 estrellas">★★★★★</div><blockquote><p>“Muy buena atencion y sacan algunas ofertas en bultos, hacia falta en la zona”</p></blockquote><div class="persona"><span class="inicial" style="background:#1F5E9C" aria-hidden="true">M</span><figcaption>Maria Luisa Marin<span>Reseña en Google · 5 estrellas</span></figcaption></div></figure>

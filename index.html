@@ -56,8 +56,8 @@ h3{font-size:1.35rem;line-height:1.15}
 p{margin:0}
 a{color:inherit}
 button{font-family:inherit}
-.contenedor{width:min(1180px,100% - 2.5rem);margin-inline:auto}
-.seccion{padding-block:clamp(2rem,4.5vw,3.25rem)}
+.contenedor{width:min(1280px,100% - 3rem);margin-inline:auto}
+.seccion{padding-block:clamp(32px,5vw,64px)}
 .cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.75rem 2rem;margin-bottom:1.5rem}
 .cabeza p{max-width:32rem;font-size:1.1rem}
 .etiqueta{display:inline-block;background:var(--olivo-texto);color:var(--blanco);font-weight:800;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;padding:.38rem .85rem;border-radius:999px;margin-bottom:.9rem}
@@ -155,18 +155,25 @@ button{font-family:inherit}
 }
 @media (min-width:900px){.hero .contenedor{grid-template-columns:1.1fr .9fr}}
 
-.franja{background:var(--cafe);color:var(--crema);padding-block:1.1rem;overflow:hidden}
+.franja{background:var(--cafe);color:var(--crema);padding-block:.75rem;overflow:hidden}
 .franja-pista{display:flex;gap:2.5rem;width:max-content;animation:desplazar 40s linear infinite;font-family:var(--titulo);font-weight:700;font-size:1.2rem}
 .franja-pista span{display:flex;align-items:center;gap:.6rem;white-space:nowrap}
 .franja-pista span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--naranja)}
 @keyframes desplazar{to{transform:translateX(-50%)}}
 
-.categorias{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
-.cat{display:flex;flex-direction:column;gap:.7rem;padding:1.1rem;border:2px solid var(--cafe);border-radius:20px;background:var(--blanco);text-decoration:none;transition:transform .15s ease, box-shadow .15s ease}
+.categorias{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:768px) and (max-width:1023px){.categorias{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:1024px){.categorias{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.cat strong,.cat small{min-width:0;overflow-wrap:break-word;hyphens:auto}
+.cat{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px;row-gap:2px;padding:12px 14px;border:2px solid var(--cafe);border-radius:20px;background:var(--blanco);text-decoration:none;transition:transform .15s ease, box-shadow .15s ease}
 .cat:hover{transform:translate(-3px,-3px);box-shadow:var(--sombra)}
 .cat .icono{width:52px;height:52px}
-.cat strong{font-size:1.02rem;line-height:1.25}
+.cat strong{font-size:1rem;line-height:1.2;grid-column:2}
+.cat small{grid-column:2}
+.cat .cat-foto{grid-row:1 / span 2}
 .cat small{font-weight:700;color:var(--olivo-texto)}
+@media (max-width:1279px){.cat{grid-template-columns:1fr;justify-items:center;text-align:center;padding:12px 8px;row-gap:4px}.cat .cat-foto{grid-row:auto;margin-bottom:4px}.cat strong,.cat small{grid-column:1}}
+@media (max-width:767px){.cat .cat-foto{width:56px!important;height:56px!important}}
 .icono{border-radius:14px;display:grid;place-items:center;border:2px solid var(--cafe)}
 .icono svg{width:28px;height:28px}
 
@@ -198,6 +205,8 @@ button{font-family:inherit}
 .resultados{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:700;margin:1rem 0}
 .limpiar{background:none;border:0;font-weight:800;text-decoration:underline;cursor:pointer;color:var(--olivo-texto);min-height:40px}
 .productos{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(225px,1fr))}
+#destacados{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:1024px){#destacados{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
 .producto{position:relative;background:var(--blanco);border:2px solid var(--cafe);border-radius:20px;padding:1rem;display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .15s ease, transform .15s ease}
 .producto:hover{box-shadow:var(--sombra);transform:translate(-2px,-2px)}
 .insignia{position:absolute;top:.7rem;left:.7rem;z-index:2;background:var(--cafe);color:var(--naranja);font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.25rem .6rem;border-radius:999px}
@@ -264,15 +273,21 @@ button{font-family:inherit}
 .faq details p{padding:0 1.3rem 1.2rem}
 
 /* ===== Contacto ===== */
-.contacto-rejilla{display:grid;gap:2rem;align-items:start}
+.contacto-rejilla{display:grid;gap:24px;align-items:stretch}
 @media (min-width:900px){.contacto-rejilla{grid-template-columns:1fr 1fr}}
 .tarjeta-datos{background:var(--cafe);color:var(--crema);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem)}
-.datos{list-style:none;padding:0;margin:0;display:grid;gap:1.2rem}
+.datos{list-style:none;padding:0;margin:0;display:grid;gap:16px 24px}
+@media (min-width:600px){.datos{grid-template-columns:repeat(2,minmax(0,1fr))}.datos li:nth-child(2){grid-row:span 3}}
 .datos li{display:flex;gap:.85rem;align-items:flex-start}
 .datos svg{width:26px;height:26px;color:var(--naranja);flex:none;margin-top:2px}
 .datos strong{display:block;color:var(--naranja);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
 .datos a{text-decoration:none}.datos a:hover{text-decoration:underline}
-.mapa{margin-top:1.5rem;border-radius:18px;border:3px solid var(--naranja);overflow:hidden;height:260px;background:var(--crema)}
+.mapa-ancho{margin-top:24px;display:grid;gap:16px;grid-template-columns:1fr;background:var(--cafe);color:var(--crema);border-radius:26px;padding:16px;box-shadow:var(--sombra)}
+.mapa{border-radius:18px;border:3px solid var(--naranja);overflow:hidden;height:300px;background:var(--crema)}
+.mapa-info{display:flex;flex-direction:column;gap:12px;justify-content:center;padding:8px}
+.mapa-info h3{color:var(--naranja);font-size:1.5rem}
+.mapa-info .btn{align-self:flex-start}
+@media (min-width:768px){.mapa-ancho{grid-template-columns:2fr 1fr}}
 .mapa iframe{width:100%;height:100%;border:0;display:block}
 .formulario{background:var(--blanco);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem);border:2px solid var(--cafe);box-shadow:var(--sombra)}
 .formulario h3{margin-bottom:1.1rem;font-size:1.65rem}
@@ -312,7 +327,7 @@ button{font-family:inherit}
 
 .relativo{position:relative;overflow:hidden}
 .relativo > .contenedor{position:relative;z-index:1}
-.onda{display:block;width:100%;height:clamp(28px,5vw,64px)}
+.onda{display:block;width:100%;height:clamp(14px,2.2vw,28px)}
 .puntos{background-image:radial-gradient(rgba(45,23,9,.12) 1.6px,transparent 1.7px);background-size:22px 22px}
 .estrella{display:grid;place-items:center;text-align:center;width:128px;height:128px;font-family:var(--titulo);font-weight:800;line-height:1;color:var(--cafe);font-size:1.05rem;position:relative}
 .estrella svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
@@ -330,6 +345,7 @@ button{font-family:inherit}
 .collage .c1,.collage .c2,.collage .c3{z-index:2}
 
 .collage{max-width:520px;aspect-ratio:1/1.02}
+@media (min-width:600px) and (max-width:899px){.collage{max-width:440px}}
 .collage .c1{left:0;top:9%;width:58%;height:74%;border-radius:999px 999px 30px 30px}
 .collage .c1 img{object-position:50% 30%}
 .collage .c2{right:0;top:0;width:47%;height:auto;aspect-ratio:1;border-radius:26px;transform:rotate(3deg);border-color:var(--cafe);box-shadow:6px 6px 0 var(--naranja),9px 9px 0 var(--cafe)}
@@ -404,8 +420,33 @@ button{font-family:inherit}
 .lista-check svg{width:24px;height:24px;flex:none;color:var(--blanco);background:var(--olivo-texto);border-radius:50%;padding:3px}
 .texto-grande{font-size:1.12rem;margin-top:1rem}
 
+
+/* Bento "Conoce la tienda" */
+.bento{display:grid;gap:16px;grid-template-columns:1fr}
+.b-card{background:var(--blanco);border:2px solid var(--cafe);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--sombra)}
+.b-card h3{font-size:1.35rem}
+.b-card .lista-check{margin:0}
+.b-foto,.b-foto2{border-radius:22px;min-height:240px;box-shadow:var(--sombra)}
+.b-resena blockquote{margin:0;font-size:1.1rem;font-weight:600;line-height:1.45}
+.b-resena figcaption{font-weight:800;color:var(--olivo-texto);font-size:.95rem}
+.b-resena .enlace-flecha,.b-beneficios .enlace-flecha{margin-top:auto;align-self:flex-start}
+.b-visita{background:var(--cafe);color:var(--crema)}
+.b-visita h3{color:var(--naranja)}
+.b-dato{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+.b-dato svg{width:22px;height:22px;flex:none;color:var(--naranja);margin-top:2px}
+.b-visita .btn{margin-top:auto;align-self:flex-start}
+@media (min-width:768px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.b-foto{grid-row:span 2}}
+@media (min-width:1024px){
+  .bento{grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(0,auto)}
+  .b-foto{grid-column:1 / span 5;grid-row:1 / span 2;min-height:100%}
+  .b-beneficios{grid-column:6 / span 4}
+  .b-resena{grid-column:10 / span 3}
+  .b-visita{grid-column:6 / span 4}
+  .b-foto2{grid-column:10 / span 3;min-height:220px}
+}
+
 /* Categorías con foto */
-.cat .cat-foto{width:96px;height:96px;border-width:2px;background:var(--crema)!important}
+.cat .cat-foto{width:64px;height:64px;border-width:2px;background:var(--crema)!important}
 .cat .cat-foto img{object-fit:cover}
 .cat:hover .cat-foto img{transform:scale(1.06);transition:transform .3s var(--suave)}
 .cat .cat-foto .foto-hueco{padding:0}
@@ -460,6 +501,16 @@ button{font-family:inherit}
 .insignias svg{width:30px;height:30px;flex:none;color:var(--naranja)}
 .insignias strong{display:block;font-family:var(--titulo);font-size:1.1rem}
 @media (max-width:520px){.insignias{grid-template-columns:1fr}}
+
+.beneficios{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
+.beneficios li{display:flex;gap:16px;align-items:flex-start;background:var(--blanco);border:2px solid var(--cafe);border-radius:18px;padding:16px;box-shadow:4px 4px 0 var(--cafe)}
+.beneficios .dif-icono{width:48px;height:48px;border-radius:14px;background:var(--naranja);border:2px solid var(--cafe);display:grid;place-items:center;flex:none}
+.beneficios li:nth-child(2) .dif-icono{background:var(--olivo-suave)}
+.beneficios .dif-icono svg{width:26px;height:26px}
+.beneficios h3{font-size:1.15rem;margin-bottom:4px}
+.beneficios p{font-size:1rem;line-height:1.5}
+.pendiente{opacity:.75;font-style:italic}
+.franja-marcas{border-block:0}
 .familia{position:relative;width:100%;max-width:470px;aspect-ratio:1/.92;margin-inline:auto}
 .familia .perrito{position:absolute;width:48%;border-width:4px;box-shadow:6px 6px 0 var(--cafe)}
 .familia .p1{left:0;top:10%;transform:rotate(-6deg);z-index:2}
@@ -487,7 +538,8 @@ body{background-color:var(--crema);background-image:url("data:image/svg+xml,%3Cs
 
 /* ===== Pie ===== */
 .pie{background:var(--cafe-2);color:var(--crema);padding-block:3rem 2rem;font-size:.97rem}
-.pie-rejilla{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pie-rejilla{display:grid;gap:32px 24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:768px){.pie-rejilla{grid-template-columns:1.2fr 1fr 1.4fr 1fr}}
 .pie h3{font-size:1.1rem;margin-bottom:.75rem;color:var(--naranja)}
 .pie ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
 .pie a{text-decoration:none}.pie a:hover{color:var(--naranja);text-decoration:underline}
@@ -636,29 +688,7 @@ body.carrito-abierto{overflow:hidden}
     </div>
     <svg class="onda" style="margin-top:-1px" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#2D1709" d="M0 0v30c120 20 240 30 360 18S600 8 720 12s240 36 360 40 240-20 360-30V0Z"/></svg>
 
-    <section class="seccion relativo" aria-labelledby="titulo-conoce">
-      <svg class="deco huella naranja" style="right:4%;top:8%;transform:rotate(20deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="left:2%;bottom:10%;transform:rotate(-10deg)" aria-hidden="true"><use href="#i-huella"/></svg>
-      <div class="contenedor split">
-        <div class="mosaico revelar">
-          <figure class="foto f-redondo m1 sombra" style="margin:0"><img src="img/fotos/tienda-fachada.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Fachada de tu tienda<br><small style="font-weight:600">img/fotos/tienda-fachada.webp</small></figcaption></figure>
-          <figure class="foto f-hoja" style="margin:0"><img src="img/fotos/tienda-anaquel.webp" alt="Interior de la tienda con costales de croquetas y correas" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Anaqueles o mostrador<br><small style="font-weight:600">img/fotos/tienda-anaquel.webp</small></figcaption></figure>
-          <figure class="foto f-mancha" style="margin:0"><img src="img/fotos/tienda-granel.webp" alt="Croquetas Ganador, Pedigree y Minino Plus" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Croquetas a granel<br><small style="font-weight:600">img/fotos/tienda-granel.webp</small></figcaption></figure>
-        </div>
-        <div class="revelar">
-          <span class="etiqueta">Conoce la tienda</span>
-          <h2 id="titulo-conoce">Tu tienda de mascotas <span class="subrayado">de confianza</span></h2>
-          <p class="texto-grande">[Cuéntale a tus clientes quién eres: desde cuándo abriste, en qué colonia estás y por qué te gustan los animales.]</p>
-          <ul class="lista-check">
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Croqueta por kilo para probar antes de comprar el bulto</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Antipulgas originales en presentaciones por peso</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Collares, ropa, camas y juguetes en un mismo lugar</li>
-          </ul>
-          <a class="btn btn-primario" href="#nosotros" data-ir="nosotros">Más sobre nosotros</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion puntos" aria-labelledby="titulo-cats" style="padding-top:clamp(3rem,6vw,4.5rem)">
+    <section class="seccion" aria-labelledby="titulo-cats">
       <div class="contenedor">
         <div class="cabeza revelar">
           <div><span class="etiqueta">Categorías</span><h2 id="titulo-cats">¿Qué necesita hoy?</h2></div>
@@ -675,6 +705,40 @@ body.carrito-abierto{overflow:hidden}
           <p>Lo que más se llevan nuestros clientes. Agrégalo directo a tu carrito.</p>
         </div>
         <div class="productos" id="destacados"></div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-conoce">
+      <div class="contenedor">
+        <div class="cabeza revelar">
+          <div><span class="etiqueta">Conoce la tienda</span><h2 id="titulo-conoce">Tu tienda de mascotas <span class="subrayado">de confianza</span></h2></div>
+          <p>Croqueta a granel y por bulto, antipulgas y accesorios en el Centro de Mérida.</p>
+        </div>
+        <div class="bento">
+          <figure class="foto b-foto revelar" style="margin:0"><img src="img/fotos/tienda-anaquel.webp" alt="Interior de la tienda con costales de croquetas y correas" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure>
+          <div class="b-card b-beneficios revelar">
+            <h3>Lo que encuentras aquí</h3>
+            <ul class="lista-check">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Croqueta por kilo para probar antes de comprar el bulto</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Antipulgas originales en presentaciones por peso</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Collares, ropa, camas y juguetes en un mismo lugar</li>
+            </ul>
+            <a class="enlace-flecha" href="#nosotros" data-ir="nosotros">Más sobre nosotros →</a>
+          </div>
+          <figure class="b-card b-resena revelar" style="margin:0">
+            <div class="estrellas" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>“Muy buena atencion y sacan algunas ofertas en bultos, hacia falta en la zona”</blockquote>
+            <figcaption>Maria Luisa Marin · Reseña en Google</figcaption>
+            <a class="enlace-flecha" href="#nosotros" data-ir="nosotros">Ver más reseñas →</a>
+          </figure>
+          <div class="b-card b-visita revelar">
+            <h3>Visítanos</h3>
+            <p class="b-dato"><svg aria-hidden="true"><use href="#i-pin"/></svg>50 630 100, Centro, 97000 Mérida, Yuc.</p>
+            <p class="b-dato"><svg aria-hidden="true"><use href="#i-reloj"/></svg><span>Lun a vie 10:00 am – 8:00 pm (jue desde 11:00)<br>Sáb 10:00 am – 4:00 pm · Dom cerrado</span></p>
+            <a class="btn btn-primario" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+          </div>
+          <figure class="foto b-foto2 revelar" style="margin:0"><img src="img/fotos/tienda-granel.webp" alt="Croquetas Ganador, Pedigree y Minino Plus" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure>
+        </div>
       </div>
     </section>
 
@@ -748,33 +812,20 @@ body.carrito-abierto{overflow:hidden}
 
   <!-- ================= NOSOTROS ================= -->
   <div class="panel" id="panel-nosotros" data-panel="nosotros" tabindex="-1" aria-labelledby="titulo-nosotros" hidden>
-    <section class="seccion relativo puntos" aria-labelledby="titulo-historia">
+    <section class="seccion" aria-labelledby="titulo-historia">
       <svg class="deco huella naranja" style="right:5%;top:10%;transform:rotate(18deg)" aria-hidden="true"><use href="#i-huella"/></svg><svg class="deco huella " style="left:40%;bottom:6%;transform:rotate(-12deg)" aria-hidden="true"><use href="#i-huella"/></svg>
       <div class="contenedor split invertido">
         <div class="revelar familia" role="img" aria-label="Los tres perritos de los dueños de Esta Perrón"><figure class="foto f-circulo perrito p1" style="margin:0"><img src="img/fotos/perrito-1.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><figure class="foto f-circulo perrito p3" style="margin:0"><img src="img/fotos/perrito-3.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><figure class="foto f-circulo perrito p2" style="margin:0"><img src="img/fotos/perrito-2.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"></figure><span class="sticker familia-sticker">Los consentidos de la casa</span><svg class="familia-huella h1" aria-hidden="true"><use href="#i-huella"/></svg><svg class="familia-huella h2" aria-hidden="true"><use href="#i-huella"/></svg><svg class="familia-huella h3" aria-hidden="true"><use href="#i-corazon"/></svg></div>
         <div class="revelar">
           <span class="etiqueta">Nuestra historia</span>
           <h2 id="titulo-historia">Hecho por amantes de los animales</h2>
-          <p class="texto-grande">[Escribe aquí tu historia: cómo empezó Esta Perrón, quién atiende y qué te hace diferente.]</p>
-          <p class="texto-grande">[Puedes contar de tus propias mascotas: a los clientes les encanta conocerlas.]</p>
-          <ul class="insignias">
-            <li><svg aria-hidden="true"><use href="#c-alimento"/></svg><span><strong>A granel</strong>o por bulto</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Marcas</strong>originales</span></li>
-            <li><svg aria-hidden="true"><use href="#i-wa"/></svg><span><strong>Pedidos</strong>por WhatsApp</span></li>
+          <p class="texto-grande">Somos la tienda de mascotas cerca de tu hogar: precios claros, marcas que conoces y venta por kilo o por bulto.</p>
+          <p class="texto-grande pendiente">[PENDIENTE: tu historia en 2 o 3 líneas: cómo empezó Esta Perrón y quién atiende.]</p>
+          <ul class="beneficios">
+            <li><span class="dif-icono"><svg aria-hidden="true"><use href="#i-hueso"/></svg></span><div><h3>Pagas solo lo que necesitas</h3><p>Vendemos croqueta por kilo. Ideal para probar una marca nueva o cuando el bulto no cabe en la quincena.</p></div></li>
+            <li><span class="dif-icono"><svg aria-hidden="true"><use href="#c-alimento"/></svg></span><div><h3>Ahorras con el costal</h3><p>Si ya sabes cuál le gusta, llévate el bulto completo a mejor precio por kilo.</p></div></li>
+            <li><span class="dif-icono"><svg aria-hidden="true"><use href="#i-check"/></svg></span><div><h3>Marcas que ya conoces</h3><p>Pedigree, Nupec, Ganador, Minino, Cat Chow, Nexgard y más, en presentaciones originales.</p></div></li>
           </ul>
-        </div>
-      </div>
-    </section>
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="cabeza revelar">
-          <div><span class="etiqueta">Por qué Esta Perrón</span><h2 id="titulo-nosotros">Comprar para tu mascota, sin complicarte</h2></div>
-          <p>Somos la tienda de mascotas cerca de tu hogar: precios claros, marcas que conoces y venta por kilo o por bulto.</p>
-        </div>
-        <div class="dif-rejilla">
-          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#i-hueso"/></svg></div><div class="num">01</div><h3>Pagas solo lo que necesitas</h3><p>Vendemos croqueta por kilo. Ideal para probar una marca nueva o cuando el bulto no cabe en la quincena.</p></div>
-          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#c-alimento"/></svg></div><div class="num">02</div><h3>Ahorras con el costal</h3><p>Si ya sabes cuál le gusta, llévate el bulto completo a mejor precio por kilo.</p></div>
-          <div class="dif revelar"><div class="dif-icono"><svg aria-hidden="true"><use href="#i-check"/></svg></div><div class="num">03</div><h3>Marcas que ya conoces</h3><p>Pedigree, Nupec, Ganador, Minino, Cat Chow, Nexgard y más, en presentaciones originales.</p></div>
         </div>
       </div>
     </section>
@@ -788,13 +839,10 @@ body.carrito-abierto{overflow:hidden}
         </div>
       </div>
     </section>
-    <section class="seccion" aria-labelledby="titulo-marcas">
-      <div class="contenedor">
-        <div class="cabeza revelar"><div><span class="etiqueta">Marcas</span><h2 id="titulo-marcas">Las marcas que manejamos</h2></div></div>
-        <ul class="marcas revelar">
-          <li>Pedigree</li><li>Dog Chow</li><li>Ganador</li><li>Nupec</li><li>Nucan</li><li>Campeón</li><li>Fidus</li><li>Canpro</li><li>Whiskas</li><li>Cat Chow</li><li>Minino</li><li>Beriscat</li><li>Felix</li><li>Nexgard</li><li>Endogard</li>
-        </ul>
-      </div>
+    <section class="franja franja-marcas" aria-labelledby="titulo-marcas">
+      <h2 id="titulo-marcas" class="sr">Las marcas que manejamos</h2>
+      <div class="franja-pista" aria-hidden="true"><span>Pedigree</span><span>Dog Chow</span><span>Ganador</span><span>Nupec</span><span>Nucan</span><span>Campeón</span><span>Fidus</span><span>Canpro</span><span>Whiskas</span><span>Cat Chow</span><span>Minino</span><span>Beriscat</span><span>Felix</span><span>Nexgard</span><span>Endogard</span><span>Pedigree</span><span>Dog Chow</span><span>Ganador</span><span>Nupec</span><span>Nucan</span><span>Campeón</span><span>Fidus</span><span>Canpro</span><span>Whiskas</span><span>Cat Chow</span><span>Minino</span><span>Beriscat</span><span>Felix</span><span>Nexgard</span><span>Endogard</span></div>
+      <p class="sr">Pedigree, Dog Chow, Ganador, Nupec, Nucan, Campeón, Fidus, Canpro, Whiskas, Cat Chow, Minino, Beriscat, Felix, Nexgard y Endogard.</p>
     </section>
   </div>
 
@@ -848,12 +896,10 @@ body.carrito-abierto{overflow:hidden}
             <ul class="datos">
               <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>50 630 100, Centro, 97000 Mérida, Yuc.</div></li>
               <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lun, mar, mié y vie: 10:00 am – 8:00 pm<br>Jueves: 11:00 am – 8:00 pm<br>Sábado: 10:00 am – 4:00 pm<br>Domingo: cerrado</div></li>
-              <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[TU NÚMERO]</a></div></li>
+              <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a href="#" data-whatsapp="Hola Esta Perrón">[PENDIENTE: número]</a></div></li>
               <li><svg aria-hidden="true"><use href="#i-fb"/></svg><div><strong>Facebook</strong><a href="https://www.facebook.com/share/1EiKW6nzqU/" target="_blank" rel="noopener">Esta Perrón en Facebook</a></div></li>
-              <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[TU NÚMERO]</a></div></li>
+              <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><a href="tel:+52[TU NÚMERO]">[PENDIENTE: número]</a></div></li>
             </ul>
-            <div class="mapa"><iframe title="Ubicación de Esta Perrón en Google Maps" src="https://maps.google.com/maps?q=20.9497153,-89.6202764&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-            <a class="btn btn-primario" style="margin-top:1rem;width:100%" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
           </div>
           <form class="formulario revelar" id="form-contacto" novalidate>
             <h3>Mándanos un mensaje</h3>
@@ -883,6 +929,14 @@ body.carrito-abierto{overflow:hidden}
             <button class="btn btn-primario" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
             <p class="aviso-form">Al enviar se abre WhatsApp con tu mensaje listo. Consulta nuestro <a href="[URL AVISO DE PRIVACIDAD]">aviso de privacidad</a>.</p>
           </form>
+        </div>
+        <div class="mapa-ancho revelar">
+          <div class="mapa"><iframe title="Ubicación de Esta Perrón en Google Maps" src="https://maps.google.com/maps?q=20.9497153,-89.6202764&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <div class="mapa-info">
+            <h3>¿Cómo llegar?</h3>
+            <p>50 630 100, Centro, 97000 Mérida, Yuc.</p>
+            <a class="btn btn-primario" href="https://maps.app.goo.gl/J4CStqqoeai3Jo7m8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Abrir en Google Maps</a>
+          </div>
         </div>
       </div>
     </section>

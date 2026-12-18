@@ -275,12 +275,15 @@ button{font-family:inherit}
 /* ===== Contacto ===== */
 .contacto-rejilla{display:grid;gap:24px;align-items:stretch}
 @media (min-width:900px){.contacto-rejilla{grid-template-columns:1fr 1fr}}
-.tarjeta-datos{background:var(--cafe);color:var(--crema);border-radius:26px;padding:clamp(1.5rem,4vw,2.25rem)}
-.datos{list-style:none;padding:0;margin:0;display:grid;gap:16px 24px}
-@media (min-width:600px){.datos{grid-template-columns:repeat(2,minmax(0,1fr))}.datos li:nth-child(2){grid-row:span 3}}
-.datos li{display:flex;gap:.85rem;align-items:flex-start}
+.tarjeta-datos{background:var(--cafe);color:var(--crema);border-radius:26px;padding:clamp(16px,3vw,32px);display:flex;flex-direction:column;gap:24px}
+.datos{list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:1.05rem;line-height:1.5}
+@media (min-width:600px) and (max-width:899px),(min-width:1200px){.datos{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"dir hor" "wa hor" "tel fb"}.datos li:nth-child(1){grid-area:dir}.datos li:nth-child(2){grid-area:hor}.datos li:nth-child(3){grid-area:wa}.datos li:nth-child(4){grid-area:fb}.datos li:nth-child(5){grid-area:tel}}
+.datos li{display:flex;gap:12px;align-items:flex-start;background:rgba(245,244,224,.07);border:1px solid rgba(245,244,224,.14);border-radius:16px;padding:16px}
 .datos svg{width:26px;height:26px;color:var(--naranja);flex:none;margin-top:2px}
-.datos strong{display:block;color:var(--naranja);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.datos strong{display:block;margin-bottom:4px;color:var(--naranja);font-size:.85rem;letter-spacing:.07em;text-transform:uppercase}
+.datos li>div{flex:1;min-width:0}
+.horas{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:4px 12px;margin:0}
+.horas dt{font-weight:600;opacity:.85}.horas dd{margin:0;font-weight:700;text-align:right;white-space:nowrap}
 .datos a{text-decoration:none}.datos a:hover{text-decoration:underline}
 .mapa-ancho{margin-top:24px;display:grid;gap:16px;grid-template-columns:1fr;background:var(--cafe);color:var(--crema);border-radius:26px;padding:16px;box-shadow:var(--sombra)}
 .mapa{border-radius:18px;border:3px solid var(--naranja);overflow:hidden;height:300px;background:var(--crema)}
@@ -521,7 +524,7 @@ button{font-family:inherit}
 .familia-huella.h1{left:44%;top:0;transform:rotate(18deg)}
 .familia-huella.h2{left:2%;bottom:14%;color:var(--olivo);transform:rotate(-20deg)}
 .familia-huella.h3{right:4%;bottom:18%;width:30px;height:30px;transform:rotate(12deg)}
-.contacto-foto{height:220px;margin-bottom:1.5rem;border-color:var(--naranja)}
+.contacto-foto{flex:1 1 auto;min-height:220px;height:auto;border-color:var(--naranja)}
 @media (max-width:599px){
   .collage .estrella{width:96px;height:96px;font-size:.85rem;right:26%}
   .mosaico{grid-template-rows:140px 140px}
@@ -895,7 +898,7 @@ body.carrito-abierto{overflow:hidden}
             <figure class="foto f-redondo contacto-foto" style="margin:0"><img src="img/fotos/tienda-fachada.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('con-foto')" onerror="fotoError(this)"><figcaption class="foto-hueco"><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto de la fachada (para que te ubiquen)<br><small style="font-weight:600">img/fotos/tienda-fachada.webp</small></figcaption></figure>
             <ul class="datos">
               <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>50 630 100, Las Palmas, Centro, 97000 Mérida, Yuc.</div></li>
-              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong>Lun, mar, mié y vie: 10:00 am – 8:00 pm<br>Jueves: 11:00 am – 8:00 pm<br>Sábado: 10:00 am – 4:00 pm<br>Domingo: cerrado</div></li>
+              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>Horario</strong><dl class="horas"><dt>Lun, mar, mié, vie</dt><dd>10 am – 8 pm</dd><dt>Jueves</dt><dd>11 am – 8 pm</dd><dt>Sábado</dt><dd>10 am – 4 pm</dd><dt>Domingo</dt><dd>Cerrado</dd></dl></div></li>
               <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><span>Próximamente</span></div></li>
               <li><svg aria-hidden="true"><use href="#i-fb"/></svg><div><strong>Facebook</strong><a href="https://www.facebook.com/share/1EiKW6nzqU/" target="_blank" rel="noopener">Esta Perrón en Facebook</a></div></li>
               <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><strong>Teléfono</strong><span>Próximamente</span></div></li>
